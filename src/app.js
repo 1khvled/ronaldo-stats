@@ -1376,6 +1376,7 @@ if (typeof document !== "undefined") {
 
 function initDonationPopup() {
   if (isOwnerNoAdsActive()) return;
+  if (typeof navigator !== "undefined" && /bot|googlebot|crawler|spider|robot|crawling|headless|bingbot|duckduckbot|yandex/i.test(navigator.userAgent || "")) return;
   if (typeof window === "undefined" || typeof document === "undefined") return;
 
   const DISMISS_KEY = "ronaldostat_donation_dismissed";
@@ -1804,25 +1805,14 @@ function initPortugalFarewellTribute() {
     }
   } catch (_) {}
 
-  // 3. Auto-open trigger logic
+  // 3. Explicit query-param trigger only (no intrusive auto-popup on initial landing so search crawlers & visitors see full page content)
   try {
     const params = new URLSearchParams(window.location.search);
     const forceOpen = params.get("tribute") === "1" ||
                       params.get("farewell") === "1" ||
                       window.__FORCE_FAREWELL_TRIBUTE__ === true;
-
     if (forceOpen) {
       openFarewellModal();
-    } else {
-      const seenSession = sessionStorage.getItem("cr7_portugal_farewell_seen");
-      const dismissedTime = localStorage.getItem("cr7_portugal_farewell_dismissed");
-      const dismissedRecently = dismissedTime && (Date.now() - parseInt(dismissedTime, 10) < 7 * 24 * 60 * 60 * 1000);
-
-      if (!seenSession && !dismissedRecently) {
-        setTimeout(() => {
-          openFarewellModal();
-        }, 1200);
-      }
     }
   } catch (_) {}
 }
@@ -7720,6 +7710,7 @@ load().then((d) => {
     if (window.__dsEuDealsInit) return;
     window.__dsEuDealsInit = true;
 
+    if (typeof navigator !== "undefined" && /bot|googlebot|crawler|spider|robot|crawling|headless|bingbot|duckduckbot|yandex/i.test(navigator.userAgent || "")) return;
     const pathLower = (window.location.pathname || "").toLowerCase();
     if (document.body?.dataset?.page === "advertise") return;
     if (pathLower.includes("/ads/") || pathLower.includes("/embed/") || pathLower.includes("advertise")) return;
@@ -8216,13 +8207,11 @@ load().then((d) => {
       }
 
       let interactTimer = null;
-      const fallbackTimer = setTimeout(showNow, 3800);
       function onInteract() {
         window.removeEventListener("scroll", onInteract);
         window.removeEventListener("pointerdown", onInteract);
         window.removeEventListener("keydown", onInteract);
-        clearTimeout(fallbackTimer);
-        if (!interactTimer) interactTimer = setTimeout(showNow, 1800);
+        if (!interactTimer) interactTimer = setTimeout(showNow, 6000);
       }
       window.addEventListener("scroll", onInteract, { passive: true, once: true });
       window.addEventListener("pointerdown", onInteract, { passive: true, once: true });

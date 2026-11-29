@@ -2348,7 +2348,7 @@
   "ctx": "5 Feb 1985 (Age 41)  [Active] Al Nassr · Portugal"
  },
  "Advertise / Sponsor": {
-  "count": 20,
+  "count": 12,
   "pages": [
    "champions-league",
    "dashboard",
@@ -3609,13 +3609,6 @@
   ],
   "ctx": "22 October 2026  [Cristiano Ronaldo Stats &amp; Career Explorer] Unified interactive analytics of Cristiano Ronaldo's 987 career goals: filter by team, competition, body part, season-by-season breakdown, and calendar-year trajectory (69 in 2013)."
  },
- "Cristiano Ronaldo Stats (Live Nov 2026): 987 Goals, 261 Assists &amp; Match Log": {
-  "count": 1,
-  "pages": [
-   "index"
-  ],
-  "ctx": " [Cristiano Ronaldo Stats (Live Nov 2026): 987 Goals, 261 Assists &amp; Match Log] Skip to content"
- },
  "Cristiano Ronaldo Stats Dashboard | RonaldoStats": {
   "count": 3,
   "pages": [
@@ -3624,7 +3617,7 @@
   "ctx": "[attr content]"
  },
  "Cristiano Ronaldo Stats | RonaldoStats": {
-  "count": 2,
+  "count": 3,
   "pages": [
    "index"
   ],
@@ -7178,19 +7171,12 @@
   ],
   "ctx": "UEFA Champions League Record  [Ronaldo Champions League] Cristiano Ronaldo scored 140 goals in 183 UEFA Champions League appearances across 19 campaigns for Manchester United, Real Madrid and Juventus, won the competition five times and holds the all-time assist record with 42."
  },
- "Ronaldo Champions League Goals (140): By Opponent, Year &amp; KO Split [Live]": {
-  "count": 1,
-  "pages": [
-   "champions-league"
-  ],
-  "ctx": " [Ronaldo Champions League Goals (140): By Opponent, Year &amp; KO Split [Live]] Skip to content"
- },
  "Ronaldo Champions League Stats: All 140 Goals, 42 Assists &amp; Record Nights": {
-  "count": 2,
+  "count": 3,
   "pages": [
    "champions-league"
   ],
-  "ctx": "[attr content]"
+  "ctx": " [Ronaldo Champions League Stats: All 140 Goals, 42 Assists &amp; Record Nights] Skip to content"
  },
  "Ronaldo Champions League stats: all 140 goals and 42 assists in 183 appearances, five titles, record nights and a full season-by-season breakdown.": {
   "count": 3,
@@ -7251,18 +7237,11 @@
   "ctx": "[attr aria-label]"
  },
  "Ronaldo Trophies List (2026): All 35 Titles by Club, Portugal &amp; Finals": {
-  "count": 2,
+  "count": 3,
   "pages": [
    "trophies"
   ],
   "ctx": "[attr content]"
- },
- "Ronaldo Trophies List (35 Titles): Finals Goals, vs Messi (47) &amp; Timeline": {
-  "count": 1,
-  "pages": [
-   "trophies"
-  ],
-  "ctx": " [Ronaldo Trophies List (35 Titles): Finals Goals, vs Messi (47) &amp; Timeline] Skip to content"
  },
  "Ronaldo Wins": {
   "count": 2,
@@ -7963,7 +7942,7 @@
    "timeline",
    "trophies"
   ],
-  "ctx": "Cristiano Ronaldo Stats (Live Nov 2026): 987 Goals, 261 Assists &amp; Match Log  [Skip to content] Ronaldo"
+  "ctx": "Cristiano Ronaldo Stats | RonaldoStats  [Skip to content] Ronaldo"
  },
  "Sponsors new database features &amp; research": {
   "count": 1,
