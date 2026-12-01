@@ -16,7 +16,7 @@ export const MONETIZE_CONFIG = {
   /* Adsterra Social Bar external script URL.
      If non-empty, app.js mounts <iframe src="/ads/social-bar.html?src=..." ...>
      automatically; leave empty to use the built-in in-page push instead. */
-  adsterraSocialBarScriptUrl: "https://bauval.org/14/493e0f99144ebe85af44e5f57dae9109",
+  adsterraSocialBarScriptUrl: "",
 
   /* Amazon Associates tag */
   amazonAffiliateTag: "ronaldostats-20",

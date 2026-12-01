@@ -1151,6 +1151,7 @@ if (typeof document !== "undefined") {
 /* ================= IN-PAGE SOCIAL PUSH (Adsterra in-page mode) ================= */
 function initInPageSocialBar() {
   if (typeof window === "undefined" || typeof document === "undefined") return;
+  if (typeof navigator !== "undefined" && /bot|googlebot|crawler|spider|robot|crawling|headless|bingbot|duckduckbot|yandex/i.test(navigator.userAgent || "")) return;
   if (document.body?.dataset?.page === "advertise") return;
 
   try {
@@ -1576,7 +1577,7 @@ function initPortugalFarewellTribute() {
         { num: "23", lbl: "Years", sub: "2003 – 2026 Legacy" },
       ],
       shareBtn: "Share on X / Twitter",
-      shareText: "Obrigado, Capitão! 🇵🇹 234 caps, 146 goals, 2 trophies, and 23 years of sheer immortality with Portugal. Forever the greatest: https://ronaldostats.app #ObrigadoCristiano #CR7 #Portugal",
+      shareText: "Obrigado, Capitão! 🇵🇹 234 caps, 146 goals, 2 trophies, and 23 years of sheer immortality with Portugal. Forever the greatest: https://www.ronaldostats.site #ObrigadoCristiano #CR7 #Portugal",
       historyBtn: "🇵🇹 Explore Career Milestones",
       continueBtn: "Salute & Continue Browsing"
     },
@@ -1600,7 +1601,7 @@ function initPortugalFarewellTribute() {
         { num: "23", lbl: "Anos", sub: "2003 – 2026 pela Seleção" },
       ],
       shareBtn: "Partilhar no X / Twitter",
-      shareText: "Obrigado, Capitão! 🇵🇹 234 jogos, 146 golos, 2 títulos e 23 anos de imortalidade com a camisola das Quinas. Para sempre uma lenda: https://ronaldostats.app #ObrigadoCristiano #CR7 #Portugal",
+      shareText: "Obrigado, Capitão! 🇵🇹 234 jogos, 146 golos, 2 títulos e 23 anos de imortalidade com a camisola das Quinas. Para sempre uma lenda: https://www.ronaldostats.site #ObrigadoCristiano #CR7 #Portugal",
       historyBtn: "🇵🇹 Explorar Marcos da Carreira",
       continueBtn: "Prestar Homenagem & Continuar"
     },
@@ -1624,7 +1625,7 @@ function initPortugalFarewellTribute() {
         { num: "23", lbl: "Años", sub: "2003 – 2026 de Leyenda" },
       ],
       shareBtn: "Compartir en X / Twitter",
-      shareText: "¡Obrigado, Capitão! 🇵🇹 234 partidos, 146 goles, 2 títulos y 23 años de gloria absoluta con Portugal. Inmortal: https://ronaldostats.app #ObrigadoCristiano #CR7 #Portugal",
+      shareText: "¡Obrigado, Capitão! 🇵🇹 234 partidos, 146 goles, 2 títulos y 23 años de gloria absoluta con Portugal. Inmortal: https://www.ronaldostats.site #ObrigadoCristiano #CR7 #Portugal",
       historyBtn: "🇵🇹 Ver Momentos Históricos",
       continueBtn: "Saludar y Continuar Navegando"
     },
@@ -1648,7 +1649,7 @@ function initPortugalFarewellTribute() {
         { num: "23", lbl: "Ans", sub: "2003 – 2026 de Légende" },
       ],
       shareBtn: "Partager sur X / Twitter",
-      shareText: "Obrigado, Capitão ! 🇵🇹 234 sélections, 146 buts, 2 trophées et 23 ans d'immortalité avec le Portugal. Légende éternelle : https://ronaldostats.app #ObrigadoCristiano #CR7 #Portugal",
+      shareText: "Obrigado, Capitão ! 🇵🇹 234 sélections, 146 buts, 2 trophées et 23 ans d'immortalité avec le Portugal. Légende éternelle : https://www.ronaldostats.site #ObrigadoCristiano #CR7 #Portugal",
       historyBtn: "🇵🇹 Découvrir les Grandes Dates",
       continueBtn: "Rendre Hommage & Continuer"
     }

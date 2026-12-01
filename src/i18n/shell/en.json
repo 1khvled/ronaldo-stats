@@ -1122,7 +1122,7 @@
   "pages": [
    "goalsbyyear"
   ],
-  "ctx": "271  [2020&ndash;2026, peak: 54 (2023).] Advertisement"
+  "ctx": "271  [2020&ndash;2026, peak: 54 (2023).] Complete Year-by-Year Career Log (2002–2026)"
  },
  "2023 to present": {
   "count": 1,
@@ -1336,7 +1336,7 @@
   "pages": [
    "index"
   ],
-  "ctx": "0.73  [35 Senior Trophies, 5 Ballons d'Or, 4 European Golden Shoes] Advertisement"
+  "ctx": "0.73  [35 Senior Trophies, 5 Ballons d'Or, 4 European Golden Shoes] M10"
  },
  "35 Trophies": {
   "count": 1,
@@ -1609,7 +1609,7 @@
   "pages": [
    "timeline"
   ],
-  "ctx": "🌟  [5th Ballon d'Or] Advertisement"
+  "ctx": "🌟  [5th Ballon d'Or] The Ballon d'Or years"
  },
  "5× Ballon d'Or": {
   "count": 1,
@@ -2363,21 +2363,6 @@
   ],
   "ctx": "&mdash; Sponsored Hub  [Advertise / Sponsor] International Editions / Idiomas"
  },
- "Advertisement": {
-  "count": 102,
-  "pages": [
-   "champions-league",
-   "dashboard",
-   "goalsbyseason",
-   "goalsbyyear",
-   "index",
-   "real-madrid",
-   "ronaldo-vs-messi",
-   "timeline",
-   "trophies"
-  ],
-  "ctx": "[attr aria-label]"
- },
  "After 2026 (season in progress).": {
   "count": 1,
   "pages": [
@@ -2696,7 +2681,7 @@
   "pages": [
    "champions-league"
   ],
-  "ctx": "42  [All-Time Record] Advertisement"
+  "ctx": "42  [All-Time Record] Champions League season by season: 140 goals in 183 appearances"
  },
  "All-Time Senior Career Totals": {
   "count": 1,
@@ -2710,7 +2695,7 @@
   "pages": [
    "dashboard"
   ],
-  "ctx": "Advertisement  [All-Time World Records Inside These Numbers] 69"
+  "ctx": "Click a column header to sort. Senior first-team matches only.  [All-Time World Records Inside These Numbers] 69"
  },
  "All-time Champions League assist leader": {
   "count": 1,
@@ -3253,7 +3238,7 @@
   "pages": [
    "champions-league"
   ],
-  "ctx": "Advertisement  [Champions League season by season: 140 goals in 183 appearances] Season"
+  "ctx": "All-Time Record  [Champions League season by season: 140 goals in 183 appearances] Season"
  },
  "Champions League titles won": {
   "count": 1,
@@ -3267,7 +3252,7 @@
   "pages": [
    "trophies"
   ],
-  "ctx": "7  [Champions League top scorer in 2008, then every season from 2013 to 2018.] Advertisement"
+  "ctx": "7  [Champions League top scorer in 2008, then every season from 2013 to 2018.] Essential Trophy &amp; Award Facts"
  },
  "Champions League — 5": {
   "count": 1,
@@ -3444,7 +3429,7 @@
   "pages": [
    "goalsbyyear"
   ],
-  "ctx": "Advertisement  [Complete Year-by-Year Career Log (2002–2026)] The same goals by season"
+  "ctx": "2020&ndash;2026, peak: 54 (2023).  [Complete Year-by-Year Career Log (2002–2026)] The same goals by season"
  },
  "Comprehensive verified statistical breakdown of Cristiano Ronaldo's professional football career: 987 senior goals, 261 official assists (291 TM), 35 trophies, and all-time records across Sporting CP, Manchester United, Real Madrid, Juventus, Al Nassr and Portugal (2002–2026).": {
   "count": 1,
@@ -3878,7 +3863,7 @@
   "pages": [
    "champions-league"
   ],
-  "ctx": "How many Champions League assists has Ronaldo recorded?  [Cristiano Ronaldo recorded 42 assists in the UEFA Champions League, also an all-time record in the competition.] Advertisement"
+  "ctx": "How many Champions League assists has Ronaldo recorded?  [Cristiano Ronaldo recorded 42 assists in the UEFA Champions League, also an all-time record in the competition.] Explore More Cristiano Ronaldo Statistics"
  },
  "Cristiano Ronaldo scored 105 Champions League goals for Real Madrid between 2009 and 2018, the highest total for a single club in the competition's history. He added 21 for Manchester United and 14 for Juventus, 140 in all.": {
   "count": 1,
@@ -4086,7 +4071,7 @@
    "dashboard",
    "real-madrid"
   ],
-  "ctx": "Advertisement  [Deep Stats &amp; Analytics Hub] Updated"
+  "ctx": "Dark mode  [Deep Stats &amp; Analytics Hub] Updated"
  },
  "Defining Milestones &amp; Historic Photo Stream": {
   "count": 1,
@@ -4277,7 +4262,7 @@
   "pages": [
    "trophies"
   ],
-  "ctx": "Advertisement  [Essential Trophy &amp; Award Facts] How many trophies has Ronaldo won?"
+  "ctx": "Champions League top scorer in 2008, then every season from 2013 to 2018.  [Essential Trophy &amp; Award Facts] How many trophies has Ronaldo won?"
  },
  "Euro 2016": {
   "count": 1,
@@ -4319,7 +4304,7 @@
   "pages": [
    "champions-league"
   ],
-  "ctx": "Advertisement  [European Mastery] UEFA Champions League Record"
+  "ctx": "Dark mode  [European Mastery] UEFA Champions League Record"
  },
  "Every Cristiano Ronaldo calendar-year goal tally from 2002 to 2026 with running career totals &mdash; peaking at 69 goals in 2013.": {
   "count": 1,
@@ -4406,7 +4391,7 @@
   "pages": [
    "index"
   ],
-  "ctx": "Advertisement  [Explore Dedicated Cristiano Ronaldo Statistics] Choose a category to explore deep statistics, match video replays and career milestones — from 27 club seasons to a best calendar year of 69 goals in 2013:"
+  "ctx": "39898383283829338258  [Explore Dedicated Cristiano Ronaldo Statistics] Choose a category to explore deep statistics, match video replays and career milestones — from 27 club seasons to a best calendar year of 69 goals in 2013:"
  },
  "Explore More Cristiano Ronaldo Statistics": {
   "count": 7,
@@ -4419,7 +4404,7 @@
    "timeline",
    "trophies"
   ],
-  "ctx": "&mdash; 32 with clubs and 3 with Portugal.  [Explore More Cristiano Ronaldo Statistics] Advertisement"
+  "ctx": "&mdash; 32 with clubs and 3 with Portugal.  [Explore More Cristiano Ronaldo Statistics] 🐐 Ronaldo vs Messi All-Time"
  },
  "Explore full head-to-head statistics and all 36 club meetings on our": {
   "count": 1,
@@ -4886,7 +4871,7 @@
   "pages": [
    "champions-league"
   ],
-  "ctx": "Advertisement  [Frequently Asked Questions: Champions League Record] How many Champions League goals did Ronaldo score for Real Madrid?"
+  "ctx": "Set in the season Real Madrid won La Décima  [Frequently Asked Questions: Champions League Record] How many Champions League goals did Ronaldo score for Real Madrid?"
  },
  "Frequently Asked Questions: Cristiano Ronaldo Trophies": {
   "count": 1,
@@ -4900,7 +4885,7 @@
   "pages": [
    "real-madrid"
   ],
-  "ctx": "Advertisement  [Frequently Asked Questions: Ronaldo at Real Madrid] How many goals did Cristiano Ronaldo score against Barcelona?"
+  "ctx": "Watch the 2017-18 Goals ⚽  [Frequently Asked Questions: Ronaldo at Real Madrid] How many goals did Cristiano Ronaldo score against Barcelona?"
  },
  "Frequently Asked Questions: Ronaldo vs Messi": {
   "count": 1,
@@ -5114,7 +5099,7 @@
   "pages": [
    "dashboard"
   ],
-  "ctx": "Advertisement  [Goals at Every Age: From Age 17 Debut to Present Day] Age 17 &middot; 2002"
+  "ctx": "Click a column header to sort. Senior first-team matches only.  [Goals at Every Age: From Age 17 Debut to Present Day] Age 17 &middot; 2002"
  },
  "Goals by Season": {
   "count": 25,
@@ -5175,14 +5160,14 @@
   "pages": [
    "goalsbyseason"
   ],
-  "ctx": "Advertisement  [Goals by season] Updated"
+  "ctx": "Dark mode  [Goals by season] Updated"
  },
  "Goals by year": {
   "count": 1,
   "pages": [
    "goalsbyyear"
   ],
-  "ctx": "Advertisement  [Goals by year] Updated"
+  "ctx": "Dark mode  [Goals by year] Updated"
  },
  "Goals by year peaking at 69 in 2013": {
   "count": 1,
@@ -5703,7 +5688,7 @@
   "pages": [
    "dashboard"
   ],
-  "ctx": "1,345  [Includes all official senior competitive and international appearances. Dates and appearance counts are given where the career record states them.] Advertisement"
+  "ctx": "1,345  [Includes all official senior competitive and international appearances. Dates and appearance counts are given where the career record states them.] Scoring Evolution: Season-by-Season Club &amp; Country Record"
  },
  "Individual Honours": {
   "count": 1,
@@ -5786,7 +5771,7 @@
   "pages": [
    "ronaldo-vs-messi"
   ],
-  "ctx": "Advertisement  [International Records &amp; Tournament Honours] Records on the biggest stages: the FIFA World Cup, senior continental championships and the Champions League. A dash means the figure is not carried in this archive's dataset, so it is shown as missing rather than estimated."
+  "ctx": "Ronaldo (+2, All-Time Record)  [International Records &amp; Tournament Honours] Records on the biggest stages: the FIFA World Cup, senior continental championships and the Champions League. A dash means the figure is not carried in this archive's dataset, so it is shown as missing rather than estima"
  },
  "International friendlies": {
   "count": 1,
@@ -5993,7 +5978,7 @@
   "pages": [
    "real-madrid"
   ],
-  "ctx": "Advertisement  [Landmarks of the Real Madrid Years] 2011 · Copa del Rey Final"
+  "ctx": "The competition rows are the club-season split published in the dataset; the career Champions League record on this site is 140 goals in 183 appearances. The El Clásico appearance count is not carried in the dataset, so it is shown as a dash rather than estimated.  [Landmarks of the Real Madrid Year"
  },
  "Last senior goal, AFC Champions League Elite": {
   "count": 1,
@@ -6125,7 +6110,7 @@
    "timeline",
    "trophies"
   ],
-  "ctx": "Advertisement  [M10] SISTER SITE"
+  "ctx": "35 Senior Trophies, 5 Ballons d'Or, 4 European Golden Shoes  [M10] SISTER SITE"
  },
  "Major Honours &amp; Records": {
   "count": 1,
@@ -6682,7 +6667,7 @@
   "pages": [
    "goalsbyseason"
   ],
-  "ctx": "Advertisement  [Portugal National Team Goals Year by Year (2003–2026)] Competitive qualifiers and tournaments plus friendlies, newest first."
+  "ctx": "Click a column header to sort. Senior first-team matches only.  [Portugal National Team Goals Year by Year (2003–2026)] Competitive qualifiers and tournaments plus friendlies, newest first."
  },
  "Portugal National Team Shirt": {
   "count": 1,
@@ -6940,7 +6925,7 @@
   "pages": [
    "real-madrid"
   ],
-  "ctx": "Advertisement  [Real Madrid, 2009–2018] His Nine Years at the Bernabéu"
+  "ctx": "Dark mode  [Real Madrid, 2009–2018] His Nine Years at the Bernabéu"
  },
  "Real Madrid: 450 goals": {
   "count": 1,
@@ -7071,7 +7056,7 @@
   "pages": [
    "ronaldo-vs-messi"
   ],
-  "ctx": "Advertisement  [Ronaldo &amp; Messi] Head-to-Head &amp; Complete Career Comparison"
+  "ctx": "The Verified Cristiano Ronaldo Statistics &amp; Video Database  [Ronaldo &amp; Messi] Head-to-Head &amp; Complete Career Comparison"
  },
  "Ronaldo (+10.4 points)": {
   "count": 1,
@@ -7106,7 +7091,7 @@
   "pages": [
    "ronaldo-vs-messi"
   ],
-  "ctx": "40  [Ronaldo (+2, All-Time Record)] Advertisement"
+  "ctx": "40  [Ronaldo (+2, All-Time Record)] International Records &amp; Tournament Honours"
  },
  "Ronaldo (+21 goals, All-Time Record)": {
   "count": 1,
@@ -7584,7 +7569,7 @@
   "pages": [
    "dashboard"
   ],
-  "ctx": "Advertisement  [Scoring Evolution: Season-by-Season Club &amp; Country Record] 69"
+  "ctx": "Includes all official senior competitive and international appearances. Dates and appearance counts are given where the career record states them.  [Scoring Evolution: Season-by-Season Club &amp; Country Record] 69"
  },
  "Scoring Mechanics: Free Kicks, Penalties &amp; Non-Penalty Goals": {
   "count": 1,
@@ -7850,7 +7835,7 @@
   "pages": [
    "champions-league"
   ],
-  "ctx": "Real Madrid  [Set in the season Real Madrid won La Décima] Advertisement"
+  "ctx": "Real Madrid  [Set in the season Real Madrid won La Décima] Frequently Asked Questions: Champions League Record"
  },
  "Share": {
   "count": 2,
@@ -8076,7 +8061,7 @@
   "pages": [
    "index"
   ],
-  "ctx": "Advertisement  [THE COMPLETE CR7 RECORD — 2002–2026] Updated"
+  "ctx": "The Verified Cristiano Ronaldo Statistics &amp; Video Database  [THE COMPLETE CR7 RECORD — 2002–2026] Updated"
  },
  "THE GOAT VERDICT • COMPLETE OFFICIAL TOTALS": {
   "count": 1,
@@ -8162,7 +8147,7 @@
   "pages": [
    "timeline"
   ],
-  "ctx": "Advertisement  [The Ballon d'Or years] 2008–2017"
+  "ctx": "5th Ballon d'Or  [The Ballon d'Or years] 2008–2017"
  },
  "The Ballon d'Or years — five of them, from 2008 to 2017": {
   "count": 1,
@@ -8247,7 +8232,7 @@
    "index",
    "ronaldo-vs-messi"
   ],
-  "ctx": "Stats  [The Verified Cristiano Ronaldo Statistics &amp; Video Database] Advertisement"
+  "ctx": "Stats  [The Verified Cristiano Ronaldo Statistics &amp; Video Database] THE COMPLETE CR7 RECORD — 2002–2026"
  },
  "The archive records the result of every meeting. The competition-by-competition split of those 36 games, and the goals scored inside them, are not carried in the dataset and are therefore not published here.": {
   "count": 1,
@@ -8268,7 +8253,7 @@
   "pages": [
    "real-madrid"
   ],
-  "ctx": "450  [The competition rows are the club-season split published in the dataset; the career Champions League record on this site is 140 goals in 183 appearances. The El Clásico appearance count is not carried in the dataset, so it is shown as a dash rather than estimated.] Advertisement"
+  "ctx": "450  [The competition rows are the club-season split published in the dataset; the career Champions League record on this site is 140 goals in 183 appearances. The El Clásico appearance count is not carried in the dataset, so it is shown as a dash rather than estimated.] Landmarks of the Real Madrid"
  },
  "The competition's all-time record, all of them for Real Madrid.": {
   "count": 1,
@@ -8781,7 +8766,7 @@
   "pages": [
    "real-madrid"
   ],
-  "ctx": "A brace in the first leg of the final in Rome, Real Madrid's fourth Champions League of his Madrid years and the last of the four.  [Watch the 2017-18 Goals ⚽] Advertisement"
+  "ctx": "A brace in the first leg of the final in Rome, Real Madrid's fourth Champions League of his Madrid years and the last of the four.  [Watch the 2017-18 Goals ⚽] Frequently Asked Questions: Ronaldo at Real Madrid"
  },
  "Watch the Penalty ⚽": {
   "count": 1,
@@ -8802,7 +8787,7 @@
   "pages": [
    "goalsbyyear"
   ],
-  "ctx": "Advertisement  [What Was Ronaldo's Greatest Year? The 69-Goal Career Record (2013)] See those goals by competition"
+  "ctx": "Click a column header to sort. Senior first-team matches only.  [What Was Ronaldo's Greatest Year? The 69-Goal Career Record (2013)] See those goals by competition"
  },
  "What are Cristiano Ronaldo's all-time career stats?": {
   "count": 1,
@@ -10300,7 +10285,7 @@
   "pages": [
    "trophies"
   ],
-  "ctx": "Advertisement  [🎯 TROPHY & RECORDS TRIVIA] Test Your Cristiano Ronaldo Trophy & Records IQ"
+  "ctx": "2004, 2007–2020  [🎯 TROPHY & RECORDS TRIVIA] Test Your Cristiano Ronaldo Trophy & Records IQ"
  },
  "🏆 International Records": {
   "count": 1,

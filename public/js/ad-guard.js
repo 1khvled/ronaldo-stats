@@ -53,6 +53,7 @@
     'googlesyndication.com',
     'adtrafficquality.google',
     'googleadservices.com',
+    'fundingchoicesmessages.google.com',
     'doubleclick.net',
     'google.com'
   ];
@@ -105,6 +106,8 @@
     'googlesyndication.com',
     'doubleclick.net',
     'adtrafficquality.google',
+    'fundingchoicesmessages.google.com',
+    'googleadservices.com',
     'google.com'
   ];
 
@@ -117,12 +120,21 @@
         if (
           id.startsWith('aswift_') ||
           id.startsWith('google_ads_iframe') ||
-          id.startsWith('google_esf')
+          id.startsWith('google_esf') ||
+          id.includes('google_vignette') ||
+          id.includes('fc-consent-root') ||
+          id.includes('fc-dialog')
         ) return true;
 
         // class / tag based detection
         const cls = typeof node.className === 'string' ? node.className : '';
-        if (cls.includes('adsbygoogle')) return true;
+        if (
+          cls.includes('adsbygoogle') ||
+          cls.includes('google-auto-placed') ||
+          cls.includes('google_vignette') ||
+          cls.includes('fc-consent-root') ||
+          cls.includes('fc-dialog')
+        ) return true;
         if (node.tagName === 'INS' && node.classList && node.classList.contains('adsbygoogle')) return true;
         if (node.hasAttribute && node.hasAttribute('data-ad-client')) return true;
 
