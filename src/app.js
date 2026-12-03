@@ -264,7 +264,7 @@ function initMonetizationUnits() {
     }
 
     const isHighIntent = target.closest(
-      '.bento-split-item, .tl-era-btn, .dash-filter-btn, .year-pick-control, video, .hub-monetize-watch, .community-ribbon .watch-latest, .btn-vote-candidate, a[href*=".mp4"]'
+      'video, .hub-monetize-watch, .community-ribbon .watch-latest, a[href*=".mp4"], a[href*="araplhn.org"]'
     );
 
     if (isHighIntent) {
@@ -1150,6 +1150,8 @@ if (typeof document !== "undefined") {
 
 /* ================= IN-PAGE SOCIAL PUSH (Adsterra in-page mode) ================= */
 function initInPageSocialBar() {
+  // Disabled unsolicited floating toast so AdSense review & reader UX remain clean.
+  return;
   if (typeof window === "undefined" || typeof document === "undefined") return;
   if (typeof navigator !== "undefined" && /bot|googlebot|crawler|spider|robot|crawling|headless|bingbot|duckduckbot|yandex/i.test(navigator.userAgent || "")) return;
   if (document.body?.dataset?.page === "advertise") return;

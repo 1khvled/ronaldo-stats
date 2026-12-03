@@ -71,7 +71,15 @@ const rollupInput = {
   ronaldo_vs_messi: resolve(root, 'ronaldo-vs-messi.html'),
   champions_league: resolve(root, 'champions-league.html'),
   gear: resolve(root, 'gear.html'),
-  advertise: resolve(root, 'advertise.html')
+  advertise: resolve(root, 'advertise.html'),
+  about: resolve(root, 'about.html'),
+  methodology: resolve(root, 'methodology.html'),
+  privacy: resolve(root, 'privacy.html'),
+  contact: resolve(root, 'contact.html'),
+  hat_tricks: resolve(root, 'hat-tricks.html'),
+  al_nassr: resolve(root, 'al-nassr.html'),
+  manchester_united: resolve(root, 'manchester-united.html'),
+  portugal: resolve(root, 'portugal.html')
 };
 
 for (const l of langs) {

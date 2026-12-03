@@ -47,6 +47,17 @@ const SUBPAGES = [
   { slug: "gear", changefreq: "weekly", priority: "0.85", lastmod: todayIso }
 ];
 
+const EN_ONLY_PAGES = [
+  { slug: "hat-tricks", changefreq: "weekly", priority: "0.9", lastmod: todayIso },
+  { slug: "al-nassr", changefreq: "weekly", priority: "0.9", lastmod: todayIso },
+  { slug: "manchester-united", changefreq: "monthly", priority: "0.9", lastmod: todayIso },
+  { slug: "portugal", changefreq: "weekly", priority: "0.9", lastmod: todayIso },
+  { slug: "about", changefreq: "monthly", priority: "0.6", lastmod: todayIso },
+  { slug: "methodology", changefreq: "monthly", priority: "0.6", lastmod: todayIso },
+  { slug: "privacy", changefreq: "yearly", priority: "0.5", lastmod: todayIso },
+  { slug: "contact", changefreq: "monthly", priority: "0.5", lastmod: todayIso }
+];
+
 function getHreflangsXml(slugPath) {
   return [
     `    <xhtml:link rel="alternate" hreflang="en" href="https://www.ronaldostats.site/en${slugPath}" />`,
@@ -332,6 +343,15 @@ ${getHreflangsXml("")}
 ${getHreflangsXml("/" + sub.slug)}${vidXml}
   </url>`);
   }
+}
+
+for (const ep of EN_ONLY_PAGES) {
+  urlBlocks.push(`  <url>
+    <loc>https://www.ronaldostats.site/en/${ep.slug}</loc>
+    <lastmod>${ep.lastmod || todayIso}</lastmod>
+    <changefreq>${ep.changefreq}</changefreq>
+    <priority>${ep.priority}</priority>
+  </url>`);
 }
 
 const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>

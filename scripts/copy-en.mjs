@@ -20,6 +20,14 @@ const htmlPages = [
   "champions-league.html",
   "gear.html",
   "advertise.html",
+  "about.html",
+  "methodology.html",
+  "privacy.html",
+  "contact.html",
+  "hat-tricks.html",
+  "al-nassr.html",
+  "manchester-united.html",
+  "portugal.html",
 ];
 
 for (const p of htmlPages) {

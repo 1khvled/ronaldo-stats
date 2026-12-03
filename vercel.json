@@ -261,6 +261,38 @@
       "destination": "/champions-league.html"
     },
     {
+      "source": "/en/about",
+      "destination": "/about.html"
+    },
+    {
+      "source": "/en/methodology",
+      "destination": "/methodology.html"
+    },
+    {
+      "source": "/en/privacy",
+      "destination": "/privacy.html"
+    },
+    {
+      "source": "/en/contact",
+      "destination": "/contact.html"
+    },
+    {
+      "source": "/en/hat-tricks",
+      "destination": "/hat-tricks.html"
+    },
+    {
+      "source": "/en/al-nassr",
+      "destination": "/al-nassr.html"
+    },
+    {
+      "source": "/en/manchester-united",
+      "destination": "/manchester-united.html"
+    },
+    {
+      "source": "/en/portugal",
+      "destination": "/portugal.html"
+    },
+    {
       "source": "/advertise",
       "destination": "/advertise.html"
     },

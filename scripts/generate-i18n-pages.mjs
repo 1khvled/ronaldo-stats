@@ -143,7 +143,7 @@ function localizeHtml(html, lang, slug, dict) {
   // vercel.json follow), so their links keep pointing at /en/birthday/MM-DD.
   // Rewriting them to /es/birthday/MM-DD produced thousands of links to
   // pages the build never writes - every one of them a 404.
-  const isDatePage = /^\/birthday\/\d{1,2}-\d{1,2}$/;
+  const isDatePage = /^\/(?:birthday\/\d{1,2}-\d{1,2}|about|methodology|privacy|contact|hat-tricks|al-nassr|manchester-united|portugal)$/;
   out = out.replace(/href="\/(?:en|es|pt|fr|ro|uz|ar)(\/[^"]*)?"/g, (m, rest) => {
     if (rest && isDatePage.test(rest)) return m;
     return `href="/${lang}${rest || ""}"`;
