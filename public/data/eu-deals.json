@@ -1,43 +1,43 @@
 {
   "channel": "francedealsdz",
   "channelUrl": "https://t.me/francedealsdz",
-  "updatedAt": "2026-12-03T10:25:19.266Z",
+  "updatedAt": "2026-12-04T17:11:50.629Z",
   "deals": [
     {
-      "id": "590",
-      "url": "https://t.me/francedealsdz/590",
-      "title": "realme P4 Lite 4/128GB",
-      "price": "123.10€",
-      "code": "OTSBF34",
+      "id": "667",
+      "url": "https://t.me/francedealsdz/667",
+      "title": "ADATA DDR4 RAM 8GBx2 3200MHz",
+      "price": "69.28€",
+      "code": "OTSBF08",
       "region": "FR",
-      "postedAt": "2026-12-03T10:23:14+00:00"
+      "postedAt": "2026-12-03T23:14:59+00:00"
     },
     {
-      "id": "589",
-      "url": "https://t.me/francedealsdz/589",
-      "title": "Souris Gaming Attack Shark X5",
-      "price": "11.68€",
+      "id": "666",
+      "url": "https://t.me/francedealsdz/666",
+      "title": "Meuleuse d'angle sans fil 12V",
+      "price": "10.86€",
       "code": "OTSBF03",
       "region": "FR",
-      "postedAt": "2026-12-03T10:17:12+00:00"
+      "postedAt": "2026-12-03T23:05:07+00:00"
     },
     {
-      "id": "588",
-      "url": "https://t.me/francedealsdz/588",
-      "title": "HONOR 600 Pro 5G Snapdragon 8 Elite Version EU",
-      "price": "537€",
-      "code": "ESBF68",
-      "region": "ES",
-      "postedAt": "2026-12-03T10:02:34+00:00"
+      "id": "665",
+      "url": "https://t.me/francedealsdz/665",
+      "title": "Support projecteur rotatif",
+      "price": "2.94€",
+      "code": null,
+      "region": "FR",
+      "postedAt": "2026-12-03T22:59:13+00:00"
     },
     {
-      "id": "587",
-      "url": "https://t.me/francedealsdz/587",
-      "title": "HONOR 600 5G EU Snapdragon 7 Gen4 6.57\" AMOLED",
-      "price": "339€",
-      "code": "ESBF50",
-      "region": "ES",
-      "postedAt": "2026-12-03T09:47:13+00:00"
+      "id": "664",
+      "url": "https://t.me/francedealsdz/664",
+      "title": "Microscope électronique numérique portable 1600X",
+      "price": "5.70€",
+      "code": "OTSBF03",
+      "region": "FR",
+      "postedAt": "2026-12-03T22:56:07+00:00"
     }
   ]
 }
