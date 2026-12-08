@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-05T04:33:29.339Z",
+  "syncedAt": "2026-12-08T20:59:36.424Z",
   "latestGoal": {
     "goalNumber": 988,
     "team": "Al Nassr",
@@ -23,7 +23,7 @@
   },
   "todayStatus": {
     "didScoreToday": false,
-    "hasMatchToday": false,
+    "hasMatchToday": true,
     "lastMatchDate": "2026-12-04",
     "lastMatchOpponent": "Al Qadsiah",
     "lastMatchResult": "Al Nassr 1-0 Al Qadsiah",

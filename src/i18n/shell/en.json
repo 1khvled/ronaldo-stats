@@ -2744,7 +2744,7 @@
   "pages": [
    "gear"
   ],
-  "ctx": "The photograph is the listing's own image on Amazon  [Amazon prices and stock change, so the listing always shows the live price] $49.99"
+  "ctx": "The photograph is the listing's own image on Amazon  [Amazon prices and stock change, so the listing always shows the live price] $70.11"
  },
  "Annual Goal Totals &amp; Cumulative Career Trajectory": {
   "count": 1,
@@ -3016,7 +3016,7 @@
   "pages": [
    "gear"
   ],
-  "ctx": "Apparel &amp; Fan Wear  [CR7 Heavyweight Fleece Hoodie] ★★★★★"
+  "ctx": "Apparel &amp; Fan Wear  [CR7 Heavyweight Fleece Hoodie] The photograph is the listing's own image on Amazon"
  },
  "CR7 Match Football, Size 5": {
   "count": 1,
@@ -3276,7 +3276,7 @@
   "ctx": "Price checked on Amazon  [Check on Amazon ↗] ⭐ Tournament Kit"
  },
  "Check the listing for the price": {
-  "count": 2,
+  "count": 3,
   "pages": [
    "gear"
   ],
@@ -3536,7 +3536,7 @@
   "pages": [
    "gear"
   ],
-  "ctx": "Collectibles &amp; Prints  [Cristiano Ronaldo CR7 Number 7 Framed Print] ★★★★☆"
+  "ctx": "Collectibles &amp; Prints  [Cristiano Ronaldo CR7 Number 7 Framed Print] The photograph is the listing's own image on Amazon"
  },
  "Cristiano Ronaldo Career Statistics: All-Time Analytical Index": {
   "count": 1,
@@ -6681,7 +6681,7 @@
   "pages": [
    "gear"
   ],
-  "ctx": "Official Matchwear  [Portugal Home Jersey #7 Ronaldo] ★★★★★"
+  "ctx": "Official Matchwear  [Portugal Home Jersey #7 Ronaldo] ★★★★☆"
  },
  "Portugal National Team Goals Year by Year (2003–2026)": {
   "count": 1,
@@ -6802,11 +6802,11 @@
   "ctx": "3  [Premier League title; United reached the final] 2007/08"
  },
  "Price checked on Amazon": {
-  "count": 8,
+  "count": 7,
   "pages": [
    "gear"
   ],
-  "ctx": "$49.99  [Price checked on Amazon] Check on Amazon ↗"
+  "ctx": "$70.11  [Price checked on Amazon] Check on Amazon ↗"
  },
  "Primary": {
   "count": 10,
@@ -9524,11 +9524,11 @@
   "ctx": "Both the body-part split and the open-play figure are aggregators' numbers:  [provisional until a hand count] is finished."
  },
  "reviews": {
-  "count": 7,
+  "count": 5,
   "pages": [
    "gear"
   ],
-  "ctx": "7  [reviews] The photograph is the listing's own image on Amazon"
+  "ctx": "19  [reviews] The photograph is the listing's own image on Amazon"
  },
  "ronaldo champions league, ronaldo ucl stats, ronaldo champions league goals, ronaldo champions league hat tricks, ronaldo champions league knockout goals, ronaldo ucl titles, ronaldo champions league appearances, ronaldo 140 champions league goals, ronaldo top scorer ucl, ronaldo champions league season by season, ronaldostat": {
   "count": 1,
