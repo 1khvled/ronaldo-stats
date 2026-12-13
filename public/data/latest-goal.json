@@ -1,36 +1,51 @@
 {
-  "syncedAt": "2026-12-09T05:20:14.187Z",
+  "syncedAt": "2026-12-13T00:42:31.361Z",
   "latestGoal": {
-    "goalNumber": 988,
+    "goalNumber": 989,
     "team": "Al Nassr",
-    "opponent": "Al Qadsiah",
+    "opponent": "Al Shabab",
     "competition": "Saudi Pro League",
     "competitionSlug": "saudi-pro-league",
-    "date": "2026-12-04",
-    "formattedDate": "4 December 2026",
-    "bdayKey": "12-04",
-    "minute": "61'",
-    "clock": "61'",
+    "date": "2026-12-12",
+    "formattedDate": "12 December 2026",
+    "bdayKey": "12-12",
+    "minute": "58'",
+    "clock": "58'",
     "type": "Left Foot",
     "finish": "Left Foot",
     "assist": "",
-    "score": "1-0",
+    "score": "2-1",
     "venue": "Al-Awwal Park (King Fahd International Stadium)",
-    "title": "Al Nassr 1-0 Al Qadsiah",
-    "videoUrl": "https://cr7allgoals.com/goal/988/",
-    "youtubeUrl": "https://www.youtube.com/results?search_query=Ronaldo+goal+vs+Al%20Qadsiah+Saudi%20Pro%20League",
-    "bdayUrl": "/en/birthday/12-04"
+    "title": "Al Nassr 2-1 Al Shabab",
+    "videoUrl": "https://cr7allgoals.com/goal/989/",
+    "youtubeUrl": "https://www.youtube.com/results?search_query=Ronaldo+goal+vs+Al%20Shabab+Saudi%20Pro%20League",
+    "bdayUrl": "/en/birthday/12-12"
   },
   "todayStatus": {
     "didScoreToday": false,
     "hasMatchToday": false,
-    "lastMatchDate": "2026-12-04",
-    "lastMatchOpponent": "Al Qadsiah",
-    "lastMatchResult": "Al Nassr 1-0 Al Qadsiah",
-    "lastGoalNumber": 988,
-    "lastGoalMinute": "61'"
+    "lastMatchDate": "2026-12-12",
+    "lastMatchOpponent": "Al Shabab",
+    "lastMatchResult": "Al Nassr 2-1 Al Shabab",
+    "lastGoalNumber": 989,
+    "lastGoalMinute": "58'"
   },
   "recentGoals": [
+    {
+      "goalNumber": 989,
+      "title": "Al Nassr 2-1 Al Shabab",
+      "meta": "Saudi Pro League • 12 December 2026",
+      "match": "vs Al Shabab (2-1)",
+      "date": "12 December 2026 • 58'",
+      "minute": "58'",
+      "type": "Left Foot",
+      "tag": "Left Foot",
+      "score": "2-1",
+      "comp": "Saudi Pro League",
+      "videoUrl": "https://cr7allgoals.com/goal/989/",
+      "ytUrl": "https://www.youtube.com/results?search_query=Ronaldo+goal+vs+Al%20Shabab+Saudi%20Pro%20League",
+      "bdayUrl": "/en/birthday/12-12"
+    },
     {
       "goalNumber": 988,
       "title": "Al Nassr 1-0 Al Qadsiah",
@@ -84,29 +99,16 @@
       "score": "5–3",
       "comp": "Saudi Pro League",
       "bdayUrl": "/en/birthday/10-29"
-    },
-    {
-      "goalNumber": 984,
-      "title": "Al-Nassr 5–3 Al Kholood",
-      "meta": "Saudi Pro League • 29 Oct 2026",
-      "match": "vs Al Kholood (5–3)",
-      "date": "29 Oct 2026 • 72'",
-      "minute": "72'",
-      "type": "Right-footed shot",
-      "tag": "Right-footed shot",
-      "score": "5–3",
-      "comp": "Saudi Pro League",
-      "bdayUrl": "/en/birthday/10-29"
     }
   ],
   "totals": {
-    "goals": 988,
-    "alnassrGoals": 141,
-    "alnassrApps": 163,
-    "season2026Goals": 31,
+    "goals": 989,
+    "alnassrGoals": 142,
+    "alnassrApps": 164,
+    "season2026Goals": 32,
     "portugueseGoals": 146,
     "portugueseCaps": 234,
-    "seniorGoals": 988,
-    "appearances": 1345
+    "seniorGoals": 989,
+    "appearances": 1346
   }
 }
