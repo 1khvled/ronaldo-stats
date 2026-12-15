@@ -262,7 +262,6 @@ writePage({
       <h2 style="margin-top:0;">Social &amp; Media Kit</h2>
       <ul>
         <li><strong>X (Twitter):</strong> <a href="https://x.com/messistat1" target="_blank" rel="noopener noreferrer">@messistat1</a></li>
-        <li><strong>Telegram Updates:</strong> <a href="https://t.me/messistatdotcom" target="_blank" rel="noopener noreferrer">@messistatdotcom</a></li>
         <li><strong>Advertising &amp; Media Kit:</strong> <a href="/advertise">View Media Kit &amp; Sponsorship Slots</a></li>
       </ul>
     </section>`

@@ -7,8 +7,8 @@
  *
  *   1. the keyword list of every page — the MessiStat coverage, written for
  *      Ronaldo, plus the brand terms and the sister site;
- *   2. the X and Telegram accounts the site points at (the ones that are
- *      actually live: @messistat1 and @messistatdotcom);
+ *   2. the X account the site points at (the one that is
+ *      actually live: @messistat1);
  *   3. a link to the sister site, MessiStat, in the footer of every page;
  *   4. the three videos on the Real Madrid page, which pointed at a CDN that
  *      does not exist, now point at the real clips and season videos.
@@ -40,8 +40,6 @@ const KEYWORDS = {
 // --- 2. the accounts the site points at -------------------------------------
 const X_HANDLE = "messistat1";
 const X_URL = "https://x.com/" + X_HANDLE;
-const TG_HANDLE = "messistatdotcom";
-const TG_URL = "https://t.me/" + TG_HANDLE;
 
 // --- 3. the sister site in the footer ---------------------------------------
 const SISTER_HREF = "https://www.messistat.com";
@@ -67,7 +65,7 @@ for (const page of PAGES) {
   html = html.replace(/(<meta[^>]*name="keywords"[^>]*content=")[^"]*(")/, "$1" + KEYWORDS[page] + "$2");
   html = html.replace(/(<meta[^>]*content=")[^"]*("[^>]*name="keywords")/, "$1" + KEYWORDS[page] + "$2");
 
-  // 2. the X and Telegram accounts
+  // 2. the X account
   html = html.replace(/(<meta[^>]*name="twitter:site"[^>]*content=")@[^"]*(")/, "$1@" + X_HANDLE + "$2");
   html = html.replace(/(<meta[^>]*content=")@[^"]*("[^>]*name="twitter:site")/, "$1@" + X_HANDLE + "$2");
   html = html.replace(/(<meta[^>]*name="twitter:creator"[^>]*content=")@[^"]*(")/, "$1@" + X_HANDLE + "$2");
@@ -75,18 +73,14 @@ for (const page of PAGES) {
   html = html.replace(/https:\/\/x\.com\/ronaldostat1/g, X_URL);
   html = html.replace(/https:\/\/x\.com\/ronaldostats1/g, X_URL);
   html = html.replace(/https:\/\/twitter\.com\/ronaldostat1/g, "https://twitter.com/" + X_HANDLE);
-  html = html.replace(/https:\/\/t\.me\/ronaldostatdotcom/g, TG_URL);
-  html = html.replace(/https:\/\/t\.me\/ronaldostatsdotcom/g, TG_URL);
   html = html.replace(/Follow @ronaldostat1 on X/g, "Follow @" + X_HANDLE + " on X");
   html = html.replace(/Follow @ronaldostats1 on X/g, "Follow @" + X_HANDLE + " on X");
-  html = html.replace(/Telegram @ronaldostatdotcom/g, "Telegram @" + TG_HANDLE);
-  html = html.replace(/Telegram @ronaldostatsdotcom/g, "Telegram @" + TG_HANDLE);
   html = html.replace(/on X \(\@ronaldostat1\)/g, "on X (@" + X_HANDLE + ")");
   html = html.replace(/on X \(\@ronaldostats1\)/g, "on X (@" + X_HANDLE + ")");
   // the sameAs list: the accounts the site really has, once each
   html = html.replace(/"sameAs":\s*\[[^\]]*\]/g, (m) => {
     const indent = (m.match(/\n(\s*)"/) || [, "        "])[1];
-    return '"sameAs": [\n' + indent + '"https://x.com/' + X_HANDLE + '",\n' + indent + '"https://twitter.com/' + X_HANDLE + '",\n' + indent + '"https://t.me/' + TG_HANDLE + '"\n' + indent.slice(0, -2) + "]";
+    return '"sameAs": [\n' + indent + '"https://x.com/' + X_HANDLE + '",\n' + indent + '"https://twitter.com/' + X_HANDLE + '"\n' + indent.slice(0, -2) + "]";
   });
 
   // 3. the sister site in the footer

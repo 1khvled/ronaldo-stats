@@ -3,7 +3,7 @@
  *
  *   node scripts/merge-social-i18n.mjs
  *
- * The X and Telegram accounts the site points at changed, and the footer
+ * The X account the site points at changed, and the footer
  * gained a link to the sister site, so the strings that carry them changed
  * too. The account strings are the old ones with the handle swapped; the new
  * footer link and the two new video buttons are written out here.
@@ -23,8 +23,6 @@ const SWAPS = [
   ["Follow @ronaldostats1 on X", "Follow @messistat1 on X"],
   ["Follow RonaldoStats on X (@ronaldostat1)", "Follow RonaldoStats on X (@messistat1)"],
   ["Follow RonaldoStats on X (@ronaldostats1)", "Follow RonaldoStats on X (@messistat1)"],
-  ["Telegram @ronaldostatdotcom", "Telegram @messistatdotcom"],
-  ["Telegram @ronaldostatsdotcom", "Telegram @messistatdotcom"],
 ];
 
 // the strings that are new

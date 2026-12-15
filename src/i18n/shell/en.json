@@ -4781,7 +4781,7 @@
    "timeline",
    "trophies"
   ],
-  "ctx": "Français (France, Canada)  [Follow @messistat1 on X] Telegram @messistatdotcom"
+  "ctx": "Français (France, Canada)  [Follow @messistat1 on X] Advertise / Sponsor"
  },
  "Follow RonaldoStats on X (@messistat1)": {
   "count": 10,
@@ -5828,30 +5828,6 @@
    "gear"
   ],
   "ctx": ")  [Jerseys &amp; Kits (3)] Boots &amp; Shoes (1)"
- },
- "Join RonaldoStats on Telegram": {
-  "count": 10,
-  "pages": [
-   "champions-league",
-   "dashboard",
-   "gear",
-   "goalsbyseason",
-   "goalsbyyear",
-   "index",
-   "real-madrid",
-   "ronaldo-vs-messi",
-   "timeline",
-   "trophies"
-  ],
-  "ctx": "[attr aria-label]"
- },
- "Join Telegram Channel": {
-  "count": 2,
-  "pages": [
-   "index",
-   "ronaldo-vs-messi"
-  ],
-  "ctx": "💖 Support on Ko-fi  [Join Telegram Channel] 🪙 Crypto (BEP-20 / BNB Chain)"
  },
  "June 2009": {
   "count": 1,
@@ -8126,22 +8102,6 @@
   ],
   "ctx": "Career Trophies &amp; Major Honours at a Glance  [Team trophies] 35"
  },
- "Telegram @messistatdotcom": {
-  "count": 10,
-  "pages": [
-   "champions-league",
-   "dashboard",
-   "gear",
-   "goalsbyseason",
-   "goalsbyyear",
-   "index",
-   "real-madrid",
-   "ronaldo-vs-messi",
-   "timeline",
-   "trophies"
-  ],
-  "ctx": "Follow @messistat1 on X  [Telegram @messistatdotcom] Advertise / Sponsor"
- },
  "Test Your Cristiano Ronaldo Trophy & Records IQ": {
   "count": 1,
   "pages": [
@@ -10052,7 +10012,7 @@
   "pages": [
    "index"
   ],
-  "ctx": "Free HD goal clips &amp; verified match sheets.  [▶ Road to 1,000] ✈️ Join Telegram Channel"
+  "ctx": "Free HD goal clips &amp; verified match sheets.  [▶ Road to 1,000] 👕 Ronaldo Store 🛍️"
  },
  "☕ Coffee": {
   "count": 1,
@@ -10173,21 +10133,6 @@
   ],
   "ctx": "$5  [⚽ Video Tier] Funds goal video streaming &amp; CDN bandwidth"
  },
- "✈️ Join Telegram Channel": {
-  "count": 1,
-  "pages": [
-   "index"
-  ],
-  "ctx": "▶ Road to 1,000  [✈️ Join Telegram Channel] 👕 Ronaldo Store 🛍️"
- },
- "✈️ Telegram Channel": {
-  "count": 2,
-  "pages": [
-   "gear",
-   "index"
-  ],
-  "ctx": "💖 Donate on Ko-fi  [✈️ Telegram Channel] ⭐ Partner Deals &amp; Offers"
- },
  "✓ Primary Source · Verified November 2026": {
   "count": 1,
   "pages": [
@@ -10226,7 +10171,7 @@
   "pages": [
    "index"
   ],
-  "ctx": "✈️ Telegram Channel  [⭐ Partner Deals &amp; Offers] Official Verification &amp; Data Sources"
+  "ctx": "💖 Donate on Ko-fi  [⭐ Partner Deals &amp; Offers] Official Verification &amp; Data Sources"
  },
  "⭐ Tournament Kit": {
   "count": 1,
@@ -10459,7 +10404,7 @@
   "pages": [
    "index"
   ],
-  "ctx": "✈️ Join Telegram Channel  [👕 Ronaldo Store 🛍️] 💖 Donate on Ko-fi"
+  "ctx": "▶ Road to 1,000  [👕 Ronaldo Store 🛍️] 💖 Donate on Ko-fi"
  },
  "👟 Pro Cleats": {
   "count": 1,
@@ -10489,7 +10434,7 @@
    "index",
    "ronaldo-vs-messi"
   ],
-  "ctx": "RonaldoStats is an independent project dedicated to tracking all 987 career goals and video replays with zero paywalls. If you enjoy using this site, consider supporting us on Ko-fi or donating with crypto to help cover hosting and video streaming costs!  [💖 Support on Ko-fi] Join Telegram Channel"
+  "ctx": "RonaldoStats is an independent project dedicated to tracking all 987 career goals and video replays with zero paywalls. If you enjoy using this site, consider supporting us on Ko-fi or donating with crypto to help cover hosting and video streaming costs!  [💖 Support on Ko-fi] 🪙 Crypto (BEP-20 / BN"
  },
  "💚 Sporting CP (2)": {
   "count": 1,
@@ -10588,6 +10533,6 @@
    "index",
    "ronaldo-vs-messi"
   ],
-  "ctx": "Join Telegram Channel  [🪙 Crypto (BEP-20 / BNB Chain)] Direct Wallet Donation (USDT / BNB / ETH / BUSD):"
+  "ctx": "💖 Support on Ko-fi  [🪙 Crypto (BEP-20 / BNB Chain)] Direct Wallet Donation (USDT / BNB / ETH / BUSD):"
  }
 }

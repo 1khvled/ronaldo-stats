@@ -72,9 +72,7 @@ const ALLOWED = [
   "https://www.messistat.com",
   "https://x.com/messistat1",
   "https://twitter.com/messistat1",
-  "https://t.me/messistatdotcom",
   "@messistat1",
-  "@messistatdotcom",
   "messistat, messistats",
   ", messistat",
 ];

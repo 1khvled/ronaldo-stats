@@ -5,8 +5,7 @@
  *
  * The English strings carry the account name, and so does every translation:
  * "Sigue @ronaldostat1 en X" still named the old account. The account the
- * site points at is the one MessiStat runs, @messistat1, and the channel is
- * @messistatdotcom, so every language says so.
+ * site points at is the one MessiStat runs, @messistat1, so every language says so.
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -20,12 +19,10 @@ for (const lang of ["es","pt","fr","ro","uz","ar"]) {
   let n = 0;
   for (const [k, v] of Object.entries(dict)) {
     if (typeof v !== "string") continue;
-    if (!/@ronaldostat1|@ronaldostats1|@ronaldostatdotcom|@ronaldostatsdotcom/.test(v)) continue;
+    if (!/@ronaldostat1|@ronaldostats1/.test(v)) continue;
     const value = v
       .split("@ronaldostats1").join("@messistat1")
-      .split("@ronaldostat1").join("@messistat1")
-      .split("@ronaldostatsdotcom").join("@messistatdotcom")
-      .split("@ronaldostatdotcom").join("@messistatdotcom");
+      .split("@ronaldostat1").join("@messistat1");
     dict[k] = value;
     n++;
   }

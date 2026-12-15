@@ -82,12 +82,8 @@ const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname).replac
   const before = t;
   t = t.replace(/https:\/\/x\.com\/ronaldostat1/g, "https://x.com/messistat1");
   t = t.replace(/https:\/\/x\.com\/ronaldostats1/g, "https://x.com/messistat1");
-  t = t.replace(/https:\/\/t\.me\/ronaldostatdotcom/g, "https://t.me/messistatdotcom");
-  t = t.replace(/https:\/\/t\.me\/ronaldostatsdotcom/g, "https://t.me/messistatdotcom");
   t = t.replace(/Follow @ronaldostat1 on X/g, "Follow @messistat1 on X");
   t = t.replace(/Follow @ronaldostats1 on X/g, "Follow @messistat1 on X");
-  t = t.replace(/Telegram @ronaldostatdotcom/g, "Telegram @messistatdotcom");
-  t = t.replace(/Telegram @ronaldostatsdotcom/g, "Telegram @messistatdotcom");
   t = t.replace(/\(\@ronaldostat1\)/g, "(@messistat1)");
   t = t.replace(/\(\@ronaldostats1\)/g, "(@messistat1)");
   fs.writeFileSync(P, t, "utf8");
