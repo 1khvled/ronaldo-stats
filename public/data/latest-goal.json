@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-16T18:30:05.190Z",
+  "syncedAt": "2026-12-17T00:30:26.003Z",
   "latestGoal": {
     "goalNumber": 991,
     "team": "Al Nassr",
@@ -22,8 +22,8 @@
     "bdayUrl": "/en/birthday/12-16"
   },
   "todayStatus": {
-    "didScoreToday": true,
-    "hasMatchToday": true,
+    "didScoreToday": false,
+    "hasMatchToday": false,
     "lastMatchDate": "2026-12-16",
     "lastMatchOpponent": "Al Fayha",
     "lastMatchResult": "Al Nassr 4-2 Al Fayha",
