@@ -186,6 +186,8 @@ function isOwnerNoAdsActive() {
 
 // ---------- High-Yield Monetization Architecture ----------
 function initMonetizationUnits() {
+  // Temporarily disabled Adsterra smartlinks/units during AdSense review.
+  return;
   if (typeof window === "undefined" || typeof document === "undefined") return;
 
   const OWNER_NOADS_KEY = "rs_owner_noads";
