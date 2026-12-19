@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-12-15T13:38:25.874Z",
+  "checkedAt": "2026-12-19T15:14:13.787Z",
   "status": "VERIFIED",
   "newGoals": 0,
   "newApps": 0,
-  "finalGoals": 987,
-  "finalApps": 1345,
+  "finalGoals": 991,
+  "finalApps": 1348,
   "matches": [],
   "note": "The free public scoreboards are only used to flag new matches for human review. They never change the totals in ronaldo-data.json."
 }

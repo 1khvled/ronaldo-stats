@@ -22,12 +22,12 @@ globalThis.n = (v) => Number(v).toLocaleString("en-US");
 globalThis.esc = (s) =>
   String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 globalThis.LIVE = {
-  goals: 987, apps: 1345, clubGoals: 841, argGoals: 146, argCaps: 234,
-  assists: 261, tmAssists: 291, ga: 1248, tmGa: 1278,
+  goals: 991, apps: 1348, clubGoals: 845, argGoals: 146, argCaps: 234,
+  assists: 261, tmAssists: 291, ga: 1252, tmGa: 1282,
   trophies: 35, rTrophies: 46, tBarca: 15, tArg: 3, tPsg: 2, tMiami: 1,
-  gap: -50, fewer: 161, road: 13, rGoals: 937, rApps: 1184, rAssists: 409,
-  rGpg: "0.79", rGa: 1346, astLead: -148, npg: 802, npgR: 827, npgLead: -25,
-  alnassrGoals: 140, alnassrApps: 162,
+  gap: -54, fewer: 164, road: 9, rGoals: 937, rApps: 1184, rAssists: 409,
+  rGpg: "0.79", rGa: 1346, astLead: -148, npg: 806, npgR: 827, npgLead: -21,
+  alnassrGoals: 144, alnassrApps: 165,
 };
 
 /** A forgiving mock: any property resolves to something shaped like it. */

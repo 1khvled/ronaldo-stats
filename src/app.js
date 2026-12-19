@@ -925,13 +925,13 @@ function ensureDesktopBrandHeader() {
   if (!wrap) return;
   const curLang = getCurrentLangCode();
   const searchPrompts = {
-    en: "Search 987 goals, years, rivals…",
-    es: "Buscar 987 goles, años, rivales…",
-    pt: "Buscar 987 gols, anos, rivais…",
-    fr: "Rechercher 987 buts, années, rivaux…",
-    ro: "Caută 987 goluri, ani, rivali…",
-    uz: "987 gol, yil va raqiblarni qidiring…",
-    ar: "ابحث في 987 هدفاً، السنوات، المنافسين…"
+    en: "Search 991 goals, years, rivals…",
+    es: "Buscar 991 goles, años, rivales…",
+    pt: "Buscar 991 gols, anos, rivais…",
+    fr: "Rechercher 991 buts, années, rivaux…",
+    ro: "Caută 991 goluri, ani, rivali…",
+    uz: "991 gol, yil va raqiblarni qidiring…",
+    ar: "ابحث في 991 هدفاً، السنوات، المنافسين…"
   };
   const brandSubs = {
     en: "The Verified Cristiano Ronaldo Statistics &amp; Video Database",
@@ -1175,7 +1175,7 @@ function initInPageSocialBar() {
     return;
   }
 
-  const goalNum = LIVE.lgNum || LIVE.goals || 987;
+  const goalNum = LIVE.lgNum || LIVE.goals || 991;
   const strike = (window.__RS_LIVE_GOAL && window.__RS_LIVE_GOAL.title) || `Al-Nassr 5–3 ${LIVE.lgOpp || "Al Kholood"}`;
   const PUSH_I18N = {
     en: {
@@ -2236,7 +2236,7 @@ function initGlobalGoatPoll() {
           </div>
           <div class="goat-vote-meta">
             <span class="vote-confirmed-tag">✓ Your vote was recorded! (${total.toLocaleString()} total community votes)</span>
-            <a href="https://twitter.com/intent/tweet?text=${encodeURIComponent(`I just voted in the Cristiano Ronaldo vs Lionel Messi GOAT poll on RonaldoStats! Compare their official 987 vs 937 career stats:`)}&url=${encodeURIComponent(window.location.href)}" target="_blank" rel="noopener noreferrer" class="btn-share-poll-vote">
+            <a href="https://twitter.com/intent/tweet?text=${encodeURIComponent(`I just voted in the Cristiano Ronaldo vs Lionel Messi GOAT poll on RonaldoStats! Compare their official 991 vs 937 career stats:`)}&url=${encodeURIComponent(window.location.href)}" target="_blank" rel="noopener noreferrer" class="btn-share-poll-vote">
               <span>🐦 Share Verdict</span>
             </a>
           </div>
@@ -2436,26 +2436,26 @@ function initDedicatedRoulette() {
       const rouletteSec = document.createElement("section");
       rouletteSec.className = "latest-goal-roulette-card";
       rouletteSec.id = "dedicated-roulette-section";
-      rouletteSec.setAttribute("aria-label", "987 Career Goal Roulette");
+      rouletteSec.setAttribute("aria-label", "991 Career Goal Roulette");
       rouletteSec.innerHTML = `
         <div class="roulette-card-header">
-          <div class="roulette-badge-pill">🎲 987-GOAL ROULETTE</div>
+          <div class="roulette-badge-pill">🎲 991-GOAL ROULETTE</div>
           <h2 class="roulette-section-title">Spin a Random Ronaldo Career Goal Highlight</h2>
-          <p class="roulette-section-desc">Spin through all 987 official senior goals across Cristiano Ronaldo's 25-year legendary career. Click to immediately stream and replay the highlight video in the player above!</p>
+          <p class="roulette-section-desc">Spin through all 991 official senior goals across Cristiano Ronaldo's 25-year legendary career. Click to immediately stream and replay the highlight video in the player above!</p>
         </div>
         <div class="roulette-interactive-stage">
           <div class="roulette-highlight-display" id="dedicated-roulette-display">
             <div class="roulette-standby-view">
               <span class="roulette-standby-icon">⚽</span>
               <div class="roulette-standby-text">
-                <b>987 Senior Goals Available</b>
+                <b>991 Senior Goals Available</b>
                 <span>Click the button below to randomly draw a classic milestone, solo stunner, or cup final decider.</span>
               </div>
             </div>
           </div>
           <div class="roulette-action-row">
             <button type="button" class="btn-spin-roulette-dedicated" id="btn-spin-dedicated-roulette">
-              <span>🎲 Spin 987-Goal Roulette</span>
+              <span>🎲 Spin 991-Goal Roulette</span>
             </button>
             <button type="button" class="btn-load-roulette-video" id="btn-load-roulette-video" style="display:none;">
               <span>▶ Load in Video Player</span>
@@ -2530,7 +2530,7 @@ function initDedicatedRoulette() {
     display.innerHTML = `
       <div class="roulette-spinning-state">
         <div class="roulette-spinner-ring"></div>
-        <div class="roulette-spintip">🎲 Spinning across 987 career goals...</div>
+        <div class="roulette-spintip">🎲 Spinning across 991 career goals...</div>
       </div>
     `;
 
@@ -2895,12 +2895,12 @@ const gpg = (g, a) => (a ? (g / a).toFixed(2) : "—");
  */
 
 const LIVE = {
-  goals: 987, apps: 1345, clubGoals: 841, argGoals: 146, argCaps: 234,
-  assists: 261, tmAssists: 291, ga: 1248, tmGa: 1278,
+  goals: 991, apps: 1348, clubGoals: 845, argGoals: 146, argCaps: 234,
+  assists: 261, tmAssists: 291, ga: 1252, tmGa: 1282,
   trophies: 35, rTrophies: 46, tReal: 15, tManUtd: 9, tJuve: 5, tAlNassr: 2, tSporting: 1, tPortugal: 3,
   gap: -50, fewer: 161, road: 13,
   rGoals: 937, rApps: 1184, rAssists: 409, rGpg: "0.79", rGa: 1346, astLead: -148,
-  npg: 802, npgR: 827, npgLead: -25,
+  npg: 806, npgR: 827, npgLead: -25,
   alnassrGoals: 140, alnassrApps: 162,
   abtReal: 152, abtPortugal: 14, abtAlNassr: 9, abtJuve: 20, abtManUtd: 66,
   compLiga: 311, compCDR: 22, compSuper: 12, compUCLb: 105, compUCLm: 24, compUCLj: 14,
@@ -2908,7 +2908,7 @@ const LIVE = {
   compCupMU: 17, compCupJuve: 4, compCupNassr: 3, compCupSporting: 2, compACL: 17,
   compShield: 1, compSupercoppaIt: 2, compACC: 9,
   compQual: 52, compWC: 52, compNL: 15, compEuro: 55, compConfed: 2, compFriend: 22,
-  lgNum: 987, lgOpp: "Al Sadd", lgDate: "24 November 2026",
+  lgNum: 991, lgOpp: "Al Sadd", lgDate: "16 December 2026",
 };
 
 // The dictionary modules are separate files, so the helpers
@@ -3713,8 +3713,8 @@ function renderHome(d) {
   // from live totals on each render — static HTML is SEO fallback only)
   const r1000 = el("road-1000");
   if (r1000) {
-    const goals = t.goals || 987;
-    const apps = t.apps || 1345;
+    const goals = t.goals || 991;
+    const apps = t.apps || 1348;
     const clubG = (d.totals && d.totals.club && d.totals.club.goals) || 835;
     const prtG = (d.totals && d.totals.country && d.totals.country.goals) || 146;
     const remaining = Math.max(0, 1000 - goals);
@@ -4326,7 +4326,7 @@ function renderDashboard(d, team) {
     // per-team NPG/FK/HT stay literal — the JSON has no per-team splits, so
     // PEN_BY_TEAM / FK_BY_TEAM / HT_BY_TEAM carry the frozen split and still
     // reconcile with the canonical career totals (185 pens, 66 FKs, 67 hat-tricks).
-    // G+A computed live (987+261 = 1,248).
+    // G+A computed live (991+261 = 1,252).
     const assistsBT = d.totals.assists.byTeam;
     const assistsVal = T === "all" ? n(d.totals.assists.official) + "+" : String(assistsBT[TEAM_ASSIST_KEY[T] || T].official);
     const gaVal = T === "all" ? n(d.totals.goals + d.totals.assists.official) + "+" : n(clubAgg(d)[T].goals + d.totals.assists.byTeam[TEAM_ASSIST_KEY[T] || T].official);
@@ -4717,7 +4717,7 @@ const ERA_PHOTOS = {
   ],
   miami: [
     { src: "/img/era/era-2023-alnassr.webp", w: 1200, h: 675, pos: "50% 25%", alt: "Ronaldo in the Al Nassr number 7 shirt", cap: "The Al Nassr years — captain of the Saudi Pro League, 2023 to now" },
-    { src: "/img/era/era-2026-record.webp", w: 1200, h: 675, pos: "50% 25%", alt: "Cristiano Ronaldo celebrating as the all-time leading goalscorer in international football", cap: "Records & milestones — 987 goals in 1,345 senior appearances" },
+    { src: "/img/era/era-2026-record.webp", w: 1200, h: 675, pos: "50% 25%", alt: "Cristiano Ronaldo celebrating as the all-time leading goalscorer in international football", cap: "Records & milestones — 991 goals in 1,348 senior appearances" },
   ],
 };
 ERA_PHOTOS.rosario = ERA_PHOTOS["Sporting CP 2002-2003"];
@@ -5184,7 +5184,7 @@ function updateBirthdaySocialShare(dayData, key) {
     } else if (isRonaldoBday) {
       shareText = `¡Cumplo años el mismo día que Cristiano Ronaldo (5 de febrero)! 🐐🎂 ¿Marcó en tu cumpleaños?`;
     } else {
-      shareText = `¿Marcó Cristiano Ronaldo en tu cumpleaños? Revisa los 366 días a lo largo de sus 987 goles:`;
+      shareText = `¿Marcó Cristiano Ronaldo en tu cumpleaños? Revisa los 366 días a lo largo de sus 991 goles:`;
     }
   } else if (lang === "pt") {
     if (dayData.goalsCount > 0) {
@@ -6375,7 +6375,7 @@ async function autoPullLatestGoalLive(d) {
     const todayCard = document.getElementById("today-status-section");
 
     const currentNumStr = (activeNum ? activeNum.textContent : "").replace(/\D/g, "");
-    const currentNum = parseInt(currentNumStr, 10) || 987;
+    const currentNum = parseInt(currentNumStr, 10) || 991;
 
     const isDesynced = (g.goalNumber !== currentNum) ||
       (video && !video.src.includes(`Goal${g.goalNumber}.mp4`)) ||
@@ -7196,7 +7196,7 @@ function initBentoEraExplorer(d) {
   }));
 
   const ERA_DATA = {
-    all: { nums: [LIVE.goals, LIVE.assists, LIVE.apps, 1345, LIVE.trophies, 5], subs: null },
+    all: { nums: [LIVE.goals, LIVE.assists, LIVE.apps, 1348, LIVE.trophies, 5], subs: null },
     madrid: {
       nums: [450, 152, 438, 438, 15, 3],
       subs: {
@@ -7345,7 +7345,7 @@ function initRoad1000Simulator(d) {
   if (!paceEl || !footer) return;
 
   const lang = getLang();
-  const goals = (d && d.totals && d.totals.combined && d.totals.combined.goals) || LIVE.goals || 987;
+  const goals = (d && d.totals && d.totals.combined && d.totals.combined.goals) || LIVE.goals || 991;
   const remaining = Math.max(0, 1000 - goals);
   const SIM_I18N = {
     en: { aria: "Scoring pace projection scenarios", pills: [
