@@ -3510,21 +3510,37 @@ function renderHome(d) {
     });
   }
   if (prof) {
-    const dob = new Date(p.born + "T00:00:00").toLocaleDateString(dict.locale || "en-GB", { day: "numeric", month: "long", year: "numeric" });
-    prof.innerHTML =
-      `<figure class="identity-photo"><picture><source srcset="/img/ronaldo-450.webp 1x, /img/ronaldo.webp 2x" type="image/webp"><img src="/img/ronaldo.jpg" alt="Cristiano Ronaldo" width="148" height="197" loading="eager" fetchpriority="high" decoding="async"></picture><figcaption class="photo-credit">Cristiano Ronaldo · Portugal & Al Nassr</figcaption></figure><div class="identity-main">` +
-      `<p class="identity-name">${esc(p.short)} <span class="jersey" aria-label="${dict.shirt10}">${p.number}</span></p>` +
-      `<p class="identity-meta">${dict.meta(p, dob)}</p>` +
-      `<dl class="identity-facts"><div><dt>${dict.roleLabel}</dt><dd>${esc(p.role)}</dd></div>` +
-      `<div><dt>${dict.teamsLabel}</dt><dd>${esc(p.teams.join(" · "))}</dd></div>` +
-      `<div><dt>${dict.nowLabel}</dt><dd>${esc(p.current.join(" · "))}</dd></div></dl></div>`;
-    prof.classList.add("identity--tight");
+    if (prof.classList.contains("bento-profile-card")) {
+      const splitVals = prof.querySelectorAll(".bento-split-item .bs-val");
+      const splitSubs = prof.querySelectorAll(".bento-split-item .bs-sub");
+      const wantGoals = [n(agg.realmadrid.goals), n(t.country.goals), n(agg.manutd.goals), n(agg.alnassr.goals)];
+      const wantApps = [agg.realmadrid.apps, t.country.apps, agg.manutd.apps, agg.alnassr.apps];
+      splitVals.forEach((vEl, idx) => { if (idx < wantGoals.length) vEl.textContent = wantGoals[idx]; });
+      splitSubs.forEach((sEl, idx) => {
+        if (idx < wantApps.length) {
+          sEl.textContent = sEl.textContent.replace(/\d[\d.,]*/, String(wantApps[idx]));
+        }
+      });
+    } else {
+      const dob = new Date(p.born + "T00:00:00").toLocaleDateString(dict.locale || "en-GB", { day: "numeric", month: "long", year: "numeric" });
+      prof.innerHTML =
+        `<figure class="identity-photo"><picture><source srcset="/img/ronaldo-450.webp 1x, /img/ronaldo.webp 2x" type="image/webp"><img src="/img/ronaldo.jpg" alt="Cristiano Ronaldo" width="148" height="197" loading="eager" fetchpriority="high" decoding="async"></picture><figcaption class="photo-credit">Cristiano Ronaldo · Portugal & Al Nassr</figcaption></figure><div class="identity-main">` +
+        `<p class="identity-name">${esc(p.short)} <span class="jersey" aria-label="${dict.shirt10}">${p.number}</span></p>` +
+        `<p class="identity-meta">${dict.meta(p, dob)}</p>` +
+        `<dl class="identity-facts"><div><dt>${dict.roleLabel}</dt><dd>${esc(p.role)}</dd></div>` +
+        `<div><dt>${dict.teamsLabel}</dt><dd>${esc(p.teams.join(" · "))}</dd></div>` +
+        `<div><dt>${dict.nowLabel}</dt><dd>${esc(p.current.join(" · "))}</dd></div></dl></div>`;
+      prof.classList.add("identity--tight");
+    }
     if (!document.getElementById("quick-jump-nav")) {
       const quickJumpI18n = {
-        en: { goals: "Career Record", kpis: "KPIs & 1k Road", clubs: "Club Breakdown", faq: "FAQ" },
-        es: { goals: "Registro Oficial", kpis: "Métricas Clave", clubs: "Por Clubes", faq: "Preguntas" },
-        pt: { goals: "Registro Oficial", kpis: "Métricas", clubs: "Por Clubes", faq: "Perguntas" },
-        fr: { goals: "Bilan Officiel", kpis: "Chiffres Clés", clubs: "Par Clubs", faq: "FAQ" },
+        en: { goals: "Career Record", kpis: "Road to 1,000", clubs: "Club Breakdown", faq: "FAQ" },
+        es: { goals: "Registro Oficial", kpis: "Rumbo a 1.000", clubs: "Por Clubes", faq: "Preguntas" },
+        pt: { goals: "Registro Oficial", kpis: "Rumo a 1.000", clubs: "Por Clubes", faq: "Perguntas" },
+        fr: { goals: "Bilan Officiel", kpis: "Cap des 1 000", clubs: "Par Clubs", faq: "FAQ" },
+        ro: { goals: "Bilanț Oficial", kpis: "Drumul spre 1.000", clubs: "Pe Cluburi", faq: "Întrebări" },
+        uz: { goals: "Rasmiy Jadval", kpis: "1 000 Gol Sari", clubs: "Klublar", faq: "Savollar" },
+        ar: { goals: "السجل الرسمي", kpis: "الطريق إلى 1000", clubs: "الأندية", faq: "الأسئلة" },
       };
       const qj = quickJumpI18n[lang] || quickJumpI18n.en;
       const qjBar = document.createElement("nav");
@@ -3532,36 +3548,49 @@ function renderHome(d) {
       qjBar.className = "quick-jump-bar";
       qjBar.setAttribute("aria-label", "Section quick jump");
       qjBar.innerHTML =
-        `<a href="#ronaldo-total-goals" class="qj-pill">⚽ <span>${qj.goals}</span></a>` +
-        `<a href="#kpis" class="qj-pill">📊 <span>${qj.kpis}</span></a>` +
-        `<a href="#byclub" class="qj-pill">👕 <span>${qj.clubs}</span></a>` +
-        `<a href="#faq" class="qj-pill">❓ <span>${qj.faq}</span></a>`;
-      prof.after(qjBar);
+        `<a href="#ronaldo-total-goals" class="qj-pill"><span>${qj.goals}</span></a>` +
+        `<a href="#road-1000" class="qj-pill"><span>${qj.kpis}</span></a>` +
+        `<a href="#byclub" class="qj-pill"><span>${qj.clubs}</span></a>` +
+        `<a href="#faq" class="qj-pill"><span>${qj.faq}</span></a>`;
+      (prof.closest(".hero-bento") || prof).after(qjBar);
     }
   }
 
   const kpis = el("kpis");
-  function kpi(l, v, s) { return `<div class="kpi"><span class="kpi-label">${l}</span><span class="kpi-value">${v}</span><span class="kpi-note">${s}</span></div>`; }
   if (kpis) {
-    const togo = 1000 - t.goals;
-    const done = d.calendarYears.filter((r) => !r.provisional);
-    const last3 = done.slice(-3);
-    const pace = last3.reduce((s, r) => s + r.goals, 0) / last3.length;
-    const projYear = done[done.length - 1].year + Math.max(1, Math.ceil(togo / pace));
-    kpis.innerHTML =
-      kpi(dict.kpiCareer, n(t.goals), dict.kpiCareerNote(t.goalsPerGame, seasons)) +
-      kpi(dict.kpiApps, n(t.apps), dict.kpiAppsNote(n(t.clubs.apps), n(t.country.apps))) +
-      kpi(dict.kpiArg, n(t.country.goals), dict.kpiArgNote(gpg(t.country.goals, t.country.apps), n(t.country.apps))) +
-      kpi(dict.kpiTrophies, String(LIVE.trophies), dict.kpiTrophiesNote(lang)) +
-      `<div class="kpi progress"><span class="kpi-label">${dict.kpiRoad}</span>` +
-      `<span class="kpi-value">${n(t.goals)} <small style="font-size:1rem;color:var(--muted)">/ 1,000</small></span>` +
-      `<div class="progress-track"><div class="progress-fill" style="width:${(t.goals / 10).toFixed(1)}%"></div></div>` +
-      `<span class="kpi-note">${dict.kpiRoadNote(togo, projYear, pace)}</span></div>`;
-    kpis.classList.add("kpi--hero");
-    if (!el("copyStats")) {
-      kpis.insertAdjacentHTML("afterend",
-        `<div class="share-row"><button type="button" class="btn-primary" id="copyStats">${dict.copyStatsBtn}</button>` +
-        `<span class="share-msg" id="copyMsg" role="status" aria-live="polite"></span></div>`);
+    const existingNums = kpis.querySelectorAll(".kpi-num");
+    if (existingNums.length === 6) {
+      const sep = (lang === "fr" || lang === "uz") ? " " : (lang === "es" || lang === "pt" || lang === "ro") ? "." : ",";
+      const fmtGrp = (val) => String(val).replace(/\B(?=(\d{3})+(?!\d))/g, sep);
+      const want6 = [String(t.goals), String(LIVE.assists), fmtGrp(LIVE.ga), fmtGrp(t.apps), String(LIVE.trophies), String(t.country.goals)];
+      existingNums.forEach((sp, i) => { if (i < want6.length) sp.textContent = want6[i]; });
+      const r1000Foot = document.querySelector("#road-1000 .road-1000-footer");
+      if (r1000Foot && !el("copyStats")) {
+        r1000Foot.insertAdjacentHTML("beforeend",
+          `<div class="bento-footer-actions"><button type="button" class="btn-primary btn-copy-inline" id="copyStats">${dict.copyStatsBtn}</button><span class="share-msg" id="copyMsg" role="status" aria-live="polite"></span></div>`);
+      }
+    } else {
+      function kpi(l, v, s) { return `<div class="kpi"><span class="kpi-label">${l}</span><span class="kpi-value">${v}</span><span class="kpi-note">${s}</span></div>`; }
+      const togo = 1000 - t.goals;
+      const done = d.calendarYears.filter((r) => !r.provisional);
+      const last3 = done.slice(-3);
+      const pace = last3.reduce((s, r) => s + r.goals, 0) / last3.length;
+      const projYear = done[done.length - 1].year + Math.max(1, Math.ceil(togo / pace));
+      kpis.innerHTML =
+        kpi(dict.kpiCareer, n(t.goals), dict.kpiCareerNote(t.goalsPerGame, seasons)) +
+        kpi(dict.kpiApps, n(t.apps), dict.kpiAppsNote(n(t.clubs.apps), n(t.country.apps))) +
+        kpi(dict.kpiArg, n(t.country.goals), dict.kpiArgNote(gpg(t.country.goals, t.country.apps), n(t.country.apps))) +
+        kpi(dict.kpiTrophies, String(LIVE.trophies), dict.kpiTrophiesNote(lang)) +
+        `<div class="kpi progress"><span class="kpi-label">${dict.kpiRoad}</span>` +
+        `<span class="kpi-value">${n(t.goals)} <small style="font-size:1rem;color:var(--muted)">/ 1,000</small></span>` +
+        `<div class="progress-track"><div class="progress-fill" style="width:${(t.goals / 10).toFixed(1)}%"></div></div>` +
+        `<span class="kpi-note">${dict.kpiRoadNote(togo, projYear, pace)}</span></div>`;
+      kpis.classList.add("kpi--hero");
+      if (!el("copyStats")) {
+        kpis.insertAdjacentHTML("afterend",
+          `<div class="share-row"><button type="button" class="btn-primary" id="copyStats">${dict.copyStatsBtn}</button>` +
+          `<span class="share-msg" id="copyMsg" role="status" aria-live="polite"></span></div>`);
+      }
     }
   }
 
