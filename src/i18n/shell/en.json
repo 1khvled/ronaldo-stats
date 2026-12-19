@@ -218,14 +218,14 @@
   "pages": [
    "ronaldo-vs-messi"
   ],
-  "ctx": "184 vs 110  [), hat-tricks (] 67 vs 62"
+  "ctx": "185 vs 110  [), hat-tricks (] 67 vs 62"
  },
  "), penalties (": {
   "count": 1,
   "pages": [
    "ronaldo-vs-messi"
   ],
-  "ctx": "1,348 vs 1,184  [), penalties (] 184 vs 110"
+  "ctx": "1,348 vs 1,184  [), penalties (] 185 vs 110"
  },
  "), the appearance count (": {
   "count": 1,
@@ -323,7 +323,7 @@
   "pages": [
    "ronaldo-vs-messi"
   ],
-  "ctx": "direct free kicks (67 vs 66)  [. Every row is a published total; the ranking is left to the reader.] ⚔️ LIVE FAN POLL"
+  "ctx": "direct free kicks (67 vs 66)  [. Every row is a published total; the ranking is left to the reader.] All-Time Senior Career Totals"
  },
  ". Every title, club by club, with the years won.": {
   "count": 1,
@@ -877,13 +877,6 @@
   ],
   "ctx": "500 Goals  [18 Apr 2017] Fifth Ballon d'Or and a 100th Champions League goal"
  },
- "184 vs 110": {
-  "count": 1,
-  "pages": [
-   "ronaldo-vs-messi"
-  ],
-  "ctx": "), penalties (  [184 vs 110] ), hat-tricks ("
- },
  "185 from 222 (83.3%)": {
   "count": 1,
   "pages": [
@@ -897,6 +890,13 @@
    "index"
   ],
   "ctx": "Ronaldo has scored  [185 penalty goals] from 220 attempts across club and country (83.6% conversion)."
+ },
+ "185 vs 110": {
+  "count": 1,
+  "pages": [
+   "ronaldo-vs-messi"
+  ],
+  "ctx": "), penalties (  [185 vs 110] ), hat-tricks ("
  },
  "19 short": {
   "count": 1,
@@ -1865,13 +1865,6 @@
   ],
   "ctx": "His  [900th career goal] came on"
  },
- "937 Goals · 46 Trophies · 8 Ballons d'Or · 409 Assists": {
-  "count": 1,
-  "pages": [
-   "ronaldo-vs-messi"
-  ],
-  "ctx": "Lionel Messi  [937 Goals · 46 Trophies · 8 Ballons d'Or · 409 Assists] Vote Messi →"
- },
  "937 goals and 409 assists in 1,184 appearances": {
   "count": 1,
   "pages": [
@@ -1908,13 +1901,6 @@
    "trophies"
   ],
   "ctx": "Stats  [991 Career Goals] Search"
- },
- "991 Goals · 35 Trophies · 5 Ballons d'Or · 140 Champions League Goals": {
-  "count": 1,
-  "pages": [
-   "ronaldo-vs-messi"
-  ],
-  "ctx": "Cristiano Ronaldo  [991 Goals · 35 Trophies · 5 Ballons d'Or · 140 Champions League Goals] Vote Ronaldo →"
  },
  "991 Official Career Goals": {
   "count": 1,
@@ -2695,7 +2681,7 @@
   "pages": [
    "ronaldo-vs-messi"
   ],
-  "ctx": "Vote Messi →  [All-Time Senior Career Totals] Verified official senior career figures across club competitions and senior national teams. Ronaldo is the subject of the archive; Messi is the comparison."
+  "ctx": ". Every row is a published total; the ranking is left to the reader.  [All-Time Senior Career Totals] Verified official senior career figures across club competitions and senior national teams. Ronaldo is the subject of the archive; Messi is the comparison."
  },
  "All-Time World Records Inside These Numbers": {
   "count": 1,
@@ -3183,13 +3169,6 @@
   ],
   "ctx": "[attr aria-label]"
  },
- "Cast your vote below and see real-time global fan percentages:": {
-  "count": 1,
-  "pages": [
-   "ronaldo-vs-messi"
-  ],
-  "ctx": "Ronaldo or Messi? Cast Your Vote  [Cast your vote below and see real-time global fan percentages:] ⚡ THE RECORD GOALSCORER"
- },
  "Champions League Assists": {
   "count": 1,
   "pages": [
@@ -3517,7 +3496,7 @@
   "ctx": "Every career milestone, dated and in order, from 2002 to today.  [Counted by hand and checked twice against named sources.] How I put these numbers together"
  },
  "Cristiano Ronaldo": {
-  "count": 8,
+  "count": 6,
   "pages": [
    "index",
    "ronaldo-vs-messi"
@@ -6029,11 +6008,11 @@
   "ctx": "2016  [Lifts the] European Championship"
  },
  "Lionel Messi": {
-  "count": 6,
+  "count": 4,
   "pages": [
    "ronaldo-vs-messi"
   ],
-  "ctx": "[attr alt]"
+  "ctx": "Cristiano Ronaldo  [Lionel Messi] Leader"
  },
  "Lionel Messi has 21 World Cup goals in 26 matches, four of them in the knockout rounds. Cristiano Ronaldo has 11 goals across six World Cups, from 2006 to 2026, and in 2026 he became the first man to score at six of them. Messi leads the goal count by 10.": {
   "count": 1,
@@ -7333,13 +7312,6 @@
    "timeline"
   ],
   "ctx": "[attr data-label]"
- },
- "Ronaldo or Messi? Cast Your Vote": {
-  "count": 1,
-  "pages": [
-   "ronaldo-vs-messi"
-  ],
-  "ctx": "⚔️ LIVE FAN POLL  [Ronaldo or Messi? Cast Your Vote] Cast your vote below and see real-time global fan percentages:"
  },
  "Ronaldo scored 18 El Clásico goals for Real Madrid between 2009 and 2018. The archive does not carry a verified match-by-match split of those goals by competition, nor a Clásico appearance count, so it publishes the goal total rather than an estimated split.": {
   "count": 1,
@@ -8714,34 +8686,6 @@
   ],
   "ctx": ": 2008 with Manchester United, then 2014, 2016, 2017 and 2018 with Real Madrid.  [Visual Trophy Cabinet] Ballon d'Or — 5"
  },
- "Vote Messi →": {
-  "count": 1,
-  "pages": [
-   "ronaldo-vs-messi"
-  ],
-  "ctx": "937 Goals · 46 Trophies · 8 Ballons d'Or · 409 Assists  [Vote Messi →] All-Time Senior Career Totals"
- },
- "Vote Ronaldo →": {
-  "count": 1,
-  "pages": [
-   "ronaldo-vs-messi"
-  ],
-  "ctx": "991 Goals · 35 Trophies · 5 Ballons d'Or · 140 Champions League Goals  [Vote Ronaldo →] 🎯 THE RECORD ASSIST-MAKER"
- },
- "Vote for Cristiano Ronaldo": {
-  "count": 1,
-  "pages": [
-   "ronaldo-vs-messi"
-  ],
-  "ctx": "[attr aria-label]"
- },
- "Vote for Lionel Messi": {
-  "count": 1,
-  "pages": [
-   "ronaldo-vs-messi"
-  ],
-  "ctx": "[attr aria-label]"
- },
  "Watch the 2010-11 Goals ⚽": {
   "count": 1,
   "pages": [
@@ -8958,13 +8902,6 @@
    "ronaldo-vs-messi"
   ],
   "ctx": "In 36 club meetings, Messi's sides won 16, Ronaldo's won 11, and 9 were drawn. The archive records the results and leaves the verdict to the reader.  [Who has won more trophies and Ballons d'Or?] ▾"
- },
- "Who is the Greatest of All Time (GOAT)?": {
-  "count": 1,
-  "pages": [
-   "ronaldo-vs-messi"
-  ],
-  "ctx": "[attr aria-label]"
  },
  "Who performed better at the FIFA World Cup: Ronaldo or Messi?": {
   "count": 1,
@@ -10035,13 +9972,6 @@
   ],
   "ctx": "🏆 International Records  [⚔️ 36 Direct Matches] ❓ Frequently Asked Questions"
  },
- "⚔️ LIVE FAN POLL": {
-  "count": 1,
-  "pages": [
-   "ronaldo-vs-messi"
-  ],
-  "ctx": ". Every row is a published total; the ranking is left to the reader.  [⚔️ LIVE FAN POLL] Ronaldo or Messi? Cast Your Vote"
- },
  "⚔️ REAL MADRID 2009–2018 · 18 EL CLÁSICO GOALS": {
   "count": 1,
   "pages": [
@@ -10076,13 +10006,6 @@
    "index"
   ],
   "ctx": "National Team · 234 caps  [⚡ Scoring Pace:] 0.73 goals/game"
- },
- "⚡ THE RECORD GOALSCORER": {
-  "count": 1,
-  "pages": [
-   "ronaldo-vs-messi"
-  ],
-  "ctx": "Cast your vote below and see real-time global fan percentages:  [⚡ THE RECORD GOALSCORER] Cristiano Ronaldo"
  },
  "⚪ Real Madrid (4)": {
   "count": 1,
@@ -10252,13 +10175,6 @@
    "dashboard"
   ],
   "ctx": "Provisional compiled tally &mdash; career totals for all teams combined, pending a full hand count.  [🎯 Scoring Breakdown by Method / Finish] Open Play"
- },
- "🎯 THE RECORD ASSIST-MAKER": {
-  "count": 1,
-  "pages": [
-   "ronaldo-vs-messi"
-  ],
-  "ctx": "Vote Ronaldo →  [🎯 THE RECORD ASSIST-MAKER] Lionel Messi"
  },
  "🎯 TROPHY & RECORDS TRIVIA": {
   "count": 1,

@@ -2201,64 +2201,6 @@ function initFanArcade() {
   }
 
   // 6. Hook Global GOAT Vote Controller
-  initGlobalGoatPoll();
-}
-
-function initGlobalGoatPoll() {
-  const voteBtns = document.querySelectorAll(".btn-vote-candidate");
-  if (!voteBtns.length) return;
-
-  const VOTE_KEY = "ronaldostat_goat_vote";
-  const renderVoteResults = (voted) => {
-    const baseRonaldo = 18450 + (voted === "ronaldo" ? 1 : 0);
-    const baseMessi = 6820 + (voted === "messi" ? 1 : 0);
-    const messiPct = Math.round((baseMessi / total) * 100);
-    const ronaldoPct = 100 - messiPct;
-
-    document.querySelectorAll(".goat-vote-buttons").forEach((box) => (box.style.display = "none"));
-    document.querySelectorAll(".goat-vote-results").forEach((resBox) => {
-      resBox.style.display = "block";
-      resBox.innerHTML = `
-        <div class="goat-results-wrap animate-pop">
-          <div class="goat-bar-row">
-            <span class="bar-candidate-title">⚡ Ronaldo (<b>${ronaldoPct}%</b>)</span>
-            <div class="goat-bar-track">
-              <div class="goat-bar-fill ronaldo" style="width:${ronaldoPct}%;"></div>
-            </div>
-            <span class="bar-vote-count">${baseRonaldo.toLocaleString()} votes</span>
-          </div>
-          <div class="goat-bar-row">
-            <span class="bar-candidate-title">🐐 Messi (<b>${messiPct}%</b>)</span>
-            <div class="goat-bar-track">
-              <div class="goat-bar-fill messi" style="width:${messiPct}%;"></div>
-            </div>
-            <span class="bar-vote-count">${baseMessi.toLocaleString()} votes</span>
-          </div>
-          <div class="goat-vote-meta">
-            <span class="vote-confirmed-tag">✓ Your vote was recorded! (${total.toLocaleString()} total community votes)</span>
-            <a href="https://twitter.com/intent/tweet?text=${encodeURIComponent(`I just voted in the Cristiano Ronaldo vs Lionel Messi GOAT poll on RonaldoStats! Compare their official 991 vs 937 career stats:`)}&url=${encodeURIComponent(window.location.href)}" target="_blank" rel="noopener noreferrer" class="btn-share-poll-vote">
-              <span>🐦 Share Verdict</span>
-            </a>
-          </div>
-        </div>
-      `;
-    });
-  };
-
-  try {
-    const existingVote = localStorage.getItem(VOTE_KEY);
-    if (existingVote) renderVoteResults(existingVote);
-  } catch (_) {}
-
-  voteBtns.forEach((btn) => {
-    btn.onclick = () => {
-      const choice = btn.getAttribute("data-vote");
-      try {
-        localStorage.setItem(VOTE_KEY, choice);
-      } catch (_) {}
-      renderVoteResults(choice);
-    };
-  });
 }
 
 function initAchievementsQuiz() {
@@ -2671,7 +2613,6 @@ function initLanguageAndMobileTopBar() {
     initPortugalFarewellTribute();
     initPortugalStreamNotification();
     initFanArcade();
-    initGlobalGoatPoll();
   } catch (_) {}
 
   // 4. Device & Location-Based Language View Detection
@@ -7156,7 +7097,7 @@ function initRivalryModeTabs(d) {
   const finalsRows = [
     { lbl: r.wcG, rNum: rWC.goals || 0, mNum: mWC.goals || 0, rDisp: String(rWC.goals || 0), mDisp: String(mWC.goals || 0) },
     { lbl: r.wcA, rNum: 2, mNum: mWC.assists || 0, rDisp: "2", mDisp: String(mWC.assists || 0) },
-    { lbl: r.wcGb, rNum: 1, mNum: 2, rDisp: "1", mDisp: "2" },
+    { lbl: r.wcGb, rNum: 0, mNum: 2, rDisp: "0", mDisp: "2" },
     { lbl: r.finalsG, rNum: rFin.goals || 0, mNum: mFin.goals || 0, rDisp: String(rFin.goals || 0), mDisp: String(mFin.goals || 0) },
     { lbl: r.trophies, rNum: rTrophies, mNum: mTrophies, rDisp: String(rTrophies), mDisp: String(mTrophies) },
     { lbl: r.h2h, rNum: 11, mNum: 16, rDisp: "11", mDisp: "16" }
@@ -7225,56 +7166,68 @@ function initBentoEraExplorer(d) {
   }));
 
   const ERA_DATA = {
-    all: { nums: [LIVE.goals, LIVE.assists, LIVE.apps, 1348, LIVE.trophies, 5], subs: null },
+    all: { nums: [LIVE.goals, LIVE.assists, LIVE.ga, LIVE.apps, LIVE.trophies, LIVE.argGoals], subs: null },
     madrid: {
-      nums: [450, 152, 438, 438, 15, 3],
+      nums: [450, 152, 602, 438, 15, 4],
       subs: {
-        en: ["2009–2018 · Club Record", "152 Official Assists", "1.37 Goals / Match", "438 Official Matches", "3× UCL · 4× Ballon d'Or", "2009–2018 Era"],
-        es: ["2009–2018 · Récord del Club", "152 Asistencias Oficiales", "1,37 Goles / Partido", "438 Partidos", "3× UCL · 4× Balón de Oro", "Etapa 2009–2018"],
-        pt: ["2009–2018 · Recorde do Clube", "152 Assistências Oficiais", "1,37 Gols / Jogo", "438 Jogos", "3× UCL · 4× Bola de Ouro", "Era 2009–2018"],
-        fr: ["2009–2018 · Record du Club", "152 Passes Officielles", "1,37 But / Match", "438 Matchs", "3× LDC · 4× Ballon d'Or", "Ère 2009–2018"],
-        ro: ["2009–2018 · Record Club", "152 Pase Oficiale", "1,37 Goluri / Meci", "438 Meciuri", "3× UCL · 4× Balon de Aur", "Era 2009–2018"],
-        uz: ["2009–2018 · Klub Rekordi", "152 Rasmiy Assist", "1,37 Gol / O'yin", "438 O'yin", "3× ECHL · 4× Oltin To'p", "2009–2018 Davri"],
-        ar: ["2009–2018 · رقم قياسي", "152 تمريرة حاسمة", "1.37 هدف / مباراة", "438 مباراة", "3 أبطال أوروبا · 4 كرات ذهبية", "فترة 2009–2018"]
+        en: ["2009–2018 · Club Record", "152 Official Assists", "1.37 G+A / Match", "438 Official Matches", "4× UCL · 4× Ballon d'Or", "2009–2018 Era"],
+        es: ["2009–2018 · Récord del Club", "152 Asistencias Oficiales", "1,37 G+A / Partido", "438 Partidos", "4× UCL · 4× Balón de Oro", "Etapa 2009–2018"],
+        pt: ["2009–2018 · Recorde do Clube", "152 Assistências Oficiais", "1,37 G+A / Jogo", "438 Jogos", "4× UCL · 4× Bola de Ouro", "Era 2009–2018"],
+        fr: ["2009–2018 · Record du Club", "152 Passes Officielles", "1,37 G+P / Match", "438 Matchs", "4× LDC · 4× Ballon d'Or", "Ère 2009–2018"],
+        ro: ["2009–2018 · Record Club", "152 Pase Oficiale", "1,37 G+A / Meci", "438 Meciuri", "4× UCL · 4× Balon de Aur", "Era 2009–2018"],
+        uz: ["2009–2018 · Klub Rekordi", "152 Rasmiy Assist", "1,37 G+A / O'yin", "438 O'yin", "4× ECHL · 4× Oltin To'p", "2009–2018 Davri"],
+        ar: ["2009–2018 · رقم قياسي", "152 تمريرة حاسمة", "1.37 مساهمة / مباراة", "438 مباراة", "4 أبطال أوروبا · 4 كرات ذهبية", "فترة 2009–2018"]
       }
     },
     portugal: {
-      nums: [LIVE.argGoals, 14, LIVE.argCaps, LIVE.argCaps, LIVE.tPortugal, 3],
+      nums: [LIVE.argGoals, 14, LIVE.argGoals + 14, LIVE.argCaps, 3, LIVE.argGoals],
       subs: {
-        en: ["2003–2026 · All-Time #1", "14 Official Assists", "0.62 Goals / Match", "234 Senior Caps", "Euro · Nations League · WC", "2003–2026 Era"],
-        es: ["2003–2026 · N.º 1 Histórico", "14 Asistencias Oficiales", "0,62 Goles / Partido", "234 Partidos", "Euro · Nations League · Mundial", "Etapa 2003–2026"],
-        pt: ["2003–2026 · Nº 1 Histórico", "14 Assistências Oficiais", "0,62 Gols / Jogo", "234 Jogos", "Euro · Liga das Nações · Copa", "Era 2003–2026"],
-        fr: ["2003–2026 · N°1 Historique", "14 Passes Officielles", "0,62 But / Match", "234 Sélections", "Euro · Ligue des Nations · Coupe", "Ère 2003–2026"],
-        ro: ["2003–2026 · Lider Istoric", "14 Pase Oficiale", "0,62 Goluri / Meci", "234 Meciuri", "Euro · Nations League · CM", "Era 2003–2026"],
-        uz: ["2003–2026 · Tarixiy #1", "14 Rasmiy Assist", "0,62 Gol / O'yin", "234 O'yin", "Yevro · Millatlar ligasi · JCH", "2003–2026 Davri"],
-        ar: ["2003–2026 · الهداف التاريخي", "14 تمريرة حاسمة", "0.62 هدف / مباراة", "234 مباراة", "يورو · أمم الأوروبية · مونديال", "فترة 2003–2026"]
+        en: ["2003–2026 · All-Time #1", "14 Official Assists", "0.68 G+A / Match", `${LIVE.argCaps} Senior Caps`, "Euro 2016 · 2× Nations League", "2003–2026 Era"],
+        es: ["2003–2026 · N.º 1 Histórico", "14 Asistencias Oficiales", "0,68 G+A / Partido", `${LIVE.argCaps} Partidos`, "Euro 2016 · 2× Nations League", "Etapa 2003–2026"],
+        pt: ["2003–2026 · Nº 1 Histórico", "14 Assistências Oficiais", "0,68 G+A / Jogo", `${LIVE.argCaps} Jogos`, "Euro 2016 · 2× Liga das Nações", "Era 2003–2026"],
+        fr: ["2003–2026 · N°1 Historique", "14 Passes Officielles", "0,68 G+P / Match", `${LIVE.argCaps} Sélections`, "Euro 2016 · 2× Ligue des Nations", "Ère 2003–2026"],
+        ro: ["2003–2026 · Lider Istoric", "14 Pase Oficiale", "0,68 G+A / Meci", `${LIVE.argCaps} Meciuri`, "Euro 2016 · 2× Nations League", "Era 2003–2026"],
+        uz: ["2003–2026 · Tarixiy #1", "14 Rasmiy Assist", "0,68 G+A / O'yin", `${LIVE.argCaps} O'yin`, "Yevro 2016 · 2× Millatlar ligasi", "2003–2026 Davri"],
+        ar: ["2003–2026 · الهداف التاريخي", "14 تمريرة حاسمة", "0.68 مساهمة / مباراة", `${LIVE.argCaps} مباراة`, "يورو 2016 · 2× دوري الأمم", "فترة 2003–2026"]
+      }
+    },
+    "man-utd": {
+      nums: [145, 66, 211, 346, 9, 1],
+      subs: {
+        en: ["2003–09 & 2021–22", "66 Official Assists", "0.61 G+A / Match", "346 Official Matches", "3× PL · 1× UCL · Ballon d'Or", "Two Spells"],
+        es: ["2003–09 y 2021–22", "66 Asistencias Oficiales", "0,61 G+A / Partido", "346 Partidos", "3× PL · 1× UCL · Balón de Oro", "Dos Etapas"],
+        pt: ["2003–09 e 2021–22", "66 Assistências Oficiais", "0,61 G+A / Jogo", "346 Jogos", "3× PL · 1× UCL · Bola de Ouro", "Duas Passagens"],
+        fr: ["2003–09 & 2021–22", "66 Passes Officielles", "0,61 G+P / Match", "346 Matchs", "3× PL · 1× LDC · Ballon d'Or", "Deux Passages"],
+        ro: ["2003–09 & 2021–22", "66 Pase Oficiale", "0,61 G+A / Meci", "346 Meciuri", "3× PL · 1× UCL · Balon de Aur", "Două Perioade"],
+        uz: ["2003–09 va 2021–22", "66 Rasmiy Assist", "0,61 G+A / O'yin", "346 O'yin", "3× APL · 1× ECHL · Oltin To'p", "Ikki Davr"],
+        ar: ["2003–09 و2021–22", "66 تمريرة حاسمة", "0.61 مساهمة / مباراة", "346 مباراة", "3 بريميرليغ · أبطال أوروبا · كرة ذهبية", "فترتان"]
       }
     },
     alnassr: {
-      nums: [LIVE.alnassrGoals, 9, LIVE.alnassrApps, LIVE.alnassrApps, LIVE.tAlNassr, 0],
+      nums: [LIVE.alnassrGoals, 9, LIVE.alnassrGoals + 9, LIVE.alnassrApps, 2, 0],
       subs: {
-        en: ["2023–2026 · Club Record", "9 Official Assists", "0.86 Goals / Match", "161 Official Matches", "Arab Club Champions Cup", "2023–2026 Era"],
-        es: ["2023–2026 · Récord del Club", "9 Asistencias Oficiales", "0,86 Goles / Partido", "161 Partidos", "Copa de Campeones Árabes", "Etapa 2023–2026"],
-        pt: ["2023–2026 · Recorde do Clube", "9 Assistências Oficiais", "0,86 Gols / Jogo", "161 Jogos", "Copa Árabe de Clubes", "Era 2023–2026"],
-        fr: ["2023–2026 · Record du Club", "9 Passes Officielles", "0,86 But / Match", "161 Matchs", "Coupe Arabe des Clubs", "Ère 2023–2026"],
-        ro: ["2023–2026 · Record Club", "9 Pase Oficiale", "0,86 Goluri / Meci", "161 Meciuri", "Cupa Campionilor Arabi", "Era 2023–2026"],
-        uz: ["2023–2026 · Klub Rekordi", "9 Rasmiy Assist", "0,86 Gol / O'yin", "161 O'yin", "Arab Klublar Chempionati", "2023–2026 Davri"],
-        ar: ["2023–2026 · رقم قياسي", "9 تمريرات حاسمة", "0.86 هدف / مباراة", "161 مباراة", "كأس أبطال الأندية العربية", "فترة 2023–2026"]
+        en: ["2023–2026 · Club Record", "9 Official Assists", "0.93 G+A / Match", `${LIVE.alnassrApps} Official Matches`, "Saudi Pro League · Arab Cup", "2023–2026 Era"],
+        es: ["2023–2026 · Récord del Club", "9 Asistencias Oficiales", "0,93 G+A / Partido", `${LIVE.alnassrApps} Partidos`, "Saudi Pro League · Copa Árabe", "Etapa 2023–2026"],
+        pt: ["2023–2026 · Recorde do Clube", "9 Assistências Oficiais", "0,93 G+A / Jogo", `${LIVE.alnassrApps} Jogos`, "Saudi Pro League · Copa Árabe", "Era 2023–2026"],
+        fr: ["2023–2026 · Record du Club", "9 Passes Officielles", "0,93 G+P / Match", `${LIVE.alnassrApps} Matchs`, "Saudi Pro League · Coupe Arabe", "Ère 2023–2026"],
+        ro: ["2023–2026 · Record Club", "9 Pase Oficiale", "0,93 G+A / Meci", `${LIVE.alnassrApps} Meciuri`, "Saudi Pro League · Cupa Arabă", "Era 2023–2026"],
+        uz: ["2023–2026 · Klub Rekordi", "9 Rasmiy Assist", "0,93 G+A / O'yin", `${LIVE.alnassrApps} O'yin`, "Saudiya Pro Ligasi · Arab Kubogi", "2023–2026 Davri"],
+        ar: ["2023–2026 · رقم قياسي", "9 تمريرات حاسمة", "0.93 مساهمة / مباراة", `${LIVE.alnassrApps} مباراة`, "دوري روشن · كأس العرب", "فترة 2023–2026"]
       }
     }
   };
 
   const ERA_LABELS = {
-    en: { aria: "Filter career KPIs by team era", all: `All Career (${LIVE.goals})`, madrid: "Real Madrid (450)", portugal: "Portugal (146)", alnassr: "Al Nassr (140)" },
-    es: { aria: "Filtrar estadísticas por etapa", all: `Carrera (${LIVE.goals})`, madrid: "Real Madrid (450)", portugal: "Portugal (146)", alnassr: "Al Nassr (140)" },
-    pt: { aria: "Filtrar estatísticas por equipe", all: `Carreira (${LIVE.goals})`, madrid: "Real Madrid (450)", portugal: "Portugal (146)", alnassr: "Al Nassr (140)" },
-    fr: { aria: "Filtrer les statistiques par équipe", all: `Carrière (${LIVE.goals})`, madrid: "Real Madrid (450)", portugal: "Portugal (146)", alnassr: "Al Nassr (140)" },
-    ro: { aria: "Filtrează statisticile după echipă", all: `Carieră (${LIVE.goals})`, madrid: "Real Madrid (450)", portugal: "Portugal (146)", alnassr: "Al Nassr (140)" },
-    uz: { aria: "Statistikani jamoa bo'yicha filtrlash", all: `Karyera (${LIVE.goals})`, madrid: "Real Madrid (450)", portugal: "Portugaliya (146)", alnassr: "Al Nassr (140)" },
-    ar: { aria: "تصفية الإحصائيات حسب الفريق", all: `المسيرة (${LIVE.goals})`, madrid: "ريال مدريد (450)", portugal: "البرتغال (146)", alnassr: "النصر (140)" }
+    en: { aria: "Filter career KPIs by team era", all: `All Career (${LIVE.goals})`, madrid: "Real Madrid (450)", portugal: `Portugal (${LIVE.argGoals})`, "man-utd": "Man Utd (145)", alnassr: `Al Nassr (${LIVE.alnassrGoals})` },
+    es: { aria: "Filtrar estadísticas por etapa", all: `Carrera (${LIVE.goals})`, madrid: "Real Madrid (450)", portugal: `Portugal (${LIVE.argGoals})`, "man-utd": "Man Utd (145)", alnassr: `Al Nassr (${LIVE.alnassrGoals})` },
+    pt: { aria: "Filtrar estatísticas por equipe", all: `Carreira (${LIVE.goals})`, madrid: "Real Madrid (450)", portugal: `Portugal (${LIVE.argGoals})`, "man-utd": "Man Utd (145)", alnassr: `Al Nassr (${LIVE.alnassrGoals})` },
+    fr: { aria: "Filtrer les statistiques par équipe", all: `Carrière (${LIVE.goals})`, madrid: "Real Madrid (450)", portugal: `Portugal (${LIVE.argGoals})`, "man-utd": "Man Utd (145)", alnassr: `Al Nassr (${LIVE.alnassrGoals})` },
+    ro: { aria: "Filtrează statisticile după echipă", all: `Carieră (${LIVE.goals})`, madrid: "Real Madrid (450)", portugal: `Portugal (${LIVE.argGoals})`, "man-utd": "Man Utd (145)", alnassr: `Al Nassr (${LIVE.alnassrGoals})` },
+    uz: { aria: "Statistikani jamoa bo'yicha filtrlash", all: `Karyera (${LIVE.goals})`, madrid: "Real Madrid (450)", portugal: `Portugaliya (${LIVE.argGoals})`, "man-utd": "Man Utd (145)", alnassr: `Al Nassr (${LIVE.alnassrGoals})` },
+    ar: { aria: "تصفية الإحصائيات حسب الفريق", all: `المسيرة (${LIVE.goals})`, madrid: "ريال مدريد (450)", portugal: `البرتغال (${LIVE.argGoals})`, "man-utd": "مان يونايتد (145)", alnassr: `النصر (${LIVE.alnassrGoals})` }
   };
   const labels = ERA_LABELS[lang] || ERA_LABELS.en;
-  const ERA_KEYS = ["all", "madrid", "portugal", "alnassr"];
+  const ERA_KEYS = ["all", "madrid", "portugal", "man-utd", "alnassr"];
 
   const filterBar = document.createElement("div");
   filterBar.id = "bento-era-filter";
@@ -7378,39 +7331,39 @@ function initRoad1000Simulator(d) {
   const remaining = Math.max(0, 1000 - goals);
   const SIM_I18N = {
     en: { aria: "Scoring pace projection scenarios", pills: [
-      { id: "career", label: "Career 0.73/g", rate: 0.73, window: "Late 2027" },
-      { id: "nassr", label: "Al Nassr 0.86/g", rate: 0.86, window: "Mid 2027" },
-      { id: "conservative", label: "Conservative 0.60/g", rate: 0.60, window: "2028" }
+      { id: "career", label: "Career 0.74/g", rate: 0.74, window: "Early 2027" },
+      { id: "nassr", label: "Al Nassr 0.87/g", rate: 0.87, window: "Early 2027" },
+      { id: "conservative", label: "Conservative 0.60/g", rate: 0.60, window: "Spring 2027" }
     ], fmt: (rate, matches, win) => `Pace: <b>${rate.toFixed(2)} goals/game</b> · <b>${matches} matches</b> needed · Est: <b>${win}</b>` },
     es: { aria: "Simulador de ritmo hacia los 1.000 goles", pills: [
-      { id: "career", label: "Carrera 0,73/p", rate: 0.73, window: "Finales de 2027" },
-      { id: "nassr", label: "Al Nassr 0,86/p", rate: 0.86, window: "Mediados de 2027" },
-      { id: "conservative", label: "Conservador 0,60/p", rate: 0.60, window: "2028" }
+      { id: "career", label: "Carrera 0,74/p", rate: 0.74, window: "Principios de 2027" },
+      { id: "nassr", label: "Al Nassr 0,87/p", rate: 0.87, window: "Principios de 2027" },
+      { id: "conservative", label: "Conservador 0,60/p", rate: 0.60, window: "Primavera de 2027" }
     ], fmt: (rate, matches, win) => `Ritmo: <b>${rate.toFixed(2).replace(".", ",")} goles/partido</b> · <b>${matches} partidos</b> necesarios · Est.: <b>${win}</b>` },
     pt: { aria: "Simulador de ritmo rumo aos 1.000 gols", pills: [
-      { id: "career", label: "Carreira 0,73/j", rate: 0.73, window: "Fim de 2027" },
-      { id: "nassr", label: "Al Nassr 0,86/j", rate: 0.86, window: "Meio de 2027" },
-      { id: "conservative", label: "Conservador 0,60/j", rate: 0.60, window: "2028" }
+      { id: "career", label: "Carreira 0,74/j", rate: 0.74, window: "Início de 2027" },
+      { id: "nassr", label: "Al Nassr 0,87/j", rate: 0.87, window: "Início de 2027" },
+      { id: "conservative", label: "Conservador 0,60/j", rate: 0.60, window: "Primavera de 2027" }
     ], fmt: (rate, matches, win) => `Ritmo: <b>${rate.toFixed(2).replace(".", ",")} gols/jogo</b> · <b>${matches} jogos</b> necessários · Prev.: <b>${win}</b>` },
     fr: { aria: "Simulateur de rythme vers les 1 000 buts", pills: [
-      { id: "career", label: "Carrière 0,73/m", rate: 0.73, window: "Fin 2027" },
-      { id: "nassr", label: "Al Nassr 0,86/m", rate: 0.86, window: "Mi-2027" },
-      { id: "conservative", label: "Prudent 0,60/m", rate: 0.60, window: "2028" }
+      { id: "career", label: "Carrière 0,74/m", rate: 0.74, window: "Début 2027" },
+      { id: "nassr", label: "Al Nassr 0,87/m", rate: 0.87, window: "Début 2027" },
+      { id: "conservative", label: "Prudent 0,60/m", rate: 0.60, window: "Printemps 2027" }
     ], fmt: (rate, matches, win) => `Rythme : <b>${rate.toFixed(2).replace(".", ",")} buts/match</b> · <b>${matches} matchs</b> requis · Est. : <b>${win}</b>` },
     ro: { aria: "Simulator de ritm spre 1.000 de goluri", pills: [
-      { id: "career", label: "Carieră 0,73/m", rate: 0.73, window: "Sfârșit 2027" },
-      { id: "nassr", label: "Al Nassr 0,86/m", rate: 0.86, window: "Mijloc 2027" },
-      { id: "conservative", label: "Prudent 0,60/m", rate: 0.60, window: "2028" }
+      { id: "career", label: "Carieră 0,74/m", rate: 0.74, window: "Început 2027" },
+      { id: "nassr", label: "Al Nassr 0,87/m", rate: 0.87, window: "Început 2027" },
+      { id: "conservative", label: "Prudent 0,60/m", rate: 0.60, window: "Primăvară 2027" }
     ], fmt: (rate, matches, win) => `Ritm: <b>${rate.toFixed(2).replace(".", ",")} goluri/meci</b> · <b>${matches} meciuri</b> necesare · Est.: <b>${win}</b>` },
     uz: { aria: "1 000 gol sari sur'at simulyatori", pills: [
-      { id: "career", label: "Karyera 0,73/o'", rate: 0.73, window: "2027 oxiri" },
-      { id: "nassr", label: "Nassr 0,86/o'", rate: 0.86, window: "2027 o'rtasi" },
-      { id: "conservative", label: "Ehtiyotkor 0,60/o'", rate: 0.60, window: "2028" }
+      { id: "career", label: "Karyera 0,74/o'", rate: 0.74, window: "2027 boshi" },
+      { id: "nassr", label: "Nassr 0,87/o'", rate: 0.87, window: "2027 boshi" },
+      { id: "conservative", label: "Ehtiyotkor 0,60/o'", rate: 0.60, window: "2027 bahori" }
     ], fmt: (rate, matches, win) => `Sur'at: <b>${rate.toFixed(2).replace(".", ",")} gol/o'yin</b> · <b>${matches} ta o'yin</b> kerak · Taxmin: <b>${win}</b>` },
     ar: { aria: "محاكي وتيرة الوصول إلى 1000 هدف", pills: [
-      { id: "career", label: "المسيرة 0.73/م", rate: 0.73, window: "أواخر 2027" },
-      { id: "nassr", label: "النصر 0.86/م", rate: 0.86, window: "منتصف 2027" },
-      { id: "conservative", label: "متحفظ 0.60/م", rate: 0.60, window: "2028" }
+      { id: "career", label: "المسيرة 0.74/م", rate: 0.74, window: "أوائل 2027" },
+      { id: "nassr", label: "النصر 0.87/م", rate: 0.87, window: "أوائل 2027" },
+      { id: "conservative", label: "متحفظ 0.60/م", rate: 0.60, window: "ربيع 2027" }
     ], fmt: (rate, matches, win) => `الوتيرة: <b>${rate.toFixed(2)} هدف/مباراة</b> · المطلوب: <b>${matches} مباراة</b> · التوقع: <b>${win}</b>` }
   };
   const sim = SIM_I18N[lang] || SIM_I18N.en;
