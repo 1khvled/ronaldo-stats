@@ -354,3 +354,13 @@ property of their publishers and are reproduced for descriptive, editorial purpo
 
 - `public/img/era/al-nassr-lineup-2023.webp` — "(Tehran) Persepolis F.C. v Al Nassr FC, 19 September 2023 01.jpg", by M.Reza Abbasi / Foad Ashtari (Wikimedia Commons), licence: CC BY 4.0.
 - `public/img/era/era-2021-manutd.webp` — "Manchester United v Brentford, 2 May 2022 (15).jpg", by Ardfern (Wikimedia Commons), licence: CC BY-SA 4.0 (replaces earlier illustrative graphic).
+
+## Timeline unique Wikimedia Commons additions (2026-12-20)
+- `public/img/era/era-2002-sporting.webp`: Wikimedia Commons `Estádio José Alvalade antes do jogo Sporting - Arouca.jpg` (CC license via Wikipedia REST summary).
+- `public/img/era/era-2004-lisbon-luz.webp`: Wikimedia Commons `Estadio da Luz 2012.jpg` (CC license via Wikipedia REST summary).
+- `public/img/era/era-2006-mu-chelsea.webp`: Wikimedia Commons `File:Ronaldo - Manchester United vs Chelsea.jpg` (CC BY 2.0).
+- `public/img/era/era-2008-mu-freekick.webp`: Wikimedia Commons `File:Ronaldo free kick.jpg` (CC BY 2.0).
+- `public/img/era/era-2015-ucl-pitch.webp`: Wikimedia Commons `File:Cristiano Ronaldo (35480124482).jpg` (CC BY-SA 2.0).
+- `public/img/era/era-2015-ballon-pitch.webp`: Wikimedia Commons `File:Cristiano Ronaldo - Ballon d'Or.jpg` (CC BY 2.0).
+- `public/img/era/era-2016-real-match.webp`: Wikimedia Commons `File:Cristiano Ronaldo en partido.jpg` (CC BY-SA 4.0).
+- `public/img/era/era-2019-juve-atleti.webp`: Wikimedia Commons `File:Atlético de Madrid v Juventus, 10 August 2019 (4).jpg` (CC BY 2.0).
