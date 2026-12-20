@@ -256,10 +256,10 @@
   color: #fbbf24;
 }
 [data-theme="dark"] .gear-filter-btn.active {
-  background: #e3b93e;
-  border-color: #e3b93e;
-  color: #000000;
-  box-shadow: 0 2px 8px rgba(227, 185, 62, 0.35);
+  background: var(--brand, #b31217);
+  border-color: var(--brand, #b31217);
+  color: #ffffff;
+  box-shadow: none;
 }
 .gear-filter-btn:hover {
   border-color: var(--accent, #0e7cc0);
@@ -331,12 +331,12 @@
   border-color: var(--line, #2b2b2b);
 }
 .gear-card:hover {
-  transform: translateY(-4px);
-  border-color: rgba(14, 124, 192, 0.4);
+  transform: none;
+  border-color: var(--ink, #141614);
   box-shadow: none;
 }
 [data-theme="dark"] .gear-card:hover {
-  border-color: rgba(227, 185, 62, 0.45);
+  border-color: #52525b;
   box-shadow: none;
 }
 .gear-card-header {
@@ -364,9 +364,10 @@
   max-height: 100%;
   object-fit: contain;
   object-position: center;
+  background: #ffffff;
   display: block;
-  transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1);
-  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.06));
+  transition: transform 0.2s ease;
+  filter: none;
 }
 .gear-card:hover .gear-card-img {
   transform: scale(1.05);
@@ -698,5 +699,5 @@
 }
 
 /* Unified Editorial System Alignment (MessiStat 2.0 port) */
-.gear-impact-banner, .gear-card { border-radius: var(--radius, 10px) !important; box-shadow: var(--shadow-sm) !important; }
-.gear-filter-btn, .gear-amazon-btn { border-radius: var(--radius-sm, 6px) !important; }
+.gear-impact-banner, .gear-card { border-radius: 6px !important; box-shadow: none !important; }
+.gear-filter-btn, .gear-amazon-btn { border-radius: 4px !important; }

@@ -1403,42 +1403,33 @@ body[data-page="timeline"] .ch-photo .photo-credit { padding: 6px 2px 4px; }
     height: 18px;
     flex: 0 0 18px;
   }
-  .rail nav a span {
+  .rail nav a .rail-link-text {
     display: block !important;
-    font-size: 0.75rem;
-    font-weight: 700;
-    line-height: 1.1;
-    letter-spacing: 0.01em;
-    text-align: center;
-    white-space: nowrap;
-    opacity: 0.92;
-  }
-  .rail nav a span .nav-badge-hot {
-    display: none !important;
-  }
-  /* Truly localized mobile bottom rail labels */
-  .rail nav a span {
-    display: block !important;
-    font-size: 0.75rem !important;
-    font-weight: 700;
-    line-height: 1.2;
+    font-size: 0.7rem !important;
+    font-weight: 600;
+    line-height: 1.15;
     letter-spacing: 0;
     text-align: center;
     white-space: nowrap;
-    max-width: 116px;
+    max-width: 100%;
     overflow: hidden;
     text-overflow: ellipsis;
-    opacity: 0.95;
+    opacity: 0.92;
+  }
+  .rail nav a .rail-item-meta,
+  .rail nav a .nav-badge-hot,
+  .rail nav a span .nav-badge-hot {
+    display: none !important;
   }
   .rail nav a.on {
-    background: var(--brand);
-    color: #ffffff;
-    box-shadow: 0 2px 8px rgba(11, 111, 164, 0.35);
+    background: var(--brand-soft);
+    color: var(--brand-ink);
+    box-shadow: none;
   }
   [data-theme="dark"] .rail nav a.on {
-    background: var(--brand);
-    color: #090d16;
-    box-shadow: 0 2px 10px rgba(56, 189, 248, 0.4);
+    background: #1f1f24;
+    color: #fafafa;
+    box-shadow: none;
   }
   .theme-toggle {
     display: none !important;
@@ -1473,8 +1464,8 @@ body[data-page="timeline"] .ch-photo .photo-credit { padding: 6px 2px 4px; }
     height: 16px;
     flex: 0 0 16px;
   }
-  .rail nav a span {
-    font-size: 0.75rem;
+  .rail nav a .rail-link-text {
+    font-size: 0.68rem !important;
   }
   .wrap {
     padding: 12px 10px 32px;
@@ -1947,7 +1938,7 @@ body[data-page="timeline"] .tl-event.rec .tl-marker { border-color: var(--gold);
 [data-theme="dark"] svg.spark text.yr,
 [data-theme="dark"] svg.spark text.axis { fill: var(--muted); }
 [data-theme="dark"] svg.spark text.prov-label { fill: var(--faint); }
-[data-theme="dark"] svg.spark .cum { stroke: var(--sky); filter: drop-shadow(0 2px 4px rgba(56, 189, 248, 0.3)); }
+[data-theme="dark"] svg.spark .cum { stroke: var(--brand); filter: none; }
 [data-theme="dark"] svg.spark .cum-dot { fill: var(--brand); stroke: #090d16; }
 [data-theme="dark"] .donut-hole { fill: var(--ink); }
 [data-theme="dark"] .donut-sub { fill: var(--muted); }
@@ -6021,7 +6012,7 @@ p a, .kpi-note a, .figcap a, .qa-answer a, article p a, .card p a {
   background: linear-gradient(90deg, #d4af37 0%, #38bdf8 55%, #10b981 100%);
   position: relative;
   transition: width 1s cubic-bezier(0.16, 1, 0.3, 1);
-  box-shadow: 0 0 12px rgba(56, 189, 248, 0.4);
+  box-shadow: none;
 }
 .road-1000-pin {
   position: absolute;
@@ -10085,8 +10076,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   box-shadow: 0 4px 16px rgba(234, 179, 8, 0.35);
 }
 .btn-vote-candidate.ronaldo .candidate-avatar-wrap {
-  border-color: #38bdf8;
-  box-shadow: 0 4px 16px rgba(56, 189, 248, 0.35);
+  border-color: var(--brand);
+  box-shadow: none;
 }
 .candidate-avatar-img {
   width: 100%;
@@ -10564,7 +10555,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 
 /* ---------- 2. Selection colour matches theme ---------- */
 ::selection { background: var(--brand-soft); color: var(--ink); }
-[data-theme="dark"] ::selection { background: rgba(56, 189, 248, 0.3); color: #fff; }
+[data-theme="dark"] ::selection { background: rgba(239, 99, 104, 0.32); color: #fff; }
 
 /* ---------- 3. Visible focus ring for every keyboard control ---------- */
 :focus-visible {
@@ -13825,7 +13816,7 @@ dialog::backdrop {
    ========================================================================= */
 @media (min-width: 901px) {
   :root {
-    --rail-w: 232px;
+    --rail-w: 268px;
   }
 
   .rail {
@@ -14394,7 +14385,7 @@ dialog::backdrop {
   }
 
   html[data-rail="expanded"] {
-    --rail-w: 232px;
+    --rail-w: 268px;
   }
 
   html:not([data-rail="expanded"]) .rail {
@@ -16458,4 +16449,344 @@ html[dir="rtl"] .lang-card-option { text-align: right; }
 }
 .bento-right-stack .r1000-link {
   white-space: nowrap !important;
+}
+
+/* Wider expanded rail so "vs Real Madrid" and "Through the Years" never truncate */
+:root {
+  --rail-open: 272px;
+}
+
+/* Career in Pictures Gallery (Homepage) & Club Hub Photos */
+.career-gallery {
+  margin: 20px 0 24px;
+}
+.career-gallery .shead {
+  margin-bottom: 12px;
+}
+.career-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+.career-photo-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  overflow: hidden;
+  text-decoration: none;
+  color: var(--ink);
+  transition: border-color 0.14s ease;
+}
+.career-photo-card:hover {
+  border-color: var(--ink);
+  text-decoration: none;
+}
+[data-theme="dark"] .career-photo-card:hover {
+  border-color: #52525b;
+}
+.career-photo-card img {
+  display: block;
+  width: 100%;
+  height: auto !important;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: 50% 20%;
+  background: var(--surface-solid);
+}
+.cp-cap {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  padding: 9px 12px;
+  border-top: 1px solid var(--line-soft);
+}
+.cp-cap strong {
+  font-family: var(--font-head);
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.25;
+}
+.cp-cap span {
+  font-size: 0.76rem;
+  color: var(--muted);
+  font-weight: 500;
+}
+.hub-photo-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0 0 22px;
+}
+.hub-photo-card {
+  margin: 0;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  overflow: hidden;
+}
+.hub-photo-single {
+  margin: 0 0 22px;
+  max-width: 680px;
+}
+.hub-photo-card img {
+  display: block;
+  width: 100%;
+  height: auto !important;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: 50% 20%;
+  background: var(--surface-solid);
+}
+.hub-photo-card figcaption {
+  padding: 8px 12px;
+  font-size: 0.78rem;
+  color: var(--muted);
+  border-top: 1px solid var(--line-soft);
+}
+@media (max-width: 900px) {
+  .career-gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 600px) {
+  .career-gallery-grid,
+  .hub-photo-pair {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+
+/* =========================================================================
+   FINAL UI/UX BUG-SWEEP OVERRIDES (Mobile Bar, Rail Collapse, Contrast, Media)
+   ========================================================================= */
+
+/* 1. Never hide content with opacity:0 scroll-reveal (prevents blank black gaps) */
+.reveal,
+main.wrap > *,
+body[data-page="timeline"] .tl-reveal {
+  opacity: 1 !important;
+  transform: none !important;
+  animation: none !important;
+}
+
+/* 2. Collapsed sidebar: never show or clip section headings, even on hover */
+@media (min-width: 1100px) {
+  html[data-rail="collapsed"] .rail-nav-group-label,
+  html[data-rail="collapsed"] .rail:hover .rail-nav-group-label,
+  html[data-rail="collapsed"] .rail:focus-within .rail-nav-group-label,
+  html[data-rail="collapsed"] .rail nav a .rail-item-meta,
+  html[data-rail="collapsed"] .rail nav a .rail-link-text {
+    display: none !important;
+  }
+  html[data-rail="collapsed"] .rail {
+    overflow: hidden !important;
+  }
+}
+@media (min-width: 901px) and (max-width: 1099px) {
+  html:not([data-rail="expanded"]) .rail-nav-group-label,
+  html:not([data-rail="expanded"]) .rail:hover .rail-nav-group-label,
+  html:not([data-rail="expanded"]) .rail:focus-within .rail-nav-group-label,
+  html:not([data-rail="expanded"]) .rail nav a .rail-item-meta,
+  html:not([data-rail="expanded"]) .rail nav a .rail-link-text {
+    display: none !important;
+  }
+  html:not([data-rail="expanded"]) .rail {
+    overflow: hidden !important;
+  }
+}
+
+/* 3. Flush, clean, flat mobile bottom tab bar — zero glow, zero meta bleed, zero bottom gap */
+@media (max-width: 900px) {
+  .rail {
+    position: fixed !important;
+    inset: auto 0 0 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    margin: 0 !important;
+    border-radius: 0 !important;
+    border: 0 !important;
+    border-top: 1px solid var(--line) !important;
+    background: var(--card) !important;
+    box-shadow: none !important;
+    padding: 5px 8px calc(5px + env(safe-area-inset-bottom, 0px)) !important;
+    z-index: 9999 !important;
+  }
+  [data-theme="dark"] .rail {
+    background: var(--surface) !important;
+    border-top-color: var(--line) !important;
+  }
+  .rail nav {
+    padding: 0 !important;
+    gap: 4px !important;
+    overflow: hidden !important;
+  }
+  .rail nav a {
+    flex: 1 1 0% !important;
+    min-width: 0 !important;
+    height: 48px !important;
+    min-height: 48px !important;
+    padding: 5px 4px !important;
+    border-radius: 6px !important;
+    border: 1px solid transparent !important;
+    box-shadow: none !important;
+    transform: none !important;
+    gap: 3px !important;
+    justify-content: center !important;
+  }
+  .rail nav a .rail-item-meta,
+  .rail nav a .nav-badge-hot {
+    display: none !important;
+  }
+  .rail nav a .rail-link-text {
+    display: block !important;
+    font-size: 0.7rem !important;
+    font-weight: 600 !important;
+    line-height: 1.15 !important;
+    max-width: 100% !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+    white-space: nowrap !important;
+  }
+  .rail nav a.on,
+  .rail nav a[aria-current="page"] {
+    background: var(--brand-soft) !important;
+    color: var(--brand-ink) !important;
+    border-color: transparent !important;
+    box-shadow: none !important;
+  }
+  .rail nav a.on svg,
+  .rail nav a[aria-current="page"] svg {
+    color: var(--brand) !important;
+    stroke: var(--brand) !important;
+  }
+  [data-theme="dark"] .rail nav a.on,
+  [data-theme="dark"] .rail nav a[aria-current="page"] {
+    background: #1f1f24 !important;
+    color: #fafafa !important;
+    border-color: #2e2e36 !important;
+    box-shadow: none !important;
+  }
+  [data-theme="dark"] .rail nav a.on svg,
+  [data-theme="dark"] .rail nav a[aria-current="page"] svg {
+    color: var(--brand) !important;
+    stroke: var(--brand) !important;
+  }
+  .page {
+    padding-bottom: calc(74px + env(safe-area-inset-bottom, 0px)) !important;
+  }
+  .back-to-top-btn {
+    width: 34px !important;
+    height: 34px !important;
+    right: 10px !important;
+    bottom: calc(68px + env(safe-area-inset-bottom, 0px)) !important;
+    opacity: 0.88 !important;
+  }
+}
+
+/* 4. Dashboard high-contrast active filter pill & visible Juventus crest in dark mode */
+[data-theme="dark"] .dash-team-btn.active {
+  background: var(--brand) !important;
+  border-color: var(--brand) !important;
+  color: #ffffff !important;
+}
+[data-theme="dark"] .dash-team-btn.active .dash-team-goals {
+  background: rgba(0, 0, 0, 0.25) !important;
+  color: #ffffff !important;
+}
+[data-theme="dark"] img[src*="juventus.png"] {
+  filter: brightness(0) invert(1) !important;
+  background-color: transparent !important;
+}
+[data-theme="dark"] .dash-team-crest,
+[data-theme="dark"] .pill-crest,
+[data-theme="dark"] .crest-img,
+[data-theme="dark"] .rail-mark {
+  background-color: transparent !important;
+}
+[data-theme="dark"] .gear-card-img {
+  background-color: #ffffff !important;
+}
+
+/* 5. Timeline nodes & photos: no neon halo, no head clipping */
+.tl-node {
+  box-shadow: none !important;
+  border: 2px solid var(--brand) !important;
+  background: var(--card) !important;
+}
+.tl-date-badge {
+  background: var(--brand-soft) !important;
+  color: var(--brand) !important;
+}
+.tl-card:hover {
+  transform: none !important;
+}
+.tl-card-media {
+  max-width: 640px !important;
+}
+.tl-card-media img,
+body[data-page="timeline"] .ch-photo img,
+body[data-page="timeline"] .tl-photo img {
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  max-height: 360px !important;
+  aspect-ratio: 16 / 9 !important;
+  object-fit: cover !important;
+  object-position: 50% 25% !important;
+}
+
+/* 7. Desktop sidebar meta pills: NEVER stretch flex:1 (fixes "vs Real Mad..." & "Through th...") */
+@media (min-width: 1100px) {
+  :root {
+    --rail-w: 280px;
+  }
+}
+@media (min-width: 901px) {
+  html[data-rail="expanded"] {
+    --rail-w: 280px;
+  }
+  .rail nav a .rail-link-text {
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+  }
+  .rail nav a .rail-item-meta {
+    flex: 0 0 auto !important;
+    min-width: auto !important;
+    width: auto !important;
+    overflow: visible !important;
+    text-overflow: clip !important;
+    text-align: center !important;
+  }
+}
+@media (max-width: 420px) {
+  .rail nav a {
+    padding-inline: 2px !important;
+  }
+  .rail nav a .rail-link-text {
+    font-size: 0.64rem !important;
+  }
+}
+
+/* 6. Responsive horizontal scroll tables & subtle edge cue on pill strips */
+.table-wrap {
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+@media (max-width: 600px) {
+  .data-table th,
+  .data-table td {
+    padding: 8px 8px !important;
+    font-size: 0.78rem !important;
+  }
+  .comparison-toc,
+  .gear-filter-tabs {
+    -webkit-mask-image: linear-gradient(to right, #000 0%, #000 88%, transparent 100%);
+    mask-image: linear-gradient(to right, #000 0%, #000 88%, transparent 100%);
+    padding-right: 24px !important;
+  }
 }

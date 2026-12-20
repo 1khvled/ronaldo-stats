@@ -26,7 +26,7 @@ let bottomChrome = template.slice(sisterIdx);
 if (!bottomChrome.includes("/en/hat-tricks")) {
   bottomChrome = bottomChrome.replace(
     '<a href="/en/timeline">Through the Years</a>',
-    '<a href="/en/timeline">Through the Years</a>\n            <a href="/en/hat-tricks">⚽ 67 Career Hat-Tricks</a>\n            <a href="/en/al-nassr">🟡 Al Nassr (140 Goals)</a>\n            <a href="/en/manchester-united">🔴 Man United (145 Goals)</a>\n            <a href="/en/portugal">🇵🇹 Portugal (146 Goals)</a>'
+    '<a href="/en/timeline">Through the Years</a>\n            <a href="/en/hat-tricks">67 Career Hat-Tricks</a>\n            <a href="/en/al-nassr">Al Nassr (144 Goals)</a>\n            <a href="/en/manchester-united">Man United (145 Goals)</a>\n            <a href="/en/portugal">Portugal (146 Goals)</a>'
   );
 }
 if (!bottomChrome.includes("/en/about")) {
@@ -294,7 +294,11 @@ const htRows = htMatches
 
 const htByTeam = new Map();
 for (const m of htMatches) {
-  const t = /nassr/i.test(m.team) ? "Al Nassr" : m.team;
+  const t = /nassr/i.test(m.team)
+    ? "Al Nassr"
+    : /juventus/i.test(m.team)
+      ? "Juventus"
+      : m.team;
   htByTeam.set(t, (htByTeam.get(t) || 0) + 1);
 }
 
@@ -393,6 +397,11 @@ writePage({
     <p class="eyebrow">Al Nassr FC · 2023–2026 <i></i> <span>Saudi Pro League &amp; AFC</span></p>
     <h1>Cristiano Ronaldo at Al Nassr: ${anGoals} Goals in ${anApps} Matches</h1>
     <p class="lede">Since joining Al Nassr in January 2023, Cristiano Ronaldo has scored <strong>${anGoals} official goals</strong> and provided <strong>9 official assists</strong> in <strong>${anApps} appearances</strong> across the Saudi Pro League, AFC Champions League Elite, King's Cup, and Arab Club Champions Cup.</p>
+
+    <div class="hub-photo-pair">
+      <figure class="hub-photo-card"><img src="/img/era/era-2023-alnassr.webp" alt="Cristiano Ronaldo celebrating as Al Nassr captain" width="1200" height="675" loading="eager" fetchpriority="high" decoding="async" /><figcaption>Captain of Al Nassr in the Saudi Pro League</figcaption></figure>
+      <figure class="hub-photo-card"><img src="/img/era/al-nassr-lineup-2023.webp" alt="Al Nassr starting lineup with Cristiano Ronaldo in the AFC Champions League" width="1200" height="675" loading="lazy" decoding="async" /><figcaption>AFC Champions League lineup, September 2023 (CC BY 4.0)</figcaption></figure>
+    </div>
 
     <div class="kpis kpis-4" style="margin-bottom:24px;">
       <div class="kpi"><span class="kpi-label">Al Nassr Goals</span><span class="kpi-value tnum" style="color:var(--accent);">${anGoals}</span><span class="kpi-note">Official senior fixtures</span></div>

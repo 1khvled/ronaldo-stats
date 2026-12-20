@@ -1376,6 +1376,8 @@ if (typeof document !== "undefined") {
 }
 
 function initDonationPopup() {
+  // Disabled unsolicited popup to keep the reading experience simple and uncluttered.
+  return;
   if (isOwnerNoAdsActive()) return;
   if (typeof navigator !== "undefined" && /bot|googlebot|crawler|spider|robot|crawling|headless|bingbot|duckduckbot|yandex/i.test(navigator.userAgent || "")) return;
   if (typeof window === "undefined" || typeof document === "undefined") return;
@@ -1552,6 +1554,8 @@ function showDonationPopup() {
 /* ================= PORTUGAL FAREWELL TRIBUTE (2003-2026) ================= */
 
 function initPortugalFarewellTribute() {
+  // Disabled unsolicited top banner & modal so visitors land directly on the stats.
+  return;
   if (typeof window === "undefined" || typeof document === "undefined") return;
   if (document.body?.dataset?.page === "advertise") return;
   if (document.getElementById("portugal-farewell-modal")) return;
@@ -1822,6 +1826,8 @@ function initPortugalFarewellTribute() {
 /* ================= PORTUGAL MATCH STREAM NOTIFICATION ================= */
 
 function initPortugalStreamNotification() {
+  // Disabled floating stream toast to keep navigation clean.
+  return;
   if (typeof window === "undefined" || typeof document === "undefined") return;
 
   const STREAM_URL = "https://kooraadz.vercel.app/";
@@ -3477,13 +3483,13 @@ function renderHome(d) {
     }
     if (!document.getElementById("quick-jump-nav")) {
       const quickJumpI18n = {
-        en: { goals: "Career Record", kpis: "Road to 1,000", clubs: "Club Breakdown", faq: "FAQ" },
-        es: { goals: "Registro Oficial", kpis: "Rumbo a 1.000", clubs: "Por Clubes", faq: "Preguntas" },
-        pt: { goals: "Registro Oficial", kpis: "Rumo a 1.000", clubs: "Por Clubes", faq: "Perguntas" },
-        fr: { goals: "Bilan Officiel", kpis: "Cap des 1 000", clubs: "Par Clubs", faq: "FAQ" },
-        ro: { goals: "Bilanț Oficial", kpis: "Drumul spre 1.000", clubs: "Pe Cluburi", faq: "Întrebări" },
-        uz: { goals: "Rasmiy Jadval", kpis: "1 000 Gol Sari", clubs: "Klublar", faq: "Savollar" },
-        ar: { goals: "السجل الرسمي", kpis: "الطريق إلى 1000", clubs: "الأندية", faq: "الأسئلة" },
+        en: { goals: "Career Record", kpis: "Photos", clubs: "Clubs", faq: "FAQ" },
+        es: { goals: "Registro", kpis: "Fotos", clubs: "Clubes", faq: "FAQ" },
+        pt: { goals: "Registro", kpis: "Fotos", clubs: "Clubes", faq: "FAQ" },
+        fr: { goals: "Bilan", kpis: "Photos", clubs: "Clubs", faq: "FAQ" },
+        ro: { goals: "Bilanț", kpis: "Fotografii", clubs: "Cluburi", faq: "FAQ" },
+        uz: { goals: "Jadval", kpis: "Suratlar", clubs: "Klublar", faq: "FAQ" },
+        ar: { goals: "السجل", kpis: "الصور", clubs: "الأندية", faq: "الأسئلة" },
       };
       const qj = quickJumpI18n[lang] || quickJumpI18n.en;
       const qjBar = document.createElement("nav");
@@ -3492,7 +3498,7 @@ function renderHome(d) {
       qjBar.setAttribute("aria-label", "Section quick jump");
       qjBar.innerHTML =
         `<a href="#ronaldo-total-goals" class="qj-pill"><span>${qj.goals}</span></a>` +
-        `<a href="#road-1000" class="qj-pill"><span>${qj.kpis}</span></a>` +
+        `<a href="#career-photos" class="qj-pill"><span>${qj.kpis}</span></a>` +
         `<a href="#byclub" class="qj-pill"><span>${qj.clubs}</span></a>` +
         `<a href="#faq" class="qj-pill"><span>${qj.faq}</span></a>`;
       (prof.closest(".hero-bento") || prof).after(qjBar);

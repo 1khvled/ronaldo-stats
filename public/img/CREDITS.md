@@ -349,3 +349,8 @@ descriptive purposes only, to identify the team a statistic refers to; no
 endorsement, affiliation or commercial partnership is implied. Every other image on
 this site is freely licensed; the three editorial trophy photographs above remain the
 property of their publishers and are reproduced for descriptive, editorial purposes only.
+
+## Additional Wikimedia Commons photographs (added 2026-12-20)
+
+- `public/img/era/al-nassr-lineup-2023.webp` — "(Tehran) Persepolis F.C. v Al Nassr FC, 19 September 2023 01.jpg", by M.Reza Abbasi / Foad Ashtari (Wikimedia Commons), licence: CC BY 4.0.
+- `public/img/era/era-2021-manutd.webp` — "Manchester United v Brentford, 2 May 2022 (15).jpg", by Ardfern (Wikimedia Commons), licence: CC BY-SA 4.0 (replaces earlier illustrative graphic).
