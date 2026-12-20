@@ -1487,14 +1487,14 @@ function showDonationPopup() {
 
         <div class="donation-modal-actions">
           <a href="https://ko-fi.com/ronaldostat" target="_blank" rel="noopener noreferrer" class="btn-popup-kofi">
-            <span>💖 Support on Ko-fi</span>
+            <span>Support on Ko-fi</span>
           </a>
 
           <div class="popup-crypto-card">
-            <span class="popup-crypto-header">🪙 Direct Crypto Wallet (BEP-20 / BNB Chain - USDT / BNB / ETH)</span>
+            <span class="popup-crypto-header">Direct Crypto Wallet (BEP-20 / BNB Chain - USDT / BNB / ETH)</span>
             <div class="popup-crypto-row">
               <code class="popup-crypto-address" id="popup-crypto-val">0xe78ee7a6ce01978562c90df0fa3f775215457390</code>
-              <button type="button" class="btn-popup-copy" id="btn-popup-copy-action" aria-label="Copy Crypto Wallet Address">Copy 📋</button>
+              <button type="button" class="btn-popup-copy" id="btn-popup-copy-action" aria-label="Copy Crypto Wallet Address">Copy</button>
             </div>
           </div>
         </div>
@@ -1542,7 +1542,7 @@ function showDonationPopup() {
       navigator.clipboard.writeText("0xe78ee7a6ce01978562c90df0fa3f775215457390").then(() => {
         copyBtn.textContent = "✓ Copied!";
         setTimeout(() => {
-          copyBtn.textContent = "Copy 📋";
+          copyBtn.textContent = "Copy";
         }, 2500);
       }).catch(() => {});
     });
@@ -1972,7 +1972,7 @@ function initFanArcade() {
           "108"
         ],
         ans: 0,
-        exp: "👑 140 goals in 183 appearances — the all-time record in Europe's biggest club competition, and he added a record 42 assists alongside it."
+        exp: "140 goals in 183 appearances — the all-time record in Europe's biggest club competition, and he added a record 42 assists alongside it."
       },
       {
         q: "Ronaldo scored three goals for Portugal inside 15 minutes against which country in 2013?",
@@ -2017,8 +2017,8 @@ function initFanArcade() {
       if (currentQ >= questions.length) {
         const pct = Math.round((score / questions.length) * 100);
         let badge = "🏆 GOAT Scholar!";
-        if (score === questions.length) badge = "👑 Certified 100% Ronaldo Lore Master!";
-        else if (score >= 2) badge = "🐐 Elite Football Fan!";
+        if (score === questions.length) badge = "Perfect Score — Ronaldo Archive Master";
+        else if (score >= 2) badge = "Strong Knowledge";
 
         quizBox.innerHTML = `
           <div class="arcade-quiz-finish animate-pop">
@@ -2197,7 +2197,7 @@ function initFanArcade() {
             </a>` : ""}
           </div>
         `;
-        spinBtn.textContent = "🎲 Spin Another Goal";
+        spinBtn.textContent = "Spin Another Goal";
       }, 300);
     });
   }
@@ -2218,7 +2218,7 @@ function initAchievementsQuiz() {
       achQuizSec.setAttribute("aria-label", "Ronaldo Trophies & Honours Trivia Quiz");
       achQuizSec.innerHTML = `
         <div class="ach-quiz-header">
-          <div class="quiz-badge-pill">🎯 TROPHY & RECORDS TRIVIA</div>
+          <div class="quiz-badge-pill">TROPHY & RECORDS TRIVIA</div>
           <h2 class="ach-quiz-title">Test Your Cristiano Ronaldo Trophy & Records IQ</h2>
           <p class="ach-quiz-subtitle">Think you know everything about Ronaldo's ${LIVE.trophies} trophies, 5 Ballons d'Or, and world records? Answer 5 trivia questions below:</p>
         </div>
@@ -2283,8 +2283,8 @@ function initAchievementsQuiz() {
     if (currentIdx >= QUESTIONS.length) {
       const pct = Math.round((score / QUESTIONS.length) * 100);
       let titleBadge = "🏆 GOAT Scholar";
-      if (pct === 100) titleBadge = "👑 Perfect 100% Ronaldo Legend!";
-      else if (pct >= 80) titleBadge = "🐐 Trophy Master!";
+      if (pct === 100) titleBadge = "Perfect Score — Records Specialist";
+      else if (pct >= 80) titleBadge = "Strong Score";
 
       container.innerHTML = `
         <div class="ach-quiz-finish-card animate-pop">
@@ -2383,7 +2383,7 @@ function initDedicatedRoulette() {
       rouletteSec.setAttribute("aria-label", "991 Career Goal Roulette");
       rouletteSec.innerHTML = `
         <div class="roulette-card-header">
-          <div class="roulette-badge-pill">🎲 991-GOAL ROULETTE</div>
+          <div class="roulette-badge-pill">991-GOAL ROULETTE</div>
           <h2 class="roulette-section-title">Spin a Random Ronaldo Career Goal Highlight</h2>
           <p class="roulette-section-desc">Spin through all 991 official senior goals across Cristiano Ronaldo's 25-year legendary career. Click to immediately stream and replay the highlight video in the player above!</p>
         </div>
@@ -2399,7 +2399,7 @@ function initDedicatedRoulette() {
           </div>
           <div class="roulette-action-row">
             <button type="button" class="btn-spin-roulette-dedicated" id="btn-spin-dedicated-roulette">
-              <span>🎲 Spin 991-Goal Roulette</span>
+              <span>Spin 991-Goal Roulette</span>
             </button>
             <button type="button" class="btn-load-roulette-video" id="btn-load-roulette-video" style="display:none;">
               <span>▶ Load in Video Player</span>
@@ -2474,7 +2474,7 @@ function initDedicatedRoulette() {
     display.innerHTML = `
       <div class="roulette-spinning-state">
         <div class="roulette-spinner-ring"></div>
-        <div class="roulette-spintip">🎲 Spinning across 991 career goals...</div>
+        <div class="roulette-spintip">Spinning across 991 career goals...</div>
       </div>
     `;
 
@@ -2494,7 +2494,7 @@ function initDedicatedRoulette() {
           <p class="result-goal-desc">${g.note}</p>
           <div class="result-goal-tags">
             <span>⏱ Minute: <b>${g.min}'</b></span>
-            <span>🎯 Type: <b>${g.type}</b></span>
+            <span>Type: <b>${g.type}</b></span>
           </div>
         </div>
       `;
@@ -2503,7 +2503,7 @@ function initDedicatedRoulette() {
         loadBtn.style.display = "inline-flex";
         loadBtn.onclick = () => loadGoal(currentGoal);
       }
-      spinBtn.innerHTML = "<span>🎲 Spin Another Goal</span>";
+      spinBtn.innerHTML = "<span>Spin Another Goal</span>";
     }, 400);
   });
 }
@@ -4042,7 +4042,7 @@ async function renderOnThisDay() {
             ${activeVideo.xg ? `
             <div class="otd-detail-item">
               <span class="otd-dt-label">${o.lblXg}</span>
-              <strong class="otd-dt-val">📊 ${activeVideo.xg}</strong>
+              <strong class="otd-dt-val">${activeVideo.xg}</strong>
             </div>` : ""}
           </div>
 
@@ -4309,9 +4309,9 @@ function renderDashboard(d, team) {
     const kpiList = [
       { label: "Total Goals", icon: "⚽", num: n(goals), sub: `${gpg(goals, apps)} goals/game · ${n(apps)} matches (${name})` },
       { label: "Total Assists", icon: "👟", num: assistsVal, sub: `${(LIVE.assists / LIVE.apps).toFixed(2)} assists/game · All-time playmaker` },
-      { label: "Goal Contributions", icon: "🔥", num: gaVal, sub: `${(LIVE.ga / LIVE.apps).toFixed(2)} direct goal involvements per match` },
-      { label: "Non-Penalty Goals", icon: "⚡", num: npgVal, sub: `${(LIVE.npg / LIVE.goals * 100).toFixed(1)}% non-penalty ratio (open play & free kicks)` },
-      { label: "Direct Free Kicks", icon: "🎯", num: fkVal, sub: `Record set-piece dead-ball precision` },
+      { label: "Goal Contributions", icon: "", num: gaVal, sub: `${(LIVE.ga / LIVE.apps).toFixed(2)} direct goal involvements per match` },
+      { label: "Non-Penalty Goals", icon: "", num: npgVal, sub: `${(LIVE.npg / LIVE.goals * 100).toFixed(1)}% non-penalty ratio (open play & free kicks)` },
+      { label: "Direct Free Kicks", icon: "", num: fkVal, sub: `Record set-piece dead-ball precision` },
       { label: "Career Hat-Tricks", icon: "🎩", num: htVal, sub: `${n(d.hatTricks)} career hat-tricks for club and country` }
     ];
 
@@ -4364,7 +4364,7 @@ function renderDashboard(d, team) {
       { label: "Penalties", val: d.byFinish.penalties, pct: ((d.byFinish.penalties / d.totals.goals) * 100).toFixed(1), fill: "fill-red", sub: `${d.byFinish.penalties} converted from 222 attempts (${((d.byFinish.penalties / 222) * 100).toFixed(1)}%)` }
     ];
     finishCard.innerHTML = `
-      <h3 class="dash-card-title">🎯 Scoring Breakdown by Method / Finish</h3>
+      <h3 class="dash-card-title">Scoring Breakdown by Method / Finish</h3>
       <div class="dash-bars-wrap">
         ${finishRows.map(r => `
           <div class="dash-bar-row">
@@ -4425,7 +4425,7 @@ function renderDashboard(d, team) {
       { goal: String(LIVE.goals), opp: `vs ${LIVE.lgOpp}`, team: "Al Nassr", date: LIVE.lgDate, age: "41y 292d" }
     ];
     msCard.innerHTML = `
-      <h3 class="dash-card-title">⚡ Landmark Career Goal Progression</h3>
+      <h3 class="dash-card-title">Landmark Career Goal Progression</h3>
       <div class="table-wrap">
         <table class="milestone-table">
           <thead>
@@ -4788,7 +4788,7 @@ function renderTimeline(d) {
       case "trophy": return "🏆";
       case "award": return "⭐";
       case "goal": return "⚽";
-      case "record": return "📜";
+      case "record": return "•";
       case "debut": return "🚀";
       case "transfer": return "🔄";
       default: return "🌟";
@@ -4824,11 +4824,11 @@ function renderTimeline(d) {
   };
 
   const filterLabels = {
-    es: { all: "Todos", trophy: "🏆 Títulos", award: "⭐ Balones de Oro", goal: "⚽ Goles Hito", record: "📜 Récords Mundiales", sporting: "💚 Sporting CP", manutd: "🔴 Manchester United", realmadrid: "⚪ Real Madrid", juventus: "🐂 Juventus", alnassr: "💛 Al Nassr", portugal: "🇵🇹 Portugal" },
-    pt: { all: "Todos", trophy: "🏆 Títulos", award: "⭐ Bolas de Ouro", goal: "⚽ Gols Históricos", record: "📜 Recordes Mundiais", sporting: "💚 Sporting CP", manutd: "🔴 Manchester United", realmadrid: "⚪ Real Madrid", juventus: "🐂 Juventus", alnassr: "💛 Al Nassr", portugal: "🇵🇹 Portugal" },
-    fr: { all: "Tous", trophy: "🏆 Trophées", award: "⭐ Ballons d'Or", goal: "⚽ Buts Marquants", record: "📜 Records Mondiaux", sporting: "💚 Sporting CP", manutd: "🔴 Manchester United", realmadrid: "⚪ Real Madrid", juventus: "🐂 Juventus", alnassr: "💛 Al Nassr", portugal: "🇵🇹 Portugal" },
+    es: { all: "Todos", trophy: "Títulos", award: "Balones de Oro", goal: "Goles Hito", record: "📜 Récords Mundiales", sporting: "💚 Sporting CP", manutd: "🔴 Manchester United", realmadrid: "⚪ Real Madrid", juventus: "🐂 Juventus", alnassr: "💛 Al Nassr", portugal: "🇵🇹 Portugal" },
+    pt: { all: "Todos", trophy: "Títulos", award: "Bolas de Ouro", goal: "Gols Históricos", record: "📜 Recordes Mundiais", sporting: "💚 Sporting CP", manutd: "🔴 Manchester United", realmadrid: "⚪ Real Madrid", juventus: "🐂 Juventus", alnassr: "💛 Al Nassr", portugal: "🇵🇹 Portugal" },
+    fr: { all: "Tous", trophy: "Trophées", award: "Ballons d'Or", goal: "Buts Marquants", record: "📜 Records Mondiaux", sporting: "💚 Sporting CP", manutd: "🔴 Manchester United", realmadrid: "⚪ Real Madrid", juventus: "🐂 Juventus", alnassr: "💛 Al Nassr", portugal: "🇵🇹 Portugal" },
   };
-  const fl = filterLabels[lang] || { all: "All", trophy: "🏆 Trophies", award: "⭐ Ballons d'Or", goal: "⚽ Landmark Goals", record: "📜 World Records", sporting: "💚 Sporting CP", manutd: "🔴 Manchester United", realmadrid: "⚪ Real Madrid", juventus: "🐂 Juventus", alnassr: "💛 Al Nassr", portugal: "🇵🇹 Portugal" };
+  const fl = filterLabels[lang] || { all: "All", trophy: "Trophies", award: "Ballons d'Or", goal: "⚽ Landmark Goals", record: "📜 World Records", sporting: "💚 Sporting CP", manutd: "🔴 Manchester United", realmadrid: "⚪ Real Madrid", juventus: "🐂 Juventus", alnassr: "💛 Al Nassr", portugal: "🇵🇹 Portugal" };
 
   const filterButtons = [
     { id: "all", label: `${fl.all} (${catCounts.all})` },

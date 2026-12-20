@@ -1330,8 +1330,8 @@ body[data-page="timeline"] .ch-photo .photo-credit { padding: 6px 2px 4px; }
     background: var(--card);
     box-shadow: 0 10px 32px rgba(0, 0, 0, 0.3);
     border: 1px solid var(--line);
-    backdrop-filter: blur(18px);
-    -webkit-backdrop-filter: blur(18px);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
     z-index: 9999;
   }
   .rail::before,
@@ -2979,7 +2979,7 @@ body[data-page="admin"] .page { margin-left: calc(var(--rail-w) + 32px); }
   position: sticky;
   top: 14px;
   z-index: 10;
-  backdrop-filter: blur(8px);
+  backdrop-filter: none;
 }
 .admin-topbar-left {
   display: flex;
@@ -3655,7 +3655,7 @@ body[data-page="admin"] .page { margin-left: calc(var(--rail-w) + 32px); }
   position: fixed;
   inset: 0;
   background: rgba(15, 23, 42, 0.55);
-  backdrop-filter: blur(6px);
+  backdrop-filter: none;
   z-index: 9999;
   display: flex;
   align-items: center;
@@ -4617,8 +4617,8 @@ p a, .kpi-note a, .figcap a, .qa-answer a, article p a, .card p a {
     position: sticky;
     top: 0;
     z-index: 1000;
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
   }
   .mobile-topbar-brand {
     display: flex;
@@ -4749,8 +4749,8 @@ p a, .kpi-note a, .figcap a, .qa-answer a, article p a, .card p a {
   inset: 0;
   z-index: 10040;
   background: rgba(0, 0, 0, 0.65);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
@@ -5375,8 +5375,8 @@ p a, .kpi-note a, .figcap a, .qa-answer a, article p a, .card p a {
   inset: 0;
   z-index: 10050;
   background: rgba(0, 0, 0, 0.68);
-  backdrop-filter: blur(4px);
-  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -5589,8 +5589,8 @@ p a, .kpi-note a, .figcap a, .qa-answer a, article p a, .card p a {
   border: 1px solid var(--line);
   border-radius: 16px;
   box-shadow: 0 16px 36px rgba(0, 0, 0, 0.28);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
   animation: langBannerSlideDown 0.28s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
 .lang-suggest-banner[hidden] {
@@ -5706,8 +5706,8 @@ p a, .kpi-note a, .figcap a, .qa-answer a, article p a, .card p a {
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.22);
   font-size: 0.8rem;
   color: var(--ink);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
   animation: langNoticeFade 0.3s ease-out forwards;
 }
 .lang-auto-notice[hidden] {
@@ -6401,8 +6401,8 @@ iframe.safe-ad-top {
   justify-content: center;
   align-items: center;
   background: var(--surface, rgba(15, 23, 42, 0.96));
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
   padding: 6px 0 6px 0;
   box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.28);
   border-top: 1px solid var(--line-soft, rgba(255, 255, 255, 0.1));
@@ -7869,8 +7869,8 @@ iframe.safe-ad-top {
   inset: 0;
   z-index: 10060;
   background: rgba(0, 0, 0, 0.72);
-  backdrop-filter: blur(5px);
-  -webkit-backdrop-filter: blur(5px);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -8296,8 +8296,8 @@ iframe.safe-ad-top {
   width: calc(100% - 48px);
   max-width: 410px;
   background: rgba(255, 255, 255, 0.95);
-  backdrop-filter: blur(18px);
-  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
   border: 1px solid rgba(117, 170, 219, 0.55);
   border-radius: 20px;
   box-shadow: 0 16px 42px rgba(15, 23, 42, 0.16), 0 0 0 1px rgba(117, 170, 219, 0.3), 0 6px 22px rgba(117, 170, 219, 0.2);
@@ -9819,8 +9819,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   transform: translateY(12px) scale(0.9);
   transition: all 0.24s cubic-bezier(0.16, 1, 0.3, 1);
   z-index: 990;
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
 }
 .back-to-top-btn.visible {
   opacity: 1;
@@ -9911,8 +9911,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 }
  [data-theme="dark"] .quick-jump-bar {
   background: rgba(10, 10, 10, 0.82);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
   border-color: rgba(255, 255, 255, 0.1);
 }
 [data-theme="dark"] .qj-pill {
@@ -10132,8 +10132,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   padding: 8px 16px;
   border-radius: 12px;
   background: rgba(9, 13, 22, 0.88);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
   color: #f8fafc;
   font-size: 0.78rem;
   font-weight: 800;
@@ -10207,8 +10207,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   inset: 0;
   z-index: 10001;
   background: rgba(9, 13, 22, 0.65);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -11771,8 +11771,8 @@ body.mst-toast-open .back-to-top-btn {
       border-color 0.28s ease,
       background 0.28s ease;
     will-change: width, box-shadow;
-    backdrop-filter: blur(20px);
-    -webkit-backdrop-filter: blur(20px);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
   }
 
   /* Desktop Rail Hover: Deep Floating Shadow & CR7 Crimson Accent Aura */
@@ -12088,8 +12088,8 @@ body.mst-toast-open .back-to-top-btn {
   inset: 0;
   z-index: 10070;
   background: rgba(5, 5, 8, 0.82);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -15414,8 +15414,8 @@ html[dir="rtl"] .lang-card-option { text-align: right; }
   inset: 0;
   z-index: 10020;
   background: rgba(9, 9, 11, 0.72);
-  backdrop-filter: blur(6px);
-  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -15819,4 +15819,594 @@ html[dir="rtl"] .lang-card-option { text-align: right; }
     justify-content: center;
     width: 100%;
   }
+}
+
+/* === EDITORIAL ARCHIVE SYSTEM (UI PRO MAX — NO GLASS, NO SLOP) === */
+:root {
+  --bg-1: #f4f4f1;
+  --bg-2: #f4f4f1;
+  --bg-3: #e8e9e3;
+  --surface: #ffffff;
+  --card: #ffffff;
+  --surface-solid: #efefe9;
+  --surface-soft: #f6f6f2;
+  --line: #d4d6ce;
+  --line-soft: #e5e6df;
+  --ink: #111310;
+  --ink-soft: #32372f;
+  --muted: #555b51;
+  --faint: #646a5f;
+  --brand: #b31217;
+  --brand-ink: #8a0d11;
+  --brand-soft: #f8e9e8;
+  --navy: #14213d;
+  --accent: #0e7a4f;
+  --accent-soft: #e3f1ea;
+  --gold: #8a6300;
+  --gold-soft: #f6eed1;
+  --crimson: #b31217;
+  --crimson-soft: #f8e9e8;
+  --radius-sm: 4px;
+  --radius: 6px;
+  --radius-lg: 6px;
+  --radius-pill: 4px;
+  --shadow-sm: none;
+  --shadow: none;
+  --hairline: 1px solid var(--line);
+  --rule: 2px solid var(--ink);
+}
+
+[data-theme="dark"] {
+  --bg-1: #09090b;
+  --bg-2: #0c0c0f;
+  --bg-3: #141417;
+  --surface: #111114;
+  --card: #131316;
+  --surface-solid: #1b1b20;
+  --surface-soft: #18181c;
+  --line: #27272a;
+  --line-soft: #1f1f23;
+  --ink: #f4f4f2;
+  --ink-soft: #d4d4d8;
+  --muted: #a1a1aa;
+  --faint: #84848d;
+  --brand: #ef6368;
+  --brand-ink: #fca5a8;
+  --brand-soft: #2e1517;
+  --navy: #1d1f26;
+  --accent: #34d399;
+  --accent-soft: #102a21;
+  --gold: #e6b944;
+  --gold-soft: #2b230d;
+  --crimson: #ef6368;
+  --crimson-soft: #2e1517;
+  --shadow-sm: none;
+  --shadow: none;
+}
+
+/* Global scroll progress: flat hairline bar in brand crimson (no rainbow) */
+#scroll-progress {
+  background: var(--brand) !important;
+  height: 2px !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+/* Kill ALL frosted glassmorphism & ambient blur on chrome and overlays */
+.rail,
+.mobile-topbar,
+.admin-topbar,
+.quick-jump-bar,
+.ad-sticky-dock,
+.ad-anchor-bottom,
+.back-to-top-btn,
+.lang-suggest-banner,
+.lang-auto-notice,
+.showdown-overlay-badge,
+.argentina-stream-banner,
+.mobile-drawer-backdrop,
+.lang-modal-backdrop,
+.donation-modal-backdrop,
+.farewell-modal-backdrop,
+.eu-deals-backdrop,
+.admin-modal-overlay,
+.messi-quiz-modal-backdrop,
+.gear-badge {
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+/* Solid matte desktop navigation rail — no bubble pill, no crimson aura, no spin gimmicks */
+.rail {
+  background: var(--card) !important;
+  border: 1px solid var(--line) !important;
+  border-radius: 6px !important;
+  box-shadow: none !important;
+}
+[data-theme="dark"] .rail {
+  background: var(--surface) !important;
+  border-color: var(--line) !important;
+}
+@media (min-width: 901px) {
+  .rail {
+    transition: width 0.2s cubic-bezier(0.2, 0, 0, 1), border-color 0.15s ease, box-shadow 0.2s ease !important;
+    will-change: width !important;
+  }
+  .rail:hover,
+  .rail:focus-within {
+    border-color: var(--line) !important;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.09) !important;
+  }
+  [data-theme="dark"] .rail:hover,
+  [data-theme="dark"] .rail:focus-within {
+    border-color: #3f3f46 !important;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55) !important;
+  }
+  .rail-badge,
+  .rail nav a,
+  .rail-lang-btn {
+    border-radius: 4px !important;
+    transform: none !important;
+    box-shadow: none !important;
+  }
+  .rail:hover .rail-badge,
+  .rail:focus-within .rail-badge {
+    transform: none !important;
+    box-shadow: none !important;
+  }
+  .rail-badge:hover .rail-banner,
+  .rail-badge:hover .rail-mark,
+  .rail nav a:hover svg,
+  .rail:not(:hover) nav a:hover svg,
+  .rail-lang-btn:hover .rail-lang-globe,
+  .theme-toggle:hover svg,
+  #theme-toggle:hover svg {
+    transform: none !important;
+    filter: none !important;
+  }
+  .rail nav a:hover,
+  .rail-lang-btn:hover,
+  .theme-toggle:hover,
+  #theme-toggle:hover {
+    transform: none !important;
+  }
+  .rail nav a.on {
+    background: var(--ink) !important;
+    color: var(--card) !important;
+    box-shadow: none !important;
+  }
+  [data-theme="dark"] .rail nav a.on {
+    background: var(--surface-solid) !important;
+    color: var(--ink) !important;
+    box-shadow: none !important;
+  }
+  .rail nav a.on::before {
+    left: 0 !important;
+    width: 3px !important;
+    height: 18px !important;
+    border-radius: 0 2px 2px 0 !important;
+    background: var(--brand) !important;
+    box-shadow: none !important;
+  }
+  .rail nav a.on:hover::before {
+    height: 18px !important;
+  }
+  .rail nav a:hover {
+    background: var(--surface-solid) !important;
+    color: var(--ink) !important;
+  }
+  .rail nav a.on:hover {
+    color: var(--card) !important;
+  }
+  [data-theme="dark"] .rail nav a.on:hover {
+    color: var(--ink) !important;
+  }
+}
+
+/* Mobile topbar: opaque paper/carbon surface with hairline rule */
+.mobile-topbar {
+  background: var(--card) !important;
+  border-bottom: 1px solid var(--line) !important;
+  box-shadow: none !important;
+}
+[data-theme="dark"] .mobile-topbar {
+  background: var(--surface) !important;
+  border-bottom-color: var(--line) !important;
+}
+
+/* Solid translucent scrim on modal backdrops only */
+.mobile-drawer-backdrop,
+.lang-modal-backdrop,
+.donation-modal-backdrop,
+.farewell-modal-backdrop,
+.eu-deals-backdrop,
+.admin-modal-overlay,
+.messi-quiz-modal-backdrop {
+  background: rgba(9, 9, 11, 0.72) !important;
+}
+
+/* Flat crisp cards everywhere — no soft shadows, no bubble corners */
+.card,
+.kpi,
+.kpi-card,
+.qa,
+.table-card,
+.identity,
+.profile,
+.link-card,
+.split-card,
+.team-card,
+.trophy-card,
+.ground-truth-card,
+.recent-goal-card,
+.cab-card,
+.tl-card,
+.bday-picker-card,
+.bday-hero-card,
+.bday-promo-card,
+.road-1000-card,
+.support-card,
+.desktop-brand-header,
+.rivalry-tug-arena,
+.goat-verdict-box,
+.rivalry-showdown-card,
+.dash-card,
+.dash-kpi-box,
+.eu-deals-strip,
+.sister-ad,
+.gear-impact-banner,
+.gear-card {
+  background-image: none !important;
+  border-radius: 6px !important;
+  box-shadow: none !important;
+  border-color: var(--line) !important;
+}
+[data-theme="dark"] .road-1000-card,
+[data-theme="dark"] .quick-jump-bar,
+[data-theme="dark"] .support-card,
+[data-theme="dark"] .ground-truth-card {
+  background: var(--card) !important;
+  border-color: var(--line) !important;
+}
+
+/* Clean hover affordance on interactive cards — border shift only, zero bounce/offset blur */
+.kpi:hover,
+.cab-card:hover,
+.recent-goal-card:hover,
+.link-card:hover,
+.bento-split-item:hover,
+.gear-card:hover,
+.admin-kpi-card:hover,
+.export-card-btn:hover {
+  transform: none !important;
+  box-shadow: none !important;
+  border-color: var(--ink) !important;
+}
+[data-theme="dark"] .kpi:hover,
+[data-theme="dark"] .cab-card:hover,
+[data-theme="dark"] .recent-goal-card:hover,
+[data-theme="dark"] .link-card:hover,
+[data-theme="dark"] .bento-split-item:hover,
+[data-theme="dark"] .gear-card:hover {
+  border-color: #52525b !important;
+  box-shadow: none !important;
+}
+
+/* Top action ribbon: flat editorial bar */
+.community-strip.community-ribbon {
+  background: var(--card) !important;
+  background-image: none !important;
+  border: 1px solid var(--line) !important;
+  border-inline-start: 3px solid var(--brand) !important;
+  border-radius: 6px !important;
+  box-shadow: none !important;
+}
+.ribbon-pulse {
+  animation: none !important;
+}
+.community-ribbon .btn-support,
+.community-ribbon .btn-support.bmac,
+.community-ribbon .btn-support.kofi,
+.community-ribbon .btn-support.tg {
+  background: var(--surface-solid) !important;
+  background-image: none !important;
+  border: 1px solid var(--line) !important;
+  color: var(--ink) !important;
+  border-radius: 4px !important;
+  box-shadow: none !important;
+}
+.community-ribbon .btn-support:hover {
+  background: var(--bg-3) !important;
+  border-color: var(--ink) !important;
+  color: var(--ink) !important;
+  transform: none !important;
+}
+.community-ribbon .btn-support.watch-latest {
+  background: var(--brand) !important;
+  border-color: var(--brand) !important;
+  color: #ffffff !important;
+}
+[data-theme="dark"] .community-ribbon .btn-support.watch-latest {
+  color: #09090b !important;
+}
+
+/* Bento Hero Profile Card */
+.bento-profile-card .identity-photo img {
+  border-radius: 4px !important;
+  box-shadow: none !important;
+  border: 1px solid var(--line) !important;
+}
+.bento-profile-card .id-chip {
+  border-radius: 4px !important;
+  font-size: 0.72rem !important;
+  letter-spacing: 0.02em;
+}
+.bento-split-item {
+  border-radius: 4px !important;
+  background: var(--surface-soft) !important;
+  border: 1px solid var(--line-soft) !important;
+}
+.bento-split-item.is-active {
+  background: var(--brand-soft) !important;
+  border-color: var(--brand) !important;
+  box-shadow: none !important;
+}
+.bento-right-stack .kpi.kpi-featured {
+  border-top: 2px solid var(--brand) !important;
+}
+.bento-right-stack .kpi-num,
+.r1000-num,
+.r1000-percent,
+.bs-val,
+.tug-val {
+  font-variant-numeric: tabular-nums !important;
+}
+.era-filter-btn {
+  border-radius: 4px !important;
+  box-shadow: none !important;
+}
+.era-filter-btn.is-active {
+  background: var(--ink) !important;
+  border-color: var(--ink) !important;
+  color: var(--card) !important;
+}
+[data-theme="dark"] .era-filter-btn.is-active {
+  background: var(--ink) !important;
+  color: #09090b !important;
+}
+
+/* Quick-Jump Nav Bar: flat rectangular editorial strip (no floating pill capsule) */
+.quick-jump-bar {
+  background: var(--card) !important;
+  border: 1px solid var(--line) !important;
+  border-radius: 6px !important;
+  box-shadow: none !important;
+  padding: 6px 8px !important;
+  gap: 6px !important;
+}
+.qj-pill,
+.toc-pill,
+.pace-pill-btn {
+  border-radius: 4px !important;
+  background: var(--surface-soft) !important;
+  border: 1px solid var(--line-soft) !important;
+  color: var(--ink) !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+.qj-pill:hover,
+.toc-pill:hover,
+.pace-pill-btn:hover {
+  background: var(--surface-solid) !important;
+  border-color: var(--ink) !important;
+  color: var(--ink) !important;
+  transform: none !important;
+}
+[data-theme="dark"] .qj-pill,
+[data-theme="dark"] .toc-pill {
+  background: var(--surface-solid) !important;
+  border-color: var(--line) !important;
+  color: var(--ink) !important;
+}
+[data-theme="dark"] .qj-pill:hover,
+[data-theme="dark"] .toc-pill:hover {
+  background: var(--bg-3) !important;
+  border-color: #52525b !important;
+  color: var(--ink) !important;
+}
+.pace-pill-btn.is-active {
+  background: var(--brand) !important;
+  border-color: var(--brand) !important;
+  color: #ffffff !important;
+}
+[data-theme="dark"] .pace-pill-btn.is-active {
+  color: #09090b !important;
+}
+
+/* Road to 1,000 Tracker: kill rainbow gradient & cyan neon glow */
+.road-1000-card::before {
+  background: var(--brand) !important;
+  height: 3px !important;
+}
+.road-1000-badge {
+  border-radius: 3px !important;
+  background: var(--brand-soft) !important;
+  color: var(--brand-ink) !important;
+  border: 1px solid transparent !important;
+  letter-spacing: 0.08em !important;
+  font-size: 0.7rem !important;
+}
+[data-theme="dark"] .road-1000-badge {
+  background: var(--brand-soft) !important;
+  color: var(--brand) !important;
+}
+.road-1000-progress-badge {
+  background: var(--surface-soft) !important;
+  border: 1px solid var(--line) !important;
+  border-radius: 4px !important;
+}
+.r1000-percent {
+  color: var(--brand) !important;
+}
+.road-1000-track {
+  height: 12px !important;
+  border-radius: 2px !important;
+  background: var(--bg-3) !important;
+  border: 1px solid var(--line) !important;
+}
+.road-1000-fill {
+  border-radius: 1px !important;
+  background: var(--brand) !important;
+  background-image: none !important;
+  box-shadow: none !important;
+}
+.pin-label {
+  border-radius: 3px !important;
+  background: var(--ink) !important;
+  color: var(--card) !important;
+  box-shadow: none !important;
+  border: none !important;
+  font-variant-numeric: tabular-nums !important;
+}
+.road-1000-target {
+  color: var(--brand) !important;
+}
+.r1000-metric {
+  border-radius: 4px !important;
+  background: var(--surface-soft) !important;
+  border: 1px solid var(--line-soft) !important;
+}
+.r1000-metric.highlight {
+  background: var(--brand-soft) !important;
+  border-color: var(--brand) !important;
+}
+
+/* Rivalry Tug-of-War Arena: clear two-tone encoding (Ronaldo crimson vs Messi slate) */
+.tug-center-badge {
+  border-radius: 4px !important;
+  background: var(--surface-solid) !important;
+  border: 1px solid var(--line) !important;
+}
+.tug-bar {
+  height: 8px !important;
+  border-radius: 2px !important;
+  background: var(--bg-3) !important;
+  gap: 2px !important;
+}
+.tug-fill-ronaldo,
+.tug-fill-messi {
+  border-radius: 1px !important;
+  background-image: none !important;
+}
+.tug-fill-ronaldo {
+  background: #d89b9d !important;
+}
+.tug-fill-ronaldo.is-lead {
+  background: #b31217 !important;
+}
+.tug-fill-messi {
+  background: #cbd5e1 !important;
+}
+.tug-fill-messi.is-lead {
+  background: #334155 !important;
+}
+[data-theme="dark"] .tug-fill-ronaldo {
+  background: #6b2b2e !important;
+}
+[data-theme="dark"] .tug-fill-ronaldo.is-lead {
+  background: #ef6368 !important;
+}
+[data-theme="dark"] .tug-fill-messi {
+  background: #3f3f46 !important;
+}
+[data-theme="dark"] .tug-fill-messi.is-lead {
+  background: #94a3b8 !important;
+}
+.tug-val.ronaldo.lead {
+  color: var(--brand) !important;
+}
+.tug-val.messi.lead {
+  color: var(--ink) !important;
+}
+
+/* Flat solid overlay badge on showdown photo (no frosted glass) */
+.showdown-overlay-badge {
+  background: #111310 !important;
+  border: 1px solid rgba(255, 255, 255, 0.16) !important;
+  color: #f4f4f2 !important;
+  border-radius: 4px !important;
+  letter-spacing: 0.06em !important;
+}
+
+/* Kill remaining loud button/tab/banner gradients */
+.bday-hero-badge,
+.bday-quick-btn,
+.bday-promo-btn,
+.arcade-tab.on,
+.btn-quiz-next,
+.btn-arcade-action,
+.btn-support.partner,
+.btn-gem-watch,
+.eu-deals-join,
+.eu-deals-strip-cta,
+.goal-number-badge,
+.portugal-farewell-banner {
+  background-image: none !important;
+  box-shadow: none !important;
+}
+.arcade-tab.on,
+.btn-quiz-next,
+.btn-arcade-action,
+.bday-quick-btn,
+.bday-promo-btn,
+.goal-number-badge {
+  background: var(--brand) !important;
+  color: #ffffff !important;
+  border-radius: 4px !important;
+}
+.eu-deals-strip-cta {
+  border-radius: 4px !important;
+}
+.back-to-top-btn {
+  background: var(--card) !important;
+  border: 1px solid var(--line) !important;
+  border-radius: 4px !important;
+  color: var(--ink) !important;
+  box-shadow: none !important;
+}
+.back-to-top-btn:hover {
+  border-color: var(--ink) !important;
+  background: var(--surface-solid) !important;
+}
+.lang-suggest-banner,
+.lang-auto-notice {
+  background: var(--card) !important;
+  border: 1px solid var(--line) !important;
+  border-radius: 6px !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12) !important;
+}
+[data-theme="dark"] .lang-suggest-banner,
+[data-theme="dark"] .lang-auto-notice {
+  background: var(--surface-solid) !important;
+  border-color: #3f3f46 !important;
+}
+.btn-copy-crypto {
+  border-radius: 4px !important;
+  box-shadow: none !important;
+}
+.footer-x-link {
+  border-radius: 4px !important;
+  box-shadow: none !important;
+}
+.ground-truth-badge {
+  border-radius: 3px !important;
+  background: var(--accent-soft) !important;
+  color: var(--accent) !important;
+  border: 1px solid transparent !important;
+}
+.goat-verdict-badge {
+  border-radius: 3px !important;
+}
+.btn-support.bmac {
+  color: var(--ink) !important;
 }

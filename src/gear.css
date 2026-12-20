@@ -58,15 +58,16 @@
 
 /* Support & Donation Impact Banner */
 .gear-impact-banner {
-  background: linear-gradient(135deg, rgba(14, 124, 192, 0.08), rgba(227, 185, 62, 0.08));
-  border: 1px solid rgba(14, 124, 192, 0.25);
-  border-radius: 20px;
+  background: var(--card, #ffffff);
+  border: 1px solid var(--line, #d5d7cf);
+  border-left: 3px solid var(--brand, #b31217);
+  border-radius: 6px;
   padding: 26px 28px;
   margin-bottom: 2.5rem;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+  box-shadow: none;
 }
 [data-theme="dark"] .gear-impact-banner {
-  background: linear-gradient(135deg, rgba(255, 255, 255, 0.03), rgba(227, 185, 62, 0.05));
+  background: var(--card, #131316);
   border-color: var(--line, #2b2b2b);
 }
 .gear-impact-grid {
@@ -158,7 +159,7 @@
 .donation-tier-card:hover {
   transform: translateY(-2px);
   border-color: #ff5e5b;
-  box-shadow: 0 6px 16px rgba(255, 94, 91, 0.2);
+  box-shadow: none;
 }
 .tier-amount {
   font-size: 1.25rem;
@@ -201,7 +202,7 @@
 .donation-direct-btn:hover {
   background: #fa413e;
   transform: translateY(-1px);
-  box-shadow: 0 4px 14px rgba(255, 94, 91, 0.35);
+  box-shadow: none;
 }
 
 /* Category Filter Bar */
@@ -332,11 +333,11 @@
 .gear-card:hover {
   transform: translateY(-4px);
   border-color: rgba(14, 124, 192, 0.4);
-  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+  box-shadow: none;
 }
 [data-theme="dark"] .gear-card:hover {
   border-color: rgba(227, 185, 62, 0.45);
-  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.6);
+  box-shadow: none;
 }
 .gear-card-header {
   position: relative;
@@ -390,11 +391,11 @@
   letter-spacing: 0.05em;
   padding: 5px 10px;
   border-radius: 8px;
-  background: rgba(15, 23, 42, 0.88);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
+  background: #18181b;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
   color: #f8fafc;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  box-shadow: none;
 }
 .gear-badge.bestseller {
   background: #f59e0b;
@@ -532,7 +533,7 @@
 .gear-amazon-btn:hover {
   background: #d97706;
   transform: translateY(-1px);
-  box-shadow: 0 4px 12px rgba(245, 158, 11, 0.35);
+  box-shadow: none;
 }
 
 /* Affiliate Disclosure */
