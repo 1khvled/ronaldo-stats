@@ -16410,3 +16410,50 @@ html[dir="rtl"] .lang-card-option { text-align: right; }
 .btn-support.bmac {
   color: var(--ink) !important;
 }
+
+/* Prevent Real Madrid truncation inside 4-col hero bento & keep TOC single-row */
+.bento-club-splits {
+  gap: 5px !important;
+}
+.bento-split-item {
+  padding: 6px 4px !important;
+}
+.bento-split-item .bs-team {
+  font-size: 0.69rem !important;
+  letter-spacing: -0.01em !important;
+}
+.comparison-toc {
+  flex-wrap: nowrap !important;
+  overflow-x: auto !important;
+  gap: 6px !important;
+}
+.toc-pill {
+  padding: 6px 11px !important;
+  font-size: 0.8rem !important;
+  white-space: nowrap !important;
+}
+.tug-arena-head .tug-player.ronaldo-side {
+  text-align: left !important;
+}
+.tug-arena-head .tug-player.messi-side {
+  text-align: right !important;
+}
+.tug-arena-head .tug-player.messi-side .tug-avatar {
+  border-color: #334155 !important;
+}
+[data-theme="dark"] .tug-arena-head .tug-player.messi-side .tug-avatar {
+  border-color: #94a3b8 !important;
+}
+.tug-arena-head .tug-player.ronaldo-side .tug-avatar {
+  border-color: var(--brand) !important;
+}
+.bento-right-stack .road-1000-footer {
+  flex-wrap: nowrap !important;
+  justify-content: space-between !important;
+  gap: 8px 12px !important;
+}
+@media (max-width: 720px) {
+  .bento-right-stack .road-1000-footer {
+    flex-wrap: wrap !important;
+  }
+}

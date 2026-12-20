@@ -1387,7 +1387,7 @@
   "pages": [
    "ronaldo-vs-messi"
   ],
-  "ctx": "International Records  [36 Direct Matches] Frequently Asked Questions"
+  "ctx": "International Records  [36 Direct Matches] FAQ"
  },
  "39y 213d": {
   "count": 1,
@@ -3258,7 +3258,7 @@
   "pages": [
    "ronaldo-vs-messi"
   ],
-  "ctx": "Ronaldo (+133 club appearances)  [Champions League Goals] 140"
+  "ctx": "Ronaldo (+141 club appearances)  [Champions League Goals] 140"
  },
  "Champions League Titles": {
   "count": 2,
@@ -3369,7 +3369,7 @@
   "pages": [
    "ronaldo-vs-messi"
   ],
-  "ctx": "Ronaldo (+25 club goals)  [Club Appearances] 1,114"
+  "ctx": "Ronaldo (+35 club goals)  [Club Appearances] 1,114"
  },
  "Club Goals": {
   "count": 2,
@@ -4219,7 +4219,7 @@
   "pages": [
    "ronaldo-vs-messi"
   ],
-  "ctx": "Messi (higher total)  [Direct Free-Kick Goals] 66"
+  "ctx": "Messi (+21 NPG)  [Direct Free-Kick Goals] 66"
  },
  "Direct Head-to-Head Wins": {
   "count": 1,
@@ -4987,13 +4987,6 @@
   ],
   "ctx": "18.8%  [Free kicks] 66"
  },
- "Frequently Asked Questions": {
-  "count": 1,
-  "pages": [
-   "ronaldo-vs-messi"
-  ],
-  "ctx": "36 Direct Matches  [Frequently Asked Questions] THE GOAT VERDICT • COMPLETE OFFICIAL TOTALS"
- },
  "Frequently Asked Questions About Cristiano Ronaldo": {
   "count": 1,
   "pages": [
@@ -5351,7 +5344,7 @@
   "pages": [
    "ronaldo-vs-messi"
   ],
-  "ctx": "Ronaldo (+159 appearances)  [Goals per Match (Ratio)] 0.73"
+  "ctx": "Ronaldo (+164 appearances)  [Goals per Match (Ratio)] 0.74"
  },
  "Goals to 1,000": {
   "count": 1,
@@ -5913,7 +5906,7 @@
   "pages": [
    "ronaldo-vs-messi"
   ],
-  "ctx": "Ronaldo (+4 hat-tricks)  [International Hat-Tricks] 10"
+  "ctx": "Ronaldo (+5 hat-tricks)  [International Hat-Tricks] 10"
  },
  "International Records": {
   "count": 1,
@@ -6404,12 +6397,12 @@
   ],
   "ctx": "26  [Messi] World Cup Knockout Goals"
  },
- "Messi (+0.06)": {
+ "Messi (+0.05)": {
   "count": 1,
   "pages": [
    "ronaldo-vs-messi"
   ],
-  "ctx": "0.79  [Messi (+0.06)] Senior Team Trophies"
+  "ctx": "0.79  [Messi (+0.05)] Senior Team Trophies"
  },
  "Messi (+0.21)": {
   "count": 1,
@@ -6460,6 +6453,13 @@
   ],
   "ctx": "450  [Messi (+159 assists)] Goal Contributions (Goals + Assists)"
  },
+ "Messi (+21 NPG)": {
+  "count": 1,
+  "pages": [
+   "ronaldo-vs-messi"
+  ],
+  "ctx": "827  [Messi (+21 NPG)] Direct Free-Kick Goals"
+ },
  "Messi (+3 Ballons d'Or)": {
   "count": 1,
   "pages": [
@@ -6473,13 +6473,6 @@
    "ronaldo-vs-messi"
   ],
   "ctx": "16  [Messi (+5 wins)] Scoring Mechanics: Free Kicks, Penalties &amp; Non-Penalty Goals"
- },
- "Messi (higher total)": {
-  "count": 1,
-  "pages": [
-   "ronaldo-vs-messi"
-  ],
-  "ctx": "827  [Messi (higher total)] Direct Free-Kick Goals"
  },
  "Messi Wins": {
   "count": 2,
@@ -7304,19 +7297,19 @@
   ],
   "ctx": "129  [Ronaldo (+11 goals, All-Time Record)] Direct Head-to-Head Wins"
  },
- "Ronaldo (+133 club appearances)": {
+ "Ronaldo (+141 club appearances)": {
   "count": 1,
   "pages": [
    "ronaldo-vs-messi"
   ],
-  "ctx": "973  [Ronaldo (+133 club appearances)] Champions League Goals"
+  "ctx": "973  [Ronaldo (+141 club appearances)] Champions League Goals"
  },
- "Ronaldo (+159 appearances)": {
+ "Ronaldo (+164 appearances)": {
   "count": 1,
   "pages": [
    "ronaldo-vs-messi"
   ],
-  "ctx": "1,184  [Ronaldo (+159 appearances)] Goals per Match (Ratio)"
+  "ctx": "1,184  [Ronaldo (+164 appearances)] Goals per Match (Ratio)"
  },
  "Ronaldo (+2, All-Time Record)": {
   "count": 1,
@@ -7332,13 +7325,6 @@
   ],
   "ctx": "125  [Ronaldo (+21 goals, All-Time Record)] International Appearances"
  },
- "Ronaldo (+25 club goals)": {
-  "count": 1,
-  "pages": [
-   "ronaldo-vs-messi"
-  ],
-  "ctx": "810  [Ronaldo (+25 club goals)] Club Appearances"
- },
  "Ronaldo (+27 caps, All-Time Record)": {
   "count": 1,
   "pages": [
@@ -7346,19 +7332,26 @@
   ],
   "ctx": "207  [Ronaldo (+27 caps, All-Time Record)] World Cup Goals"
  },
- "Ronaldo (+4 hat-tricks)": {
+ "Ronaldo (+35 club goals)": {
   "count": 1,
   "pages": [
    "ronaldo-vs-messi"
   ],
-  "ctx": "62  [Ronaldo (+4 hat-tricks)] International Hat-Tricks"
+  "ctx": "810  [Ronaldo (+35 club goals)] Club Appearances"
  },
- "Ronaldo (+45 goals, All-Time Record)": {
+ "Ronaldo (+5 hat-tricks)": {
   "count": 1,
   "pages": [
    "ronaldo-vs-messi"
   ],
-  "ctx": "937  [Ronaldo (+45 goals, All-Time Record)] Senior Career Appearances"
+  "ctx": "62  [Ronaldo (+5 hat-tricks)] International Hat-Tricks"
+ },
+ "Ronaldo (+54 goals, All-Time Record)": {
+  "count": 1,
+  "pages": [
+   "ronaldo-vs-messi"
+  ],
+  "ctx": "937  [Ronaldo (+54 goals, All-Time Record)] Senior Career Appearances"
  },
  "Ronaldo (+75 penalties)": {
   "count": 1,
@@ -8005,7 +7998,7 @@
   "pages": [
    "ronaldo-vs-messi"
   ],
-  "ctx": "Ronaldo (+45 goals, All-Time Record)  [Senior Career Appearances] 1,348"
+  "ctx": "Ronaldo (+54 goals, All-Time Record)  [Senior Career Appearances] 1,348"
  },
  "Senior Career Goals": {
   "count": 1,
@@ -8033,7 +8026,7 @@
   "pages": [
    "ronaldo-vs-messi"
   ],
-  "ctx": "Messi (+0.06)  [Senior Team Trophies] 35"
+  "ctx": "Messi (+0.05)  [Senior Team Trophies] 35"
  },
  "Senior Trophies": {
   "count": 1,
@@ -8382,7 +8375,7 @@
   "pages": [
    "ronaldo-vs-messi"
   ],
-  "ctx": "Frequently Asked Questions  [THE GOAT VERDICT • COMPLETE OFFICIAL TOTALS] Who has better all-time career statistics: Ronaldo or Messi?"
+  "ctx": "FAQ  [THE GOAT VERDICT • COMPLETE OFFICIAL TOTALS] Who has better all-time career statistics: Ronaldo or Messi?"
  },
  "TROPHY & RECORDS TRIVIA": {
   "count": 1,

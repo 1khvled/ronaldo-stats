@@ -1560,8 +1560,8 @@ function initPortugalFarewellTribute() {
     en: {
       bannerBadge: "🇵🇹 SELEÇÃO FAREWELL (2003–2026)",
       bannerTitle: "Obrigado, Capitão: Cristiano Ronaldo concludes his historic 23-year Portugal journey.",
-      bannerBtn: "🕊️ Read Tribute",
-      modalBadge: "🕊️ The End of an Immortal Era • 2003–2026",
+      bannerBtn: "Read Tribute",
+      modalBadge: "The End of an Immortal Era • 2003–2026",
       modalTitle: "Obrigado, Capitão: 2003–2026",
       modalSub: "Cristiano Ronaldo bids farewell to the Seleção das Quinas after 23 legendary years",
       p1: "On 20 August 2003 in Chaves, an 18-year-old boy wearing number 16 stepped onto the pitch to replace Luís Figo against Kazakhstan. That day marked the beginning of the most storied international career the world of football has ever witnessed.",
@@ -1584,8 +1584,8 @@ function initPortugalFarewellTribute() {
     pt: {
       bannerBadge: "🇵🇹 DESPEDIDA DA SELEÇÃO (2003–2026)",
       bannerTitle: "Obrigado, Capitão: Cristiano Ronaldo encerra o seu histórico percurso de 23 anos por Portugal.",
-      bannerBtn: "🕊️ Ler Homenagem",
-      modalBadge: "🕊️ O Fim de Uma Era Imortal • 2003–2026",
+      bannerBtn: "Ler Homenagem",
+      modalBadge: "O Fim de Uma Era Imortal • 2003–2026",
       modalTitle: "Obrigado, Capitão: 2003–2026",
       modalSub: "Cristiano Ronaldo despede-se da Seleção das Quinas após 23 anos lendários",
       p1: "A 20 de agosto de 2003 em Chaves, um jovem de 18 anos com o dorsal 16 entrava em campo para substituir Luís Figo frente ao Cazaquistão. Começava ali a carreira internacional mais extraordinária que a história do futebol alguma vez conheceu.",
@@ -1608,8 +1608,8 @@ function initPortugalFarewellTribute() {
     es: {
       bannerBadge: "🇵🇹 DESPEDIDA DE PORTUGAL (2003–2026)",
       bannerTitle: "Obrigado, Capitão: Cristiano Ronaldo concluye su legendaria etapa de 23 años con Portugal.",
-      bannerBtn: "🕊️ Leer Homenaje",
-      modalBadge: "🕊️ El Fin de Una Era Inmortal • 2003–2026",
+      bannerBtn: "Leer Homenaje",
+      modalBadge: "El Fin de Una Era Inmortal • 2003–2026",
       modalTitle: "Obrigado, Capitão: 2003–2026",
       modalSub: "Cristiano Ronaldo se despide de la Selección de Portugal tras 23 años legendarios",
       p1: "El 20 de agosto de 2003 en Chaves, un joven de 18 años con el dorsal 16 saltaba al campo para sustituir a Luís Figo contra Kazajistán. Ese día comenzó la carrera internacional más asombrosa que el fútbol jamás haya visto.",
@@ -1632,8 +1632,8 @@ function initPortugalFarewellTribute() {
     fr: {
       bannerBadge: "🇵🇹 ADIEUX À LA SELEÇÃO (2003–2026)",
       bannerTitle: "Obrigado, Capitão : Cristiano Ronaldo boucle son épopée légendaire de 23 ans avec le Portugal.",
-      bannerBtn: "🕊️ Lire l'Hommage",
-      modalBadge: "🕊️ La Fin d'une Ère Immortelle • 2003–2026",
+      bannerBtn: "Lire l'Hommage",
+      modalBadge: "La Fin d'une Ère Immortelle • 2003–2026",
       modalTitle: "Obrigado, Capitão : 2003–2026",
       modalSub: "Cristiano Ronaldo fait ses adieux à la Seleção das Quinas après 23 années de légende",
       p1: "Le 20 août 2003 à Chaves, un jeune homme de 18 ans floqué du numéro 16 entrait sur la pelouse en remplacement de Luís Figo contre le Kazakhstan. C'était le coup d'envoi de la plus prestigieuse épopée internationale de l'histoire du football.",
@@ -4786,7 +4786,7 @@ function renderTimeline(d) {
   const nodeIcon = (cat) => {
     switch (cat) {
       case "trophy": return "🏆";
-      case "award": return "⭐";
+      case "award": return "•";
       case "goal": return "⚽";
       case "record": return "•";
       case "debut": return "🚀";
@@ -4888,7 +4888,7 @@ function renderTimeline(d) {
             <h3 class="tl-card-title">${esc(m.title)}</h3>
             <p class="tl-card-desc">${esc(m.desc)}</p>
             <div class="tl-card-footer">
-              <span class="tl-pill-stat"><span class="pill-ico" aria-hidden="true">⭐</span>${esc(m.stat)}</span>
+              <span class="tl-pill-stat">${esc(m.stat)}</span>
               <span class="tl-pill-stat">${teamLabel(m.team)}</span>
             </div>
           </article>
@@ -6852,7 +6852,7 @@ function buildRivalryArena(d) {
     { key: "npgpm", r: parseFloat(rNpgpm), m: parseFloat(mNpgpm), rDisp: rNpgpm, mDisp: mNpgpm },
     { key: "wcG", r: rWC.goals || 0, m: mWC.goals || 0, rDisp: String(rWC.goals || 0), mDisp: String(mWC.goals || 0) },
     { key: "wcA", r: 2, m: mWC.assists || 0, rDisp: "2", mDisp: String(mWC.assists || 0) },
-    { key: "wcGb", r: 1, m: 2, rDisp: "1", mDisp: "2" },
+    { key: "wcGb", r: 0, m: 2, rDisp: "0", mDisp: "2" },
     { key: "finalsG", r: rFin.goals || 0, m: mFin.goals || 0, rDisp: String(rFin.goals || 0), mDisp: String(mFin.goals || 0) },
     { key: "trophies", r: rTrophies, m: mTrophies, rDisp: String(rTrophies), mDisp: String(mTrophies) },
     { key: "h2h", r: 11, m: 16, rDisp: "11", mDisp: "16" }
@@ -7077,7 +7077,23 @@ function initRivalryModeTabs(d) {
   const tx = RIVALRY_I18N[lang] || RIVALRY_I18N.en;
   const r = tx.rows;
 
+  // Populate default All-Career row labels BEFORE snapshotting initialRowsHtml
+  rowsWrap.querySelectorAll("[data-tug-label]").forEach((el) => {
+    const k = el.getAttribute("data-tug-label");
+    if (k && r[k]) el.textContent = r[k];
+  });
   const initialRowsHtml = rowsWrap.innerHTML;
+
+  // Crisp side header so users immediately see Ronaldo (left) vs Messi (right)
+  if (!arena.querySelector(".tug-arena-head")) {
+    const head = document.createElement("div");
+    head.className = "tug-arena-head";
+    head.innerHTML =
+      `<div class="tug-player ronaldo-side"><img src="/img/ronaldo.webp" alt="Cristiano Ronaldo" width="44" height="44" class="tug-avatar" loading="lazy" /><div><span class="tug-p-name">Cristiano Ronaldo</span><span class="tug-p-sub">${LIVE.goals} goals · ${LIVE.apps.toLocaleString("en-US")} apps</span></div></div>` +
+      `<span class="tug-center-badge">VS</span>` +
+      `<div class="tug-player messi-side"><div><span class="tug-p-name">Lionel Messi</span><span class="tug-p-sub">937 goals · 1,184 apps</span></div><img src="/img/avatar-messi.svg" alt="Lionel Messi" width="44" height="44" class="tug-avatar" loading="lazy" /></div>`;
+    arena.insertBefore(head, rowsWrap);
+  }
   const splits = (d && d.splits) || {};
   const rWC = (splits.ronaldo && splits.ronaldo.worldCup) || {};
   const mWC = (splits.worldCup && splits.worldCup.messi) || {};
