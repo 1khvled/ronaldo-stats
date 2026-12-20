@@ -3365,7 +3365,7 @@
   "pages": [
    "gear"
   ],
-  "ctx": "Price checked on Amazon  [Check on Amazon ↗] ⭐ Tournament Kit"
+  "ctx": "Price checked on Amazon  [Check on Amazon ↗] Tournament Kit"
  },
  "Check the listing for the price": {
   "count": 2,
@@ -3499,7 +3499,7 @@
   "pages": [
    "gear"
   ],
-  "ctx": "Apparel &amp; Hoodies (2)  [Collectibles &amp; Prints (1)] 🇵🇹 Portugal"
+  "ctx": "Apparel &amp; Hoodies (2)  [Collectibles &amp; Prints (1)] Portugal"
  },
  "Community &amp; Support": {
   "count": 1,
@@ -6797,7 +6797,7 @@
   "pages": [
    "gear"
   ],
-  "ctx": "🇵🇹 Portugal  [Official Matchwear] Portugal Home Jersey #7 Ronaldo"
+  "ctx": "Portugal  [Official Matchwear] Portugal Home Jersey #7 Ronaldo"
  },
  "Official Senior Career": {
   "count": 1,
@@ -6978,9 +6978,10 @@
   "ctx": "35  [Plus 5 Ballons d'Or ·] Full honours"
  },
  "Portugal": {
-  "count": 10,
+  "count": 11,
   "pages": [
    "dashboard",
+   "gear",
    "index",
    "timeline"
   ],
@@ -8924,6 +8925,13 @@
   ],
   "ctx": "12  [Total for Real Madrid] 438"
  },
+ "Tournament Kit": {
+  "count": 1,
+  "pages": [
+   "gear"
+  ],
+  "ctx": "Check on Amazon ↗  [Tournament Kit] Official Matchwear"
+ },
  "Trophies": {
   "count": 21,
   "pages": [
@@ -10491,13 +10499,6 @@
   ],
   "ctx": "Every meeting with Real Madrid, the goal log and video clips.  [⭐ Champions League Record] 140 UEFA Champions League goals, 183 appearances, 42 assists and 5 titles."
  },
- "⭐ Tournament Kit": {
-  "count": 1,
-  "pages": [
-   "gear"
-  ],
-  "ctx": "Check on Amazon ↗  [⭐ Tournament Kit] Official Matchwear"
- },
  "⭐ UCL Hub": {
   "count": 1,
   "pages": [
@@ -10514,13 +10515,6 @@
    "real-madrid"
   ],
   "ctx": "Ronaldo at Real Madrid  [⭐ UEFA Champions League] Goals by Year (69 in 2013)"
- },
- "🇵🇹 Portugal": {
-  "count": 1,
-  "pages": [
-   "gear"
-  ],
-  "ctx": "Collectibles &amp; Prints (1)  [🇵🇹 Portugal] Official Matchwear"
  },
  "🇵🇹 Portugal (146 Goals)": {
   "count": 1,
