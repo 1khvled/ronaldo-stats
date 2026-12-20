@@ -16448,12 +16448,14 @@ html[dir="rtl"] .lang-card-option { text-align: right; }
   border-color: var(--brand) !important;
 }
 .bento-right-stack .road-1000-footer {
-  flex-wrap: nowrap !important;
+  flex-wrap: wrap !important;
   justify-content: space-between !important;
-  gap: 8px 12px !important;
+  gap: 8px 14px !important;
 }
-@media (max-width: 720px) {
-  .bento-right-stack .road-1000-footer {
-    flex-wrap: wrap !important;
-  }
+.btn-copy-inline {
+  white-space: nowrap !important;
+  flex-shrink: 0 !important;
+}
+.bento-right-stack .r1000-link {
+  white-space: nowrap !important;
 }
