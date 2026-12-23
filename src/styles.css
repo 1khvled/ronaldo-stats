@@ -16790,3 +16790,72 @@ body[data-page="timeline"] .tl-photo img {
     padding-right: 24px !important;
   }
 }
+
+/* 8. Fix sidebar brand logo: never fade on hover, never jump to 80px, never clip when collapsed */
+@media (min-width: 901px) {
+  .rail .rail-badge,
+  .rail:hover .rail-badge,
+  .rail:focus-within .rail-badge {
+    min-height: 44px !important;
+  }
+  .rail .rail-mark,
+  .rail:hover .rail-mark,
+  .rail:focus-within .rail-mark,
+  .rail-badge:hover .rail-mark {
+    opacity: 1 !important;
+    display: block !important;
+    width: 34px !important;
+    height: 34px !important;
+    flex: 0 0 34px !important;
+    margin: 0 !important;
+    object-fit: contain !important;
+  }
+  html[data-rail="collapsed"] .rail-head {
+    align-items: center !important;
+    justify-content: center !important;
+  }
+  html[data-rail="collapsed"] .rail .rail-badge,
+  html[data-rail="collapsed"] .rail:hover .rail-badge,
+  html[data-rail="collapsed"] .rail:focus-within .rail-badge {
+    width: 42px !important;
+    min-width: 42px !important;
+    height: 42px !important;
+    min-height: 42px !important;
+    padding: 0 !important;
+    gap: 0 !important;
+    margin: 0 auto !important;
+    justify-content: center !important;
+    align-items: center !important;
+    overflow: visible !important;
+  }
+  html[data-rail="collapsed"] .rail .rail-mark {
+    width: 32px !important;
+    height: 32px !important;
+    flex: 0 0 32px !important;
+  }
+}
+@media (min-width: 901px) and (max-width: 1099px) {
+  html:not([data-rail="expanded"]) .rail-head {
+    align-items: center !important;
+    justify-content: center !important;
+  }
+  html:not([data-rail="expanded"]) .rail .rail-badge,
+  html:not([data-rail="expanded"]) .rail:hover .rail-badge,
+  html:not([data-rail="expanded"]) .rail:focus-within .rail-badge {
+    width: 42px !important;
+    min-width: 42px !important;
+    height: 42px !important;
+    min-height: 42px !important;
+    padding: 0 !important;
+    gap: 0 !important;
+    margin: 0 auto !important;
+    justify-content: center !important;
+    align-items: center !important;
+    overflow: visible !important;
+  }
+  html:not([data-rail="expanded"]) .rail .rail-mark {
+    width: 32px !important;
+    height: 32px !important;
+    flex: 0 0 32px !important;
+  }
+}
