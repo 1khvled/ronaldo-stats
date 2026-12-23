@@ -28,6 +28,11 @@ const htmlPages = [
   "al-nassr.html",
   "manchester-united.html",
   "portugal.html",
+  "road-to-1000.html",
+  "tactical-evolution.html",
+  "free-kicks-penalties.html",
+  "ucl-knockout-dominance.html",
+  "longevity-after-30.html",
 ];
 
 for (const p of htmlPages) {

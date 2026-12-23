@@ -79,7 +79,12 @@ const rollupInput = {
   hat_tricks: resolve(root, 'hat-tricks.html'),
   al_nassr: resolve(root, 'al-nassr.html'),
   manchester_united: resolve(root, 'manchester-united.html'),
-  portugal: resolve(root, 'portugal.html')
+  portugal: resolve(root, 'portugal.html'),
+  road_to_1000: resolve(root, 'road-to-1000.html'),
+  tactical_evolution: resolve(root, 'tactical-evolution.html'),
+  free_kicks_penalties: resolve(root, 'free-kicks-penalties.html'),
+  ucl_knockout_dominance: resolve(root, 'ucl-knockout-dominance.html'),
+  longevity_after_30: resolve(root, 'longevity-after-30.html')
 };
 
 for (const l of langs) {

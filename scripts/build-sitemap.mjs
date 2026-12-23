@@ -43,8 +43,7 @@ const SUBPAGES = [
   { slug: "real-madrid", changefreq: "weekly", priority: "0.9", lastmod: todayIso },
   { slug: "champions-league", changefreq: "monthly", priority: "0.9", lastmod: todayIso },
   { slug: "timeline", changefreq: "weekly", priority: "0.9", lastmod: todayIso },
-  { slug: "trophies", changefreq: "monthly", priority: "0.85", lastmod: todayIso },
-  { slug: "gear", changefreq: "weekly", priority: "0.85", lastmod: todayIso }
+  { slug: "trophies", changefreq: "monthly", priority: "0.85", lastmod: todayIso }
 ];
 
 const EN_ONLY_PAGES = [
@@ -52,6 +51,11 @@ const EN_ONLY_PAGES = [
   { slug: "al-nassr", changefreq: "weekly", priority: "0.9", lastmod: todayIso },
   { slug: "manchester-united", changefreq: "monthly", priority: "0.9", lastmod: todayIso },
   { slug: "portugal", changefreq: "weekly", priority: "0.9", lastmod: todayIso },
+  { slug: "road-to-1000", changefreq: "weekly", priority: "0.9", lastmod: todayIso },
+  { slug: "tactical-evolution", changefreq: "monthly", priority: "0.85", lastmod: todayIso },
+  { slug: "free-kicks-penalties", changefreq: "monthly", priority: "0.85", lastmod: todayIso },
+  { slug: "ucl-knockout-dominance", changefreq: "monthly", priority: "0.85", lastmod: todayIso },
+  { slug: "longevity-after-30", changefreq: "monthly", priority: "0.85", lastmod: todayIso },
   { slug: "about", changefreq: "monthly", priority: "0.6", lastmod: todayIso },
   { slug: "methodology", changefreq: "monthly", priority: "0.6", lastmod: todayIso },
   { slug: "privacy", changefreq: "yearly", priority: "0.5", lastmod: todayIso },

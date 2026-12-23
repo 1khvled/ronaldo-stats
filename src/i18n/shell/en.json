@@ -1501,7 +1501,7 @@
    "timeline",
    "trophies"
   ],
-  "ctx": "vs Real Madrid  [450G] UCL Hub"
+  "ctx": "Real Madrid  [450G] UCL Hub"
  },
  "5 Ballon d'Or Awards": {
   "count": 1,
@@ -1694,6 +1694,13 @@
    "index"
   ],
   "ctx": ". His best club season was 2011/12:  [60 goals] for Real Madrid."
+ },
+ "66 Free Kicks &amp; 185 Penalties Analyzed": {
+  "count": 1,
+  "pages": [
+   "index"
+  ],
+  "ctx": "Four Tactical Reinventions (2002–2026)  [66 Free Kicks &amp; 185 Penalties Analyzed] Why His 67 UCL Knockout Goals Stand Alone"
  },
  "66 direct free-kick goals": {
   "count": 2,
@@ -2233,22 +2240,6 @@
   ],
   "ctx": "Greece at Euro 2004  [; his first Manchester United goal that same year was a free kick against Portsmouth.] When did Ronaldo win the Champions League?"
  },
- "@messistat1": {
-  "count": 20,
-  "pages": [
-   "champions-league",
-   "dashboard",
-   "gear",
-   "goalsbyseason",
-   "goalsbyyear",
-   "index",
-   "real-madrid",
-   "ronaldo-vs-messi",
-   "timeline",
-   "trophies"
-  ],
-  "ctx": "[attr content]"
- },
  "A 3–1 victory over Liverpool in the Kyiv final — Real Madrid's fourth Champions League of his Madrid years and his fifth European Cup overall.": {
   "count": 1,
   "pages": [
@@ -2383,7 +2374,7 @@
   "ctx": "5 Feb 1985 (Age 41)  [Active] Al Nassr · Portugal"
  },
  "Advertise / Sponsor": {
-  "count": 12,
+  "count": 11,
   "pages": [
    "champions-league",
    "dashboard",
@@ -2396,7 +2387,7 @@
    "timeline",
    "trophies"
   ],
-  "ctx": "— Free Live Football Streams  [Advertise / Sponsor] Editorial &amp; Policies"
+  "ctx": "Follow on Substack  [Advertise / Sponsor] 1khvled.dev@gmail.com"
  },
  "After 2026 (season in progress).": {
   "count": 1,
@@ -4474,7 +4465,7 @@
   "pages": [
    "index"
   ],
-  "ctx": "Advertise / Sponsor  [Editorial &amp; Policies] About RonaldoStats"
+  "ctx": "Scoring After 30: Defying the Aging Curve  [Editorial &amp; Policies] About RonaldoStats"
  },
  "Eight": {
   "count": 1,
@@ -5057,23 +5048,7 @@
   ],
   "ctx": "▾  [Five times] : 2008, 2013, 2014, 2016 and 2017. The first came at 23, with the vote on 77 of 96 ballots."
  },
- "Follow @messistat1 on X": {
-  "count": 10,
-  "pages": [
-   "champions-league",
-   "dashboard",
-   "gear",
-   "goalsbyseason",
-   "goalsbyyear",
-   "index",
-   "real-madrid",
-   "ronaldo-vs-messi",
-   "timeline",
-   "trophies"
-  ],
-  "ctx": "Français (France, Canada)  [Follow @messistat1 on X] Advertise / Sponsor"
- },
- "Follow RonaldoStats on X (@messistat1)": {
+ "Follow RonaldoStats on Substack": {
   "count": 10,
   "pages": [
    "champions-league",
@@ -5088,6 +5063,22 @@
    "trophies"
   ],
   "ctx": "[attr aria-label]"
+ },
+ "Follow on Substack": {
+  "count": 10,
+  "pages": [
+   "champions-league",
+   "dashboard",
+   "gear",
+   "goalsbyseason",
+   "goalsbyyear",
+   "index",
+   "real-madrid",
+   "ronaldo-vs-messi",
+   "timeline",
+   "trophies"
+  ],
+  "ctx": "Français (France, Canada)  [Follow on Substack] Advertise / Sponsor"
  },
  "Football League Cup": {
   "count": 1,
@@ -5124,6 +5115,13 @@
   ],
   "ctx": "2008, 2014, 2016 and 2017 with Manchester United and Real Madrid.  [Four FIFA Club World Cups] Portugal &amp; the FIFA World Cup"
  },
+ "Four Tactical Reinventions (2002–2026)": {
+  "count": 1,
+  "pages": [
+   "index"
+  ],
+  "ctx": "Road to 1,000 Goals: Pace &amp; Projections  [Four Tactical Reinventions (2002–2026)] 66 Free Kicks &amp; 185 Penalties Analyzed"
+ },
  "Fourth title; 100th Champions League goal against Bayern": {
   "count": 1,
   "pages": [
@@ -5147,14 +5145,14 @@
    "real-madrid",
    "ronaldo-vs-messi"
   ],
-  "ctx": "Português (Brasil, Portugal)  [Français (France, Canada)] Follow @messistat1 on X"
+  "ctx": "Português (Brasil, Portugal)  [Français (France, Canada)] Follow on Substack"
  },
  "Français (France, Niger)": {
   "count": 1,
   "pages": [
    "gear"
   ],
-  "ctx": "Português (Brasil, Portugal)  [Français (France, Niger)] Follow @messistat1 on X"
+  "ctx": "Português (Brasil, Portugal)  [Français (France, Niger)] Follow on Substack"
  },
  "Free Kicks &amp; Penalties": {
   "count": 1,
@@ -5609,7 +5607,7 @@
    "timeline",
    "trophies"
   ],
-  "ctx": "vs Messi  [H2H] vs Real Madrid"
+  "ctx": "vs Messi  [H2H] Real Madrid"
  },
  "Has Ronaldo won a major international title?": {
   "count": 1,
@@ -6221,13 +6219,6 @@
   ],
   "ctx": "0.3%  [King's Cup] Al Nassr"
  },
- "Koora Live": {
-  "count": 1,
-  "pages": [
-   "index"
-  ],
-  "ctx": "●  [Koora Live] — Free Live Football Streams"
- },
  "La Décima": {
   "count": 2,
   "pages": [
@@ -6403,13 +6394,6 @@
    "trophies"
   ],
   "ctx": "SISTER SITE  [Lionel Messi stats] Goals, trophies and records for Messi — updated daily."
- },
- "Live Match Streams &amp; Partners": {
-  "count": 1,
-  "pages": [
-   "index"
-  ],
-  "ctx": "RSSSF International Records  [Live Match Streams &amp; Partners] ●"
  },
  "M10": {
   "count": 10,
@@ -6873,6 +6857,13 @@
   ],
   "ctx": "Milestone  [Opponent] Date"
  },
+ "Original Editorial Analysis": {
+  "count": 1,
+  "pages": [
+   "index"
+  ],
+  "ctx": "RSSSF International Records  [Original Editorial Analysis] Road to 1,000 Goals: Pace &amp; Projections"
+ },
  "Other": {
   "count": 2,
   "pages": [
@@ -7225,18 +7216,23 @@
   "pages": [
    "index"
   ],
-  "ctx": "France Football (Ballon d'Or)  [RSSSF International Records] Live Match Streams &amp; Partners"
+  "ctx": "France Football (Ballon d'Or)  [RSSSF International Records] Original Editorial Analysis"
  },
  "Real Madrid": {
-  "count": 48,
+  "count": 68,
   "pages": [
    "champions-league",
    "dashboard",
+   "gear",
    "goalsbyseason",
+   "goalsbyyear",
    "index",
-   "timeline"
+   "real-madrid",
+   "ronaldo-vs-messi",
+   "timeline",
+   "trophies"
   ],
-  "ctx": "Al Nassr · Portugal  [Real Madrid] 450"
+  "ctx": "[attr aria-label]"
  },
  "Real Madrid (2009–2018)": {
   "count": 2,
@@ -7415,6 +7411,13 @@
    "index"
   ],
   "ctx": "[attr aria-label]"
+ },
+ "Road to 1,000 Goals: Pace &amp; Projections": {
+  "count": 1,
+  "pages": [
+   "index"
+  ],
+  "ctx": "Original Editorial Analysis  [Road to 1,000 Goals: Pace &amp; Projections] Four Tactical Reinventions (2002–2026)"
  },
  "Ronaldo": {
   "count": 12,
@@ -7948,6 +7951,13 @@
    "champions-league"
   ],
   "ctx": "First European Crown (2008):  [Scored in the Moscow final for Manchester United before winning four more with Real Madrid.] UCL Goals"
+ },
+ "Scoring After 30: Defying the Aging Curve": {
+  "count": 1,
+  "pages": [
+   "index"
+  ],
+  "ctx": "Why His 67 UCL Knockout Goals Stand Alone  [Scoring After 30: Defying the Aging Curve] Editorial &amp; Policies"
  },
  "Scoring Breakdown by Body Part": {
   "count": 1,
@@ -9439,6 +9449,13 @@
   ],
   "ctx": "Lionel Messi has 21 World Cup goals in 26 matches, four of them in the knockout rounds. Cristiano Ronaldo has 11 goals across six World Cups, from 2006 to 2026, and in 2026 he became the first man to score at six of them. Messi leads the goal count by 10.  [Who won more of the direct head-to-head me"
  },
+ "Why His 67 UCL Knockout Goals Stand Alone": {
+  "count": 1,
+  "pages": [
+   "index"
+  ],
+  "ctx": "66 Free Kicks &amp; 185 Penalties Analyzed  [Why His 67 UCL Knockout Goals Stand Alone] Scoring After 30: Defying the Aging Curve"
+ },
  "Why Your Support Matters": {
   "count": 1,
   "pages": [
@@ -9875,11 +9892,10 @@
   "ctx": "69 goals  [in the calendar year — his best, including a hat-trick for Portugal inside 15 minutes.] 2016"
  },
  "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1": {
-  "count": 12,
+  "count": 11,
   "pages": [
    "champions-league",
    "dashboard",
-   "gear",
    "goalsbyseason",
    "goalsbyyear",
    "index",
@@ -9910,6 +9926,13 @@
    "ronaldo-vs-messi",
    "timeline",
    "trophies"
+  ],
+  "ctx": "[attr content]"
+ },
+ "noindex, follow": {
+  "count": 1,
+  "pages": [
+   "gear"
   ],
   "ctx": "[attr content]"
  },
@@ -10053,22 +10076,6 @@
   ],
   "ctx": "[attr aria-label]"
  },
- "vs Real Madrid": {
-  "count": 20,
-  "pages": [
-   "champions-league",
-   "dashboard",
-   "gear",
-   "goalsbyseason",
-   "goalsbyyear",
-   "index",
-   "real-madrid",
-   "ronaldo-vs-messi",
-   "timeline",
-   "trophies"
-  ],
-  "ctx": "[attr aria-label]"
- },
  "website": {
   "count": 7,
   "pages": [
@@ -10188,13 +10195,6 @@
    "index"
   ],
   "ctx": "69 goals in 2013  [— 59 for Real Madrid and 10 for Portugal — his best calendar year. The next-best years are 2012 (63), 2014 (61), 2011 (60) and 2015 (57). Check the] 2013 scoring log"
- },
- "— Free Live Football Streams": {
-  "count": 1,
-  "pages": [
-   "index"
-  ],
-  "ctx": "Koora Live  [— Free Live Football Streams] Advertise / Sponsor"
  },
  "— Ronaldo converts the extra-time penalty at the Estádio da Luz to win a 4–1 Champions League final after extra time, giving Real Madrid a tenth European Cup and a personal 17-goal Champions League season.": {
   "count": 1,
