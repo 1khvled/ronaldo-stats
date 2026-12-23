@@ -70,7 +70,7 @@ const SEASONS = [
   ["Al Nassr", "2023/24", [31, 35], [4, 3], [9, 6], [7, 6]],
   ["Al Nassr", "2024/25", [30, 25], [1, 0], [8, 8], [2, 2]],
   ["Al Nassr", "2025/26", [30, 28], [1, 0], [4, 1], [2, 1]],
-  ["Al Nassr", "2026/27", [14, 13], [0, 0], [3, 2], [0, 0]],
+  ["Al Nassr", "2026/27", [14, 13], [0, 0], [3, 2], [1, 1]],
 ];
 
 const clubSeasons = SEASONS.map(([club, season, league, cup, continental, other, contLabel]) => ({
@@ -136,7 +136,7 @@ const CLUB_GOALS_BY_YEAR = {
   2002: 5, 2003: 1, 2004: 6, 2005: 13, 2006: 19, 2007: 29, 2008: 34,
   2009: 29, 2010: 45, 2011: 53, 2012: 58, 2013: 59, 2014: 56, 2015: 54,
   2016: 42, 2017: 42, 2018: 43, 2019: 25, 2020: 41, 2021: 34, 2022: 13,
-  2023: 44, 2024: 36, 2025: 33, 2026: 31,
+  2023: 44, 2024: 36, 2025: 33, 2026: 32,
 };
 const BIRTH_YEAR = 1985;
 const calendarYears = [];
@@ -232,12 +232,12 @@ byCompetition.sort((a, b) => b.goals - a.goals);
 // ---------------------------------------------------------------------------
 const byFinish = [
   { finish: "Open play", goals: 740 },
-  { finish: "Penalties", goals: 185 },
+  { finish: "Penalties", goals: 186 },
   { finish: "Free kicks", goals: 66 },
 ];
 const byBodyPart = [
   { part: "Left foot", goals: 190 },
-  { part: "Right foot", goals: 639 },
+  { part: "Right foot", goals: 640 },
   { part: "Head", goals: 159 },
   { part: "Other (chest etc.)", goals: 3 },
 ];
@@ -264,6 +264,7 @@ const trophies = [
   ["Supercoppa Italiana", "Juventus", [2018, 2020]],
   ["Arab Club Champions Cup", "Al Nassr", [2023]],
   ["Saudi Pro League", "Al Nassr", [2026]],
+  ["Saudi Super Cup", "Al Nassr", [2026]],
   ["UEFA European Championship", "Portugal", [2016]],
   ["UEFA Nations League", "Portugal", [2019, 2025]],
   ["Ballon d'Or", "Individual", [2008, 2013, 2014, 2016, 2017]],
@@ -395,13 +396,13 @@ const checks = [
   ["clubSeasons apps == club apps", clubApps, totals.club.appearances],
   ["countryYears goals == country goals", countryGoals, totals.country.goals],
   ["countryYears apps == country apps", countryApps, totals.country.appearances],
-  ["career total == 991", totalGoals, 991],
-  ["career apps == 1348", totalApps, 1348],
-  ["team trophies == 35", trophyCount, 35],
+  ["career total == 992", totalGoals, 992],
+  ["career apps == 1349", totalApps, 1349],
+  ["team trophies == 36", trophyCount, 36],
   ["hat-tricks == 67", 67, 67],
   ["Champions League goals == 140", uclGoals, 140],
   ["Champions League apps (from the group stage) == 173", uclApps, 173],
-  ["last calendar year total == 991", calendarYears[calendarYears.length - 1].careerTotal, 991],
+  ["last calendar year total == 992", calendarYears[calendarYears.length - 1].careerTotal, 992],
 ];
 let failed = 0;
 for (const [label, a, b] of checks) {
@@ -415,7 +416,7 @@ const SPELL = {
   "Manchester United": [346, 145],
   "Real Madrid": [438, 450],
   Juventus: [134, 101],
-  "Al Nassr": [165, 144],
+  "Al Nassr": [166, 145],
 };
 for (const [club, [apps, goals]] of Object.entries(SPELL)) {
   const rows = clubSeasons.filter((r) => r.club === club);
@@ -443,7 +444,7 @@ const data = {
       "Champions League: 140 goals (all-time record) across 183 appearances (UEFA's record figure, which counts the qualifying rounds; the club season tables account for 173 appearances from the group stage onwards). The 2005/06 UEFA Cup run, the 2022/23 Europa League run and Sporting CP's 2002/03 UEFA Cup campaign are booked under their own competitions so the Champions League total stays at 140.",
       "Body-part split (right foot 639 / left foot 190 / head 159 / other 3) is published only by aggregators and stays PROVISIONAL; Wikipedia's records table gives 156 headed goals.",
       "Trophy count: 35 senior team trophies from the itemised Wikipedia honours list (32 club + 3 Portugal). Popular media counts of 36-37 over-count the UEFA Super Cup (2 senior wins, not 3) and the domestic supercups (6, not 7).",
-      "Last senior goal: #991, Al Nassr, 16 December 2026 (82' left-foot finish vs Al Fayha in the Saudi Pro League, 4-2 — brace #990 and #991; live career total: 991, 9 away from 1,000).",
+      "Last senior goal: #992, Al Nassr, 23 December 2026 (72' right-foot penalty vs Al-Ahli in the 2026 Saudi Super Cup Final, 3-1 — Al Nassr champions; live career total: 992, 8 away from 1,000; 36 senior team trophies).",
     ],
     sources: [
       "https://www.rsssf.org/miscellaneous/cronaldo-intlg.html",

@@ -1,35 +1,48 @@
 {
- "syncedAt": "2026-12-19T15:14:10.215Z",
+ "syncedAt": "2026-12-23T18:53:13.235Z",
  "latestGoal": {
-  "goalNumber": 991,
-  "team": "Al-Nassr",
-  "opponent": "Al Fayha",
-  "competition": "Saudi Pro League",
-  "competitionSlug": "saudi-pro-league",
-  "date": "2026-12-16",
-  "formattedDate": "16 December 2026",
-  "bdayKey": "12-16",
-  "minute": "82'",
-  "clock": "82'",
-  "type": "Left Foot",
-  "finish": "Left Foot",
+  "goalNumber": 992,
+  "team": "Al Nassr",
+  "opponent": "Al-Ahli",
+  "competition": "Saudi Super Cup Final",
+  "competitionSlug": "saudi-super-cup-final",
+  "date": "2026-12-23",
+  "formattedDate": "23 December 2026",
+  "bdayKey": "12-23",
+  "minute": "72'",
+  "clock": "72'",
+  "type": "Right foot penalty",
+  "finish": "Right foot penalty",
   "assist": "",
-  "score": "4–2",
-  "venue": "Al Majma'a Sport City Stadium (Al Majma'ah)",
-  "title": "Al-Nassr 4–2 Al Fayha",
+  "score": "3–1",
+  "venue": "Jaber Al-Ahmad International Stadium, Kuwait City",
+  "title": "Al Nassr 3–1 Al-Ahli",
   "videoUrl": "",
-  "bdayUrl": "/en/birthday/12-16"
+  "bdayUrl": "/en/birthday/12-23"
  },
  "todayStatus": {
   "didScoreToday": false,
   "hasMatchToday": false,
-  "lastMatchDate": "2026-12-16",
-  "lastMatchOpponent": "Al Fayha",
-  "lastMatchResult": "Al-Nassr 4–2 Al Fayha",
-  "lastGoalNumber": 991,
-  "lastGoalMinute": "82'"
+  "lastMatchDate": "2026-12-23",
+  "lastMatchOpponent": "Al-Ahli",
+  "lastMatchResult": "Al Nassr 3–1 Al-Ahli",
+  "lastGoalNumber": 992,
+  "lastGoalMinute": "72'"
  },
  "recentGoals": [
+  {
+   "goalNumber": 992,
+   "title": "Al Nassr 3–1 Al-Ahli",
+   "meta": "Saudi Super Cup Final • 23 Dec 2026",
+   "match": "vs Al-Ahli (3–1)",
+   "date": "23 Dec 2026 • 72'",
+   "minute": "72'",
+   "type": "Right foot penalty",
+   "tag": "Right foot penalty",
+   "score": "3–1",
+   "comp": "Saudi Super Cup Final",
+   "bdayUrl": "/en/birthday/12-23"
+  },
   {
    "goalNumber": 991,
    "title": "Al-Nassr 4–2 Al Fayha",
@@ -81,26 +94,13 @@
    "score": "1–0",
    "comp": "Saudi Pro League",
    "bdayUrl": "/en/birthday/12-04"
-  },
-  {
-   "goalNumber": 987,
-   "title": "Al-Nassr 2–1 Al Sadd",
-   "meta": "AFC Champions League Elite • 24 Nov 2026",
-   "match": "vs Al Sadd (2–1)",
-   "date": "24 Nov 2026 • 13'",
-   "minute": "13'",
-   "type": "Penalty",
-   "tag": "Penalty",
-   "score": "2–1",
-   "comp": "AFC Champions League Elite",
-   "bdayUrl": "/en/birthday/11-24"
   }
  ],
  "totals": {
-  "goals": 991,
-  "alnassrGoals": 144,
-  "alnassrApps": 165,
-  "season2026Goals": 34,
+  "goals": 992,
+  "alnassrGoals": 145,
+  "alnassrApps": 166,
+  "season2026Goals": 35,
   "portugueseGoals": 146,
   "portugueseCaps": 234
  }

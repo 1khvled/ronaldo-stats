@@ -84,10 +84,14 @@ const legendItems = segments
   })
   .join("\n");
 
+const teamTrophies = (data.trophies || [])
+  .filter((t) => Array.isArray(t) && t[1] !== "Individual")
+  .reduce((acc, t) => acc + (Array.isArray(t[2]) ? t[2].length : 0), 0) || 36;
+
 // 4 KPI glass cards safely positioned at y=418..516 (completely above X bottom title bar)
 const kpis = [
   { val: String(totalAssists), label: "ASSISTS", accent: "#F5C542" },
-  { val: "35", label: "TROPHIES", accent: "#F5C542" },
+  { val: String(teamTrophies), label: "TROPHIES", accent: "#F5C542" },
   { val: "140", label: "UCL GOALS", accent: "#38BDF8" },
   { val: "5", label: "BALLONS D'OR", accent: "#F5C542" },
 ];
