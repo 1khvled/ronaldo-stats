@@ -306,9 +306,9 @@
 
   /* --------------------------------------------------------------- wiring */
   function injectAdSense() {
-    // Skip on localhost / 127.0.0.1 (dev environment).
+    // Skip on localhost / 127.0.0.1 / Vercel preview URLs.
     const hostname = location.hostname;
-    if (hostname === 'localhost' || hostname === '127.0.0.1' || hostname === '') return;
+    if (hostname === 'localhost' || hostname === '127.0.0.1' || hostname === '' || hostname.endsWith('.vercel.app')) return;
 
     // Skip when owner ad-free mode is active (either URL param or localStorage).
     // ?owner=1 is checked first so the owner NEVER self-triggers AdSense impressions.
