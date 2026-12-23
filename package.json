@@ -40,6 +40,8 @@
     "fetch:gear": "node scripts/fetch-gear-products.mjs && node scripts/apply-gear-products.mjs"
   },
   "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "sharp": "^0.35.6",
     "vite": "^6.0.0"
   },
   "dependencies": {
