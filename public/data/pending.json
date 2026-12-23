@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T12:24:34.474Z",
+  "updated": "2026-12-23T18:12:48.031Z",
   "generator": "scripts/smart-check.mjs (local) + worker/smart-check.js (cron); never writes ronaldo-data.json",
   "cutoff": "Only matches dated after VERIFIED_THROUGH are staged. Everything earlier is already folded into ronaldo-data.json.",
   "provisional": [],
