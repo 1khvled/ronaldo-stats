@@ -177,8 +177,38 @@
       "permanent": true
     },
     {
-      "source": "/en/birthday",
-      "destination": "/en/dashboard",
+      "source": "/birthday",
+      "destination": "/en/birthday",
+      "permanent": true
+    },
+    {
+      "source": "/birthday.html",
+      "destination": "/en/birthday",
+      "permanent": true
+    },
+    {
+      "source": "/road-to-1000",
+      "destination": "/en/road-to-1000",
+      "permanent": true
+    },
+    {
+      "source": "/tactical-evolution",
+      "destination": "/en/tactical-evolution",
+      "permanent": true
+    },
+    {
+      "source": "/free-kicks-penalties",
+      "destination": "/en/free-kicks-penalties",
+      "permanent": true
+    },
+    {
+      "source": "/ucl-knockout-dominance",
+      "destination": "/en/ucl-knockout-dominance",
+      "permanent": true
+    },
+    {
+      "source": "/longevity-after-30",
+      "destination": "/en/longevity-after-30",
       "permanent": true
     },
     {
@@ -291,6 +321,34 @@
     {
       "source": "/en/portugal",
       "destination": "/portugal.html"
+    },
+    {
+      "source": "/en/birthday",
+      "destination": "/en/birthday.html"
+    },
+    {
+      "source": "/en/birthday/:date",
+      "destination": "/en/birthday/:date.html"
+    },
+    {
+      "source": "/en/road-to-1000",
+      "destination": "/road-to-1000.html"
+    },
+    {
+      "source": "/en/tactical-evolution",
+      "destination": "/tactical-evolution.html"
+    },
+    {
+      "source": "/en/free-kicks-penalties",
+      "destination": "/free-kicks-penalties.html"
+    },
+    {
+      "source": "/en/ucl-knockout-dominance",
+      "destination": "/ucl-knockout-dominance.html"
+    },
+    {
+      "source": "/en/longevity-after-30",
+      "destination": "/longevity-after-30.html"
     },
     {
       "source": "/advertise",
