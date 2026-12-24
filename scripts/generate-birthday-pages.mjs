@@ -81,6 +81,7 @@ function buildPage({ title, desc, url, mainHtml, jsonLd }) {
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"/>
 <meta name="google-adsense-account" content="ca-pub-8397501846754760"/>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8397501846754760" crossorigin="anonymous"></script>
+${builtJs}
 ${builtCss}
 <script type="application/ld+json">${JSON.stringify(jsonLd)}</script>
 <script>(function(){try{const s=localStorage.getItem('theme');const d=window.matchMedia('(prefers-color-scheme: dark)').matches;if(s==='dark'||(!s&&d))document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();</script>
