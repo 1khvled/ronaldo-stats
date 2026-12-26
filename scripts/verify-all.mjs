@@ -70,6 +70,7 @@ const TOKENS = ["MessiStats", "messistat", "Inter Miami", "Camp Nou", "Rosario",
 // everything else from the Messi project is a leak.
 const ALLOWED = [
   "https://www.messistat.com",
+  "https://ronaldomessistats.substack.com",
   "https://x.com/messistat1",
   "https://twitter.com/messistat1",
   "@messistat1",
