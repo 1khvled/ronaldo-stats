@@ -184,9 +184,10 @@ function isOwnerNoAdsActive() {
   }
 }
 
-// ---------- High-Yield Monetization Architecture ----------
+/* ============ MONETIZATION & AD INTERSTITIALS DISABLED FOR SEO ============ */
+/* Googlebot-cloaked EU Deals modal/strip and Adsterra smartlink redirects
+   were removed so every visitor and crawler receives identical, clean pages. */
 function initMonetizationUnits() {
-  // Temporarily disabled Adsterra smartlinks/units during AdSense review.
   return;
   if (typeof window === "undefined" || typeof document === "undefined") return;
 
@@ -7704,8 +7705,11 @@ load().then((d) => {
 })();
 
 
-/* ============ EUROPE-ONLY ALIEXPRESS DEALS POPUP (@francedealsdz) ============ */
+/* ============ EUROPE-ONLY ALIEXPRESS DEALS POPUP (DISABLED) ============ */
+/* Removed unsolicited full-screen popup, sticky bottom strip, and user-agent
+   crawler check (cloaking risk) to protect Search rankings and page experience. */
 (function initEuDealsPopup() {
+  return;
   try {
     if (typeof window === "undefined" || typeof document === "undefined") return;
     if (window.__dsEuDealsInit) return;

@@ -23,7 +23,7 @@ if (!fs.existsSync(dataPath) || !fs.existsSync(shellPath)) {
 const bdayData = JSON.parse(fs.readFileSync(dataPath, "utf8"));
 const days = bdayData.calendar || {};
 const keys = Object.keys(days).sort();
-const totalGoals = bdayData.meta?.totalGoals || 991;
+const totalGoals = bdayData.meta?.totalGoals || 992;
 const daysWithGoals = bdayData.meta?.daysWithGoals || 284;
 const percentDays = bdayData.meta?.percentDaysScored || 77.6;
 
@@ -49,7 +49,10 @@ const esc = (s) =>
     .replace(/"/g, "&quot;")
     .replace(/'/g, "&#039;");
 
-function buildPage({ title, desc, url, mainHtml, jsonLd }) {
+function buildPage({ title, desc, url, mainHtml, jsonLd, noindex = false }) {
+  const robotsContent = noindex
+    ? "noindex, follow"
+    : "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1";
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -63,7 +66,7 @@ function buildPage({ title, desc, url, mainHtml, jsonLd }) {
 <link rel="alternate" hreflang="en" href="${url}"/>
 <link rel="alternate" hreflang="x-default" href="${url}"/>
 <script src="/js/ad-guard.js"></script>
-<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"/>
+<meta name="robots" content="${robotsContent}"/>
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f2f3f0"/>
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#09090b"/>
 <meta name="color-scheme" content="light dark"/>
@@ -194,7 +197,7 @@ for (let i = 0; i < keys.length; i++) {
     ]
   };
 
-  fs.writeFileSync(path.join(outDir, `${key}.html`), buildPage({ title, desc, url, mainHtml, jsonLd }), "utf8");
+  fs.writeFileSync(path.join(outDir, `${key}.html`), buildPage({ title, desc, url, mainHtml, jsonLd, noindex: goalsCount === 0 }), "utf8");
   sitemapEntries.push(`  <url>\n    <loc>${url}</loc>\n    <lastmod>${todayIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>${goalsCount > 0 ? "0.7" : "0.5"}</priority>\n  </url>`);
 }
 
@@ -254,17 +257,7 @@ fs.writeFileSync(path.join(distDir, "birthday.html"), hubHtml, "utf8");
 fs.writeFileSync(path.join(distDir, "en", "birthday.html"), hubHtml, "utf8");
 fs.writeFileSync(path.join(outDir, "index.html"), hubHtml, "utf8");
 
-// 3. Append /en/birthday + 366 day URLs to sitemaps
-const hubEntry = `  <url>\n    <loc>https://www.ronaldostats.site/en/birthday</loc>\n    <lastmod>${todayIso}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.9</priority>\n  </url>`;
-const block = `${hubEntry}\n${sitemapEntries.join("\n")}\n</urlset>`;
-
-for (const smPath of [distSitemapPath, publicSitemapPath]) {
-  if (fs.existsSync(smPath)) {
-    const sm = fs.readFileSync(smPath, "utf8");
-    if (!sm.includes("/en/birthday/01-01")) {
-      fs.writeFileSync(smPath, sm.replace("</urlset>", block), "utf8");
-    }
-  }
-}
-
-console.log(`[generate-birthday-pages] Generated /en/birthday hub + ${keys.length} date pages & updated sitemaps.`);
+// 3. Keep /en/birthday hub in sitemap.xml (managed by scripts/build-sitemap.mjs)
+// and avoid bloating the sitemap with 366 thin programmatic day pages while
+// keeping every date page live and crawlable via the interactive hub.
+console.log(`[generate-birthday-pages] Generated /en/birthday hub + ${keys.length} date pages (0-goal pages marked noindex,follow; sitemap kept focused).`);

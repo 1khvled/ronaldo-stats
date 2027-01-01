@@ -16,6 +16,26 @@ const todayIso = new Date().toISOString().split("T")[0];
 // a new goal (previously hardcoded at #932 / 1,178).
 import { S } from "./stats.mjs";
 
+const ronaldoDataMeta = (() => {
+  try {
+    return JSON.parse(fs.readFileSync(path.join(rootDir, "public", "data", "ronaldo-data.json"), "utf8")).meta || {};
+  } catch {
+    return {};
+  }
+})();
+const dataLastmod = /^\d{4}-\d{2}-\d{2}$/.test(ronaldoDataMeta.updated || "") ? ronaldoDataMeta.updated : todayIso;
+
+// Return the real file mtime YYYY-MM-DD so static pages stop emitting fake mass-updated dates.
+function pageLastmod(relFile, dynamic = false) {
+  if (dynamic) return dataLastmod;
+  try {
+    const stat = fs.statSync(path.join(rootDir, relFile));
+    return stat.mtime.toISOString().split("T")[0];
+  } catch {
+    return dataLastmod;
+  }
+}
+
 const CAREER_GOALS = S.goals;
 const CAREER_APPS = S.apps;
 const CAREER_TROPHIES = S.trophies;
@@ -36,30 +56,31 @@ const LG_OPP_TAG = (LG_OPP || "Opponent").replace(/[^A-Za-z0-9]+/g, " ").trim();
 // interpolate the raw number and let the locale wording carry the grammar.
 
 const SUBPAGES = [
-  { slug: "dashboard", changefreq: "daily", priority: "0.9", lastmod: todayIso },
-  { slug: "goalsbyseason", changefreq: "weekly", priority: "0.9", lastmod: todayIso },
-  { slug: "goalsbyyear", changefreq: "weekly", priority: "0.9", lastmod: todayIso },
-  { slug: "ronaldo-vs-messi", changefreq: "weekly", priority: "0.95", lastmod: todayIso },
-  { slug: "real-madrid", changefreq: "weekly", priority: "0.9", lastmod: todayIso },
-  { slug: "champions-league", changefreq: "monthly", priority: "0.9", lastmod: todayIso },
-  { slug: "timeline", changefreq: "weekly", priority: "0.9", lastmod: todayIso },
-  { slug: "trophies", changefreq: "monthly", priority: "0.85", lastmod: todayIso }
+  { slug: "dashboard", changefreq: "daily", priority: "0.9", lastmod: pageLastmod("dashboard.html", true) },
+  { slug: "goalsbyseason", changefreq: "weekly", priority: "0.9", lastmod: pageLastmod("goalsbyseason.html", true) },
+  { slug: "goalsbyyear", changefreq: "weekly", priority: "0.9", lastmod: pageLastmod("goalsbyyear.html", true) },
+  { slug: "ronaldo-vs-messi", changefreq: "weekly", priority: "0.95", lastmod: pageLastmod("ronaldo-vs-messi.html", true) },
+  { slug: "real-madrid", changefreq: "monthly", priority: "0.9", lastmod: pageLastmod("real-madrid.html", false) },
+  { slug: "champions-league", changefreq: "monthly", priority: "0.9", lastmod: pageLastmod("champions-league.html", false) },
+  { slug: "timeline", changefreq: "weekly", priority: "0.9", lastmod: pageLastmod("timeline.html", true) },
+  { slug: "trophies", changefreq: "monthly", priority: "0.85", lastmod: pageLastmod("trophies.html", true) }
 ];
 
 const EN_ONLY_PAGES = [
-  { slug: "hat-tricks", changefreq: "weekly", priority: "0.9", lastmod: todayIso },
-  { slug: "al-nassr", changefreq: "weekly", priority: "0.9", lastmod: todayIso },
-  { slug: "manchester-united", changefreq: "monthly", priority: "0.9", lastmod: todayIso },
-  { slug: "portugal", changefreq: "weekly", priority: "0.9", lastmod: todayIso },
-  { slug: "road-to-1000", changefreq: "weekly", priority: "0.9", lastmod: todayIso },
-  { slug: "tactical-evolution", changefreq: "monthly", priority: "0.85", lastmod: todayIso },
-  { slug: "free-kicks-penalties", changefreq: "monthly", priority: "0.85", lastmod: todayIso },
-  { slug: "ucl-knockout-dominance", changefreq: "monthly", priority: "0.85", lastmod: todayIso },
-  { slug: "longevity-after-30", changefreq: "monthly", priority: "0.85", lastmod: todayIso },
-  { slug: "about", changefreq: "monthly", priority: "0.6", lastmod: todayIso },
-  { slug: "methodology", changefreq: "monthly", priority: "0.6", lastmod: todayIso },
-  { slug: "privacy", changefreq: "yearly", priority: "0.5", lastmod: todayIso },
-  { slug: "contact", changefreq: "monthly", priority: "0.5", lastmod: todayIso }
+  { slug: "birthday", changefreq: "weekly", priority: "0.9", lastmod: dataLastmod },
+  { slug: "hat-tricks", changefreq: "weekly", priority: "0.9", lastmod: pageLastmod("hat-tricks.html", true) },
+  { slug: "al-nassr", changefreq: "weekly", priority: "0.9", lastmod: pageLastmod("al-nassr.html", true) },
+  { slug: "manchester-united", changefreq: "monthly", priority: "0.9", lastmod: pageLastmod("manchester-united.html", false) },
+  { slug: "portugal", changefreq: "weekly", priority: "0.9", lastmod: pageLastmod("portugal.html", true) },
+  { slug: "road-to-1000", changefreq: "weekly", priority: "0.9", lastmod: pageLastmod("road-to-1000.html", true) },
+  { slug: "tactical-evolution", changefreq: "monthly", priority: "0.85", lastmod: pageLastmod("tactical-evolution.html", false) },
+  { slug: "free-kicks-penalties", changefreq: "monthly", priority: "0.85", lastmod: pageLastmod("free-kicks-penalties.html", false) },
+  { slug: "ucl-knockout-dominance", changefreq: "monthly", priority: "0.85", lastmod: pageLastmod("ucl-knockout-dominance.html", false) },
+  { slug: "longevity-after-30", changefreq: "monthly", priority: "0.85", lastmod: pageLastmod("longevity-after-30.html", false) },
+  { slug: "about", changefreq: "monthly", priority: "0.6", lastmod: pageLastmod("about.html", false) },
+  { slug: "methodology", changefreq: "monthly", priority: "0.6", lastmod: pageLastmod("methodology.html", false) },
+  { slug: "privacy", changefreq: "yearly", priority: "0.5", lastmod: pageLastmod("privacy.html", false) },
+  { slug: "contact", changefreq: "monthly", priority: "0.5", lastmod: pageLastmod("contact.html", false) }
 ];
 
 function getHreflangsXml(slugPath) {
@@ -92,7 +113,7 @@ const urlBlocks = [];
 // 1. English Homepage
 urlBlocks.push(`  <url>
     <loc>https://www.ronaldostats.site/en</loc>
-    <lastmod>${todayIso}</lastmod>
+    <lastmod>${dataLastmod}</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
 ${getHreflangsXml("")}
@@ -320,7 +341,7 @@ for (const lang of ["es","pt","fr","ro","uz","ar"]) {
   // Homepage
   urlBlocks.push(`  <url>
     <loc>https://www.ronaldostats.site/${lang}</loc>
-    <lastmod>${todayIso}</lastmod>
+    <lastmod>${dataLastmod}</lastmod>
     <changefreq>daily</changefreq>
     <priority>${meta.priority}</priority>
 ${getHreflangsXml("")}

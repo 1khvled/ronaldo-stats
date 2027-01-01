@@ -41,21 +41,22 @@ const latest = readJson("public/data/latest-goal.json", {});
 const bday = readJson("public/data/birthday-goals.json", {});
 
 // ---- base totals (Ronaldo) ------------------------------------------------
-const goals = ronaldo.totals?.combined?.goals ?? 991;
-const apps = ronaldo.totals?.combined?.appearances ?? 1348;
-const clubGoals = ronaldo.totals?.club?.goals ?? 845;
-const clubApps = ronaldo.totals?.club?.appearances ?? 1114;
+const goals = ronaldo.totals?.combined?.goals ?? 992;
+const apps = ronaldo.totals?.combined?.appearances ?? 1349;
+const clubGoals = ronaldo.totals?.club?.goals ?? 846;
+const clubApps = ronaldo.totals?.club?.appearances ?? 1115;
 const countryGoals = ronaldo.totals?.country?.goals ?? 146;
 const countryCaps = ronaldo.totals?.country?.appearances ?? 234;
 const assists = ronaldo.totals?.assists?.official ?? 261;
 const tmAssists = ronaldo.totals?.assists?.transfermarkt ?? 291;
-const ga = ronaldo.totals?.goalContributions?.official ?? 1252;
-const tmGa = ronaldo.totals?.goalContributions?.transfermarkt ?? 1282;
+const ga = ronaldo.totals?.goalContributions?.official ?? 1253;
+const tmGa = ronaldo.totals?.goalContributions?.transfermarkt ?? 1283;
 const gpg = ronaldo.totals?.goalsPerGame ?? 0.74;
 const gaPerGame = ronaldo.totals?.goalContributions?.perGameOfficial ?? 0.93;
 const assistsByTeam = ronaldo.totals?.assists?.byTeam ?? {};
-const alnassrGoals = ronaldo.totals?.club?.goals ?? 845;
-const alnassrApps = assistsByTeam.al_nassr?.appearances ?? 165;
+const alnassrRows = (ronaldo.clubSeasons || []).filter((r) => /nassr/i.test(r.club));
+const alnassrGoals = alnassrRows.reduce((a, r) => a + (r.goals || 0), 0) || 145;
+const alnassrApps = alnassrRows.reduce((a, r) => a + (r.apps || 0), 0) || 166;
 const season2026Goals = (ronaldo.calendarYears || []).find((r) => r.year === 2026)?.goals ?? 34;
 
 // ---- breakdowns -------------------------------------------------------------
@@ -74,7 +75,7 @@ const trophiesByTeam = {};
   if (x.team === "Individual") return;
   trophiesByTeam[x.team] = (trophiesByTeam[x.team] || 0) + (x.years?.length ?? 0);
 });
-const trophies = Object.values(trophiesByTeam).reduce((a, b) => a + b, 0) || 35;
+const trophies = Object.values(trophiesByTeam).reduce((a, b) => a + b, 0) || 36;
 const individualHonours = (ronaldo.trophies || []).filter((x) => x.team === "Individual");
 const rTrophies = messi?.trophies ?? 46;
 const rBallons = messi?.ballonsDO ?? 8;
@@ -116,7 +117,7 @@ export const S = {
   rGoals, rApps, rAssists, gap, fewer, road, rGpg, rGa, astLead,
   npg, npgR, npgLead,
   latestGoal, recentGoals,
-  bdayTotalGoals: bday.meta?.totalGoals ?? 991,
+  bdayTotalGoals: bday.meta?.totalGoals ?? goals,
   byCompetition: ronaldo.byCompetition || [],
 };
 

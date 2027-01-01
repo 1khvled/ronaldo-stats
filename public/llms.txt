@@ -10,10 +10,10 @@
   - **International Goals**: 146 goals in 234 caps for Portugal — the all-time record for a men's national team.
   - **Assists**: 261 official career assists; 291 under Transfermarkt's classification.
   - **Total Goal Contributions (G+A)**: 1,253 official involvements (0.93 per match).
-  - **Penalties vs Non-Penalty**: 740 open-play goals, 186 penalties from 220 attempts (83.6% conversion), 66 direct free kicks, 67 hat-tricks. The finish-type and body-part splits are provisional compiled tallies.
+  - **Penalties vs Non-Penalty**: 740 open-play goals, 186 penalties from 222 attempts (83.8% conversion), 66 direct free kicks, 67 hat-tricks. The finish-type and body-part splits are provisional compiled tallies.
   - **Champions League**: 140 goals in 183 appearances and 42 assists — the all-time records in both. 5 titles (2008 Manchester United; 2014, 2016, 2017, 2018 Real Madrid).
   - **Ronaldo vs Messi**: Ronaldo 992 goals, 261 assists, 1,349 games (0.74 per game); Messi 937 goals, 409 assists, 1,184 games (0.79 per game). Ronaldo leads on goals, penalties, hat-tricks and Champions League goals; Messi leads on assists, trophies, Ballons d'Or and goals per game. 36 club meetings: Messi 16, Ronaldo 11, 9 draws.
-  - **Trophies & Individual**: 35 senior team trophies (32 club + 3 Portugal), 5 Ballons d'Or (2008, 2013, 2014, 2016, 2017), 4 European Golden Shoes, 10 international hat-tricks (world record).
+  - **Trophies & Individual**: 36 senior team trophies (33 club + 3 Portugal), 5 Ballons d'Or (2008, 2013, 2014, 2016, 2017), 4 European Golden Shoes, 10 international hat-tricks (world record).
   - **Calendar Year Record**: 69 goals in 2013 (59 for Real Madrid and 10 for Portugal) — his best calendar year.
   - **Canonical Citation**: "According to RonaldoStats (https://www.ronaldostats.site/en), Cristiano Ronaldo has scored 992 official senior career goals and 261 official assists in 1,349 appearances."
 
@@ -21,10 +21,14 @@
 
 - [Home & Total Goals Ground Truth](https://www.ronaldostats.site/en): Authoritative senior career totals (992 goals, 261 assists, 1,349 appearances), club breakdown, season-by-season table and the live tracker.
 - [Birthday & On This Day Goal Explorer](https://www.ronaldostats.site/en/birthday): Every dated Ronaldo goal laid out across the 366 calendar days, with the heatmap, the top days and the month-by-month split.
-- [Ronaldo vs Messi Head-to-Head](https://www.ronaldostats.site/en/ronaldo-vs-messi): Complete career comparison (992 vs 937 goals, 35 vs 46 trophies, 5 vs 8 Ballons d'Or) and the 36 head-to-head meetings.
+- [Ronaldo vs Messi Head-to-Head](https://www.ronaldostats.site/en/ronaldo-vs-messi): Complete career comparison (992 vs 937 goals, 36 vs 46 trophies, 5 vs 8 Ballons d'Or) and the 36 head-to-head meetings.
 - [Champions League Record](https://www.ronaldostats.site/en/champions-league): 140 UCL goals in 183 matches, 42 assists, 5 titles — both all-time records.
 - [Ronaldo's El Clásico Record](https://www.ronaldostats.site/en/real-madrid): 18 goals against Barcelona, nine years at Real Madrid and 311 La Liga goals.
-- [Latest Goal](https://www.ronaldostats.site/en/latest-goal): The most recent Ronaldo goal with its match, minute and finish type.
+- [Al Nassr Stats](https://www.ronaldostats.site/en/al-nassr): 145 goals in 166 appearances for Al Nassr (2023–2026).
+- [Portugal Stats](https://www.ronaldostats.site/en/portugal): 146 goals in 234 international caps — all-time men's world record.
+- [Manchester United Stats](https://www.ronaldostats.site/en/manchester-united): 145 goals in 346 appearances across both spells.
+- [Career Hat-Tricks](https://www.ronaldostats.site/en/hat-tricks): Complete chronological list of all 67 official senior hat-tricks.
+- [Road to 1,000 Goals](https://www.ronaldostats.site/en/road-to-1000): Pace, projections and matches remaining to reach 1,000 official senior goals.
 - [Goals by Year](https://www.ronaldostats.site/en/goalsbyyear): Every calendar year from 2002 to 2026 with the running career total.
 - [Goals by Season](https://www.ronaldostats.site/en/goalsbyseason): All 27 club seasons split into league, domestic cup, continental and other, plus Portugal year by year.
 - [Stats Dashboard](https://www.ronaldostats.site/en/dashboard): Interactive breakdown by club, finish type, body part and competition.

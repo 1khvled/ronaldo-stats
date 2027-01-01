@@ -19,7 +19,8 @@ const sisterIdx = template.indexOf('<aside class="sister-ad"');
 const topChrome = template
   .slice(0, mainOpen)
   .replace(/\s*<link[^>]+araplhn\.org[^>]*>\s*/gi, "\n")
-  .replace(/\s*<link[^>]+rel="alternate"[^>]*hreflang="(?!en\b|x-default)[^"]*"[^>]*>/gi, "")
+  .replace(/\s*<link[^>]+rel="alternate"[^>]*hreflang="(?!en"|x-default")[^"]*"[^>]*>/gi, "")
+  .replace(/\s*<link[^>]+hreflang="(?!en"|x-default")[^"]*"[^>]*rel="alternate"[^>]*>/gi, "")
   .replace(/<a aria-current="page" class="on" href="\/en\/real-madrid"/i, '<a href="/en/real-madrid"');
 
 let bottomChrome = template.slice(sisterIdx);
@@ -95,10 +96,12 @@ function writePage({ filename, slug, title, description, keywords, pageKey, body
   console.log("[extra-pages] Wrote", filename);
 }
 
-const totalGoals = rData.totals?.combined?.goals || 987;
-const totalApps = rData.totals?.combined?.appearances || 1345;
-const clubGoals = rData.totals?.club?.goals || 841;
-const clubApps = rData.totals?.club?.appearances || 1111;
+const totalGoals = rData.totals?.combined?.goals || 992;
+const totalApps = rData.totals?.combined?.appearances || 1349;
+const clubGoals = rData.totals?.club?.goals || 846;
+const clubApps = rData.totals?.club?.appearances || 1115;
+const totalTrophies = (rData.trophies || []).filter((x) => x.team !== "Individual").reduce((a, b) => a + (b.years?.length || 0), 0) || 36;
+const clubTrophies = totalTrophies - ((rData.trophies || []).filter((x) => x.team === "Portugal").reduce((a, b) => a + (b.years?.length || 0), 0) || 3);
 
 // 1. ABOUT PAGE
 writePage({
@@ -126,7 +129,7 @@ writePage({
       <ul>
         <li><strong>Complete Club Career (2002–2026):</strong> ${clubApps.toLocaleString("en-US")} appearances and ${clubGoals} goals across Sporting CP (31/5), <a href="/en/manchester-united">Manchester United (346/145)</a>, <a href="/en/real-madrid">Real Madrid (438/450)</a>, Juventus (134/101), and <a href="/en/al-nassr">Al Nassr</a>.</li>
         <li><strong>International Record with <a href="/en/portugal">Portugal (2003–2026)</a>:</strong> 234 senior caps and 146 goals across UEFA European Championships, FIFA World Cups, UEFA Nations League, Confederations Cup, qualifiers, and official FIFA friendlies.</li>
-        <li><strong>Major Milestones &amp; Comparisons:</strong> Dedicated breakdowns for the <a href="/en/champions-league">UEFA Champions League (140 goals, 42 assists)</a>, <a href="/en/hat-tricks">all ${rData.hatTricks || 67} career hat-tricks</a>, <a href="/en/trophies">35 senior team trophies &amp; 5 Ballons d'Or</a>, and our <a href="/en/ronaldo-vs-messi">head-to-head Ronaldo vs Messi comparison</a>.</li>
+        <li><strong>Major Milestones &amp; Comparisons:</strong> Dedicated breakdowns for the <a href="/en/champions-league">UEFA Champions League (140 goals, 42 assists)</a>, <a href="/en/hat-tricks">all ${rData.hatTricks || 67} career hat-tricks</a>, <a href="/en/trophies">${totalTrophies} senior team trophies &amp; 5 Ballons d'Or</a>, and our <a href="/en/ronaldo-vs-messi">head-to-head Ronaldo vs Messi comparison</a>.</li>
       </ul>
     </section>
 
@@ -307,8 +310,8 @@ writePage({
   slug: "hat-tricks",
   pageKey: "hat-tricks",
   breadcrumbName: `${htMatches.length} Career Hat-Tricks`,
-  title: `Cristiano Ronaldo Hat-Tricks (${htMatches.length}): Complete Chronological List | RonaldoStats`,
-  description: `Every single one of Cristiano Ronaldo's ${htMatches.length} senior career hat-tricks (2008–2026) across Real Madrid, Portugal (10 international record), Al Nassr, Juventus & Manchester United.`,
+  title: `Cristiano Ronaldo Hat-Tricks (${htMatches.length} Total) | RonaldoStats`,
+  description: `Chronological list of all ${htMatches.length} Cristiano Ronaldo senior hat-tricks (2008–2026) for Real Madrid, Portugal (10), Al Nassr, Juventus & Man United.`,
   keywords:
     "ronaldo hat tricks, how many hat tricks does ronaldo have, cristiano ronaldo 67 hat tricks list, ronaldo portugal hat tricks",
   bodyHtml: `
@@ -390,8 +393,8 @@ writePage({
   slug: "al-nassr",
   pageKey: "al-nassr",
   breadcrumbName: "Al Nassr Stats",
-  title: `Cristiano Ronaldo Al Nassr Stats (2023–2026): ${anGoals} Goals in ${anApps} Games | RonaldoStats`,
-  description: `Complete Cristiano Ronaldo Al Nassr & Saudi Pro League stats: ${anGoals} goals in ${anApps} appearances (2023–2026), 35-goal single-season SPL record, Golden Boots & match logs.`,
+  title: `Ronaldo Al Nassr Stats: ${anGoals} Goals in ${anApps} Games | RonaldoStats`,
+  description: `Cristiano Ronaldo's Al Nassr & Saudi Pro League stats: ${anGoals} goals in ${anApps} appearances (2023–2026), 35-goal SPL record, Golden Boots & match logs.`,
   keywords: "ronaldo al nassr stats, ronaldo saudi pro league goals, cristiano ronaldo al nassr goals 2026",
   bodyHtml: `
     <p class="eyebrow">Al Nassr FC · 2023–2026 <i></i> <span>Saudi Pro League &amp; AFC</span></p>
@@ -433,8 +436,8 @@ writePage({
   slug: "manchester-united",
   pageKey: "manchester-united",
   breadcrumbName: "Manchester United Stats",
-  title: `Cristiano Ronaldo Manchester United Stats: ${muGoals} Goals in ${muApps} Games | RonaldoStats`,
-  description: `Complete Cristiano Ronaldo record across both Manchester United spells (2003–2009 & 2021–2022): ${muGoals} goals, 66 assists, 3 Premier League titles, 2008 Ballon d'Or & Champions League.`,
+  title: `Ronaldo Man United Stats: ${muGoals} Goals in ${muApps} Games | RonaldoStats`,
+  description: `Cristiano Ronaldo's record across both Manchester United spells (2003–2009 & 2021–2022): ${muGoals} goals, 66 assists, 3 Premier Leagues & 2008 Ballon d'Or.`,
   keywords: "ronaldo manchester united stats, ronaldo premier league goals, ronaldo 2008 season stats",
   bodyHtml: `
     <p class="eyebrow">Old Trafford · 2003–2009 &amp; 2021–2022 <i></i> <span>Both Spells</span></p>
@@ -484,8 +487,8 @@ writePage({
   slug: "portugal",
   pageKey: "portugal",
   breadcrumbName: "Portugal Stats",
-  title: `Cristiano Ronaldo Portugal Stats (2003–2026): ${ptGoals} Goals in ${ptApps} Caps | RonaldoStats`,
-  description: `All-time international record: Cristiano Ronaldo has ${ptGoals} goals in ${ptApps} Portugal caps (2003–2026), EURO 2016, 2× UEFA Nations League, 10 hat-tricks & year-by-year table.`,
+  title: `Ronaldo Portugal Stats: ${ptGoals} Goals in ${ptApps} Caps | RonaldoStats`,
+  description: `Cristiano Ronaldo's all-time international record for Portugal (2003–2026): ${ptGoals} goals in ${ptApps} caps, EURO 2016, 2 Nations Leagues & 10 hat-tricks.`,
   keywords: "ronaldo portugal stats, ronaldo international goals, cristiano ronaldo 146 portugal goals, ronaldo euro world cup goals",
   bodyHtml: `
     <p class="eyebrow">Seleção Portuguesa · 2003–2026 <i></i> <span>All-Time World Record</span></p>
