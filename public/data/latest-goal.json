@@ -1,11 +1,11 @@
 {
- "syncedAt": "2027-01-01T22:37:28.071Z",
+ "syncedAt": "2027-01-01T23:53:55.214Z",
  "latestGoal": {
   "goalNumber": 992,
   "team": "Al Nassr",
   "opponent": "Al-Ahli",
-  "competition": "Saudi Super Cup Final",
-  "competitionSlug": "saudi-super-cup-final",
+  "competition": "Saudi Super Cup",
+  "competitionSlug": "saudi-super-cup",
   "date": "2026-12-23",
   "formattedDate": "23 December 2026",
   "bdayKey": "12-23",
@@ -33,19 +33,19 @@
   {
    "goalNumber": 992,
    "title": "Al Nassr 3–1 Al-Ahli",
-   "meta": "Saudi Super Cup Final • 23 Dec 2026",
+   "meta": "Saudi Super Cup • 23 Dec 2026",
    "match": "vs Al-Ahli (3–1)",
    "date": "23 Dec 2026 • 72'",
    "minute": "72'",
    "type": "Right foot penalty",
    "tag": "Right foot penalty",
    "score": "3–1",
-   "comp": "Saudi Super Cup Final",
+   "comp": "Saudi Super Cup",
    "bdayUrl": "/en/birthday/12-23"
   },
   {
    "goalNumber": 991,
-   "title": "Al-Nassr 4–2 Al Fayha",
+   "title": "Al Nassr 4–2 Al Fayha",
    "meta": "Saudi Pro League • 16 Dec 2026",
    "match": "vs Al Fayha (4–2)",
    "date": "16 Dec 2026 • 82'",
@@ -58,7 +58,7 @@
   },
   {
    "goalNumber": 990,
-   "title": "Al-Nassr 4–2 Al Fayha",
+   "title": "Al Nassr 4–2 Al Fayha",
    "meta": "Saudi Pro League • 16 Dec 2026",
    "match": "vs Al Fayha (4–2)",
    "date": "16 Dec 2026 • 66'",
@@ -71,7 +71,7 @@
   },
   {
    "goalNumber": 989,
-   "title": "Al-Nassr 2–1 Al Shabab",
+   "title": "Al Nassr 2–1 Al Shabab",
    "meta": "Saudi Pro League • 12 Dec 2026",
    "match": "vs Al Shabab (2–1)",
    "date": "12 Dec 2026 • 58'",
@@ -84,7 +84,7 @@
   },
   {
    "goalNumber": 988,
-   "title": "Al-Nassr 1–0 Al Qadsiah",
+   "title": "Al Nassr 1–0 Al Qadsiah",
    "meta": "Saudi Pro League • 4 Dec 2026",
    "match": "vs Al Qadsiah (1–0)",
    "date": "4 Dec 2026 • 61'",

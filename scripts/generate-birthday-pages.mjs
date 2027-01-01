@@ -1,12 +1,12 @@
 /**
- * Programmatic Birthday Goal Pages Generator for RonaldoStats
- * Editorial archive design matching RonaldoStats tokens (DM Sans + Plus Jakarta Sans,
- * sharp hairline geometry, hard offset stamps, real club crests, cinema-grade
- * click-to-play YouTube preview stage with timestamp jumping, and heatmap hub).
- *
- * Generates:
- *   dist/en/birthday.html & dist/birthday.html & dist/en/birthday/index.html
- *   dist/en/birthday/MM-DD.html (366 pages; 0-goal pages marked noindex, follow)
+ * Editorial Birthday Goal Pages Generator for RonaldoStats
+ * Built to impeccable anti-slop craft standards & Modern Web Guidance:
+ *   - No banned eyebrows/kickers, no emoji icons, no double-stacked border+shadow
+ *   - Crisp 1-stroke inline SVGs, editorial hairline scoreboard ledger (<dl>)
+ *   - Real club crests linked to club/competition/hat-trick hubs
+ *   - Interactive team-filterable 12-month heatmap + smart prev/next goal-day nav
+ *   - Cinema-grade click-to-play YouTube facade with exact season-chapter timestamps
+ *   - 0-goal pages marked noindex, follow; sitemap stays focused on 77 quality URLs
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -41,19 +41,8 @@ const builtJs = jsMatch ? jsMatch[0] : "";
 const railAndMain = shellHtml.slice(shellHtml.indexOf("<body"), mainOpenIdx);
 const footerAndTail = shellHtml.slice(footerIdx);
 
-// Fix occasional UTF-8-as-Latin1 mojibake from legacy scraped strings (e.g. "GrÃªmio" -> "Grêmio")
-const fixText = (s) => {
-  const str = String(s || "");
-  if (!/Ã|Â|â€|â€“/.test(str)) return str;
-  try {
-    return Buffer.from(str, "latin1").toString("utf8");
-  } catch {
-    return str;
-  }
-};
-
 const esc = (s) =>
-  fixText(s)
+  String(s || "")
     .replace(/&/g, "&amp;")
     .replace(/</g, "&lt;")
     .replace(/>/g, "&gt;")
@@ -65,183 +54,221 @@ const ytIdFromUrl = (u) => {
   return m ? m[1] : null;
 };
 
-const crestForTeam = (team) => {
-  const t = String(team || "").toLowerCase();
-  if (t.includes("real madrid")) return "/img/teams/real-madrid.png";
-  if (t.includes("manchester")) return "/img/teams/man-utd.png";
-  if (t.includes("juventus")) return "/img/teams/juventus.png";
-  if (t.includes("nassr")) return "/img/teams/al-nassr.png";
-  if (t.includes("sporting")) return "/img/teams/sporting.png";
-  if (t.includes("portugal")) return "/img/teams/portugal.png";
-  return "/img/teams/portugal.png";
+const TEAM_INFO = [
+  { match: /real madrid/i, slug: "rm", label: "Real Madrid", crest: "/img/teams/real-madrid.png", href: "/en/real-madrid" },
+  { match: /manchester/i, slug: "mu", label: "Man United", crest: "/img/teams/man-utd.png", href: "/en/manchester-united" },
+  { match: /juventus/i, slug: "juv", label: "Juventus", crest: "/img/teams/juventus.png", href: "/en/goalsbyseason" },
+  { match: /nassr/i, slug: "an", label: "Al Nassr", crest: "/img/teams/al-nassr.png", href: "/en/al-nassr" },
+  { match: /sporting/i, slug: "scp", label: "Sporting CP", crest: "/img/teams/sporting.png", href: "/en/timeline" },
+  { match: /portugal/i, slug: "pt", label: "Portugal", crest: "/img/teams/portugal.png", href: "/en/portugal" },
+];
+const teamInfo = (t) => TEAM_INFO.find((x) => x.match.test(String(t || ""))) || TEAM_INFO[5];
+
+const compLink = (c) => {
+  const s = String(c || "").toLowerCase();
+  if (s.includes("champions league") && !s.includes("afc")) return "/en/champions-league";
+  if (s.includes("world cup") || s.includes("euro") || s.includes("nations league") || s.includes("confederations")) return "/en/portugal";
+  if (s.includes("saudi") || s.includes("king") || s.includes("afc")) return "/en/al-nassr";
+  if (s.includes("premier") || s.includes("fa cup") || s.includes("league cup")) return "/en/manchester-united";
+  if (s.includes("la liga") || s.includes("copa del rey") || s.includes("supercopa")) return "/en/real-madrid";
+  if (s.includes("final") || s.includes("super")) return "/en/trophies";
+  return "";
 };
 
-const teamSlug = (team) => {
-  const t = String(team || "").toLowerCase();
-  if (t.includes("real madrid")) return "rm";
-  if (t.includes("manchester")) return "mu";
-  if (t.includes("juventus")) return "juv";
-  if (t.includes("nassr")) return "an";
-  if (t.includes("sporting")) return "scp";
-  if (t.includes("portugal")) return "pt";
-  return "pt";
+// Consistent 1-stroke inline SVGs (zero emojis)
+const ICON = {
+  play: '<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg>',
+  clock: '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
+  arrowRight: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>',
+  arrowLeft: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>',
+  external: '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5h5v5M10 14L19 5M19 13v5a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></svg>',
+  close: '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>',
+  calendar: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>',
+  award: '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 14.5L7 21l5-3 5 3-1.5-6.5"/></svg>',
 };
 
-// Scoped editorial styles matching RonaldoStats tokens (supports light & dark mode seamlessly)
+// Scoped editorial styles — clean hairline elevation declared once, balanced type, 12-14px card radii
 const BDAY_CSS = `<style>
-.bd-hero{position:relative;overflow:hidden;border-radius:var(--radius-lg);background:var(--hero-grad);color:#fff;padding:28px 28px 26px;margin-bottom:20px;border:1px solid rgba(255,255,255,.12);box-shadow:var(--shadow)}
-.bd-hero::after{content:"";position:absolute;inset:0;background:radial-gradient(600px 260px at 90% -10%,rgba(242,206,107,.22),transparent 65%);pointer-events:none}
-.bd-hero-inner{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
-.bd-kicker{display:inline-flex;align-items:center;gap:8px;font-size:.74rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-bright);margin-bottom:10px}
-.bd-kicker-dot{width:7px;height:7px;border-radius:50%;background:var(--gold-bright);display:inline-block}
-.bd-hero h1{margin:0;font-family:var(--font-head);font-size:clamp(1.65rem,3.4vw,2.45rem);font-weight:800;line-height:1.12;letter-spacing:-.025em;color:#fff}
-.bd-hero-sub{margin:10px 0 0;max-width:60ch;font-size:1rem;line-height:1.5;color:rgba(255,255,255,.88)}
-.bd-hero-stat{min-width:128px;text-align:center;background:rgba(9,9,11,.36);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.2);border-radius:var(--radius);padding:14px 18px}
-.bd-hero-stat-num{display:block;font-family:var(--font-head);font-size:2.4rem;font-weight:800;line-height:1;color:var(--gold-bright);font-variant-numeric:tabular-nums}
-.bd-hero-stat-lbl{display:block;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.82);margin-top:5px}
-
-.bd-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:22px}
-.bd-stat{background:var(--card);border:var(--hairline);border-radius:var(--radius);box-shadow:var(--shadow-sm);padding:14px 16px}
-.bd-stat-lbl{display:block;font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
-.bd-stat-val{display:block;font-family:var(--font-head);font-size:1.45rem;font-weight:800;color:var(--ink);margin-top:3px;font-variant-numeric:tabular-nums;line-height:1.15}
-.bd-stat-note{display:block;font-size:.76rem;color:var(--faint);margin-top:2px}
-
-.bd-crumbs{display:flex;align-items:center;gap:8px;font-size:.82rem;color:var(--muted);margin-bottom:14px;flex-wrap:wrap}
-.bd-crumbs a{color:var(--ink-soft);text-decoration:none;font-weight:600}
+.bd-crumbs{display:flex;align-items:center;gap:6px;font-size:.82rem;color:var(--muted);margin:0 0 16px;flex-wrap:wrap}
+.bd-crumbs a{color:var(--ink-soft);text-decoration:none;font-weight:600;text-underline-offset:3px}
 .bd-crumbs a:hover{color:var(--brand);text-decoration:underline}
 
-.bd-picker{background:var(--card);border:var(--hairline);border-radius:var(--radius-lg);box-shadow:var(--shadow);padding:20px 22px;margin-bottom:22px}
+.bd-header{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:end;padding:0 0 20px;border-bottom:2px solid var(--ink);margin-bottom:22px}
+.bd-title{margin:0;font-family:var(--font-head);font-size:clamp(1.8rem,3.6vw,2.65rem);font-weight:800;line-height:1.08;letter-spacing:-.028em;color:var(--ink);text-wrap:balance}
+.bd-lead{margin:12px 0 0;max-width:64ch;font-size:1.02rem;line-height:1.58;color:var(--ink-soft)}
+.bd-big-count{text-align:right;font-variant-numeric:tabular-nums;padding-left:20px;border-left:1px solid var(--line)}
+.bd-big-num{display:block;font-family:var(--font-head);font-size:clamp(2.4rem,4.5vw,3.4rem);font-weight:800;line-height:.95;letter-spacing:-.03em;color:var(--brand)}
+.bd-big-lbl{display:block;font-size:.78rem;font-weight:700;color:var(--muted);margin-top:6px;white-space:nowrap}
+
+.bd-ledger{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:0 0 28px;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.bd-ledger > div{padding:14px 18px;border-right:1px solid var(--line-soft)}
+.bd-ledger > div:last-child{border-right:0}
+.bd-ledger dt{font-size:.74rem;font-weight:700;color:var(--muted);margin:0}
+.bd-ledger dd{margin:4px 0 0;font-family:var(--font-head);font-size:1.35rem;font-weight:800;color:var(--ink);font-variant-numeric:tabular-nums;line-height:1.15}
+.bd-ledger small{display:block;margin-top:3px;font-size:.76rem;color:var(--faint)}
+
+.bd-controls{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:26px;display:flex;flex-direction:column;gap:14px}
 .bd-picker-row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
-.bd-select{padding:11px 14px;border-radius:var(--radius);border:1px solid var(--line);background:var(--surface-solid);color:var(--ink);font-family:var(--font-body);font-size:.95rem;font-weight:600;min-width:140px;cursor:pointer}
-.bd-select:focus{outline:2px solid var(--brand);outline-offset:1px}
-.bd-btn-primary{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:var(--radius);border:1px solid var(--brand);background:var(--brand);color:#fff;font-family:var(--font-head);font-size:.92rem;font-weight:800;letter-spacing:.01em;cursor:pointer;text-decoration:none;transition:transform .12s ease,background .15s ease}
-.bd-btn-primary:hover{background:var(--brand-ink);border-color:var(--brand-ink);transform:translateY(-1px)}
-.bd-btn-ghost{display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border-radius:var(--radius);border:1px solid var(--line);background:var(--surface-solid);color:var(--ink);font-size:.84rem;font-weight:700;text-decoration:none;transition:border-color .15s ease,color .15s ease}
-.bd-btn-ghost:hover{border-color:var(--ink);color:var(--brand)}
+.bd-select{padding:10px 14px;border-radius:10px;border:1px solid var(--line);background:var(--surface-solid);color:var(--ink);font-family:var(--font-body);font-size:.94rem;font-weight:600;min-width:132px;cursor:pointer}
+.bd-select:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.bd-btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:10px 18px;border-radius:10px;border:1px solid var(--brand);background:var(--brand);color:#fff;font-family:var(--font-head);font-size:.9rem;font-weight:700;cursor:pointer;text-decoration:none;transition:background .15s ease,transform .12s ease}
+.bd-btn:hover{background:var(--brand-ink);border-color:var(--brand-ink);transform:translateY(-1px)}
+.bd-btn:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.bd-btn-sec{display:inline-flex;align-items:center;gap:6px;padding:8px 13px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink-soft);font-size:.82rem;font-weight:700;text-decoration:none;cursor:pointer;transition:border-color .15s ease,color .15s ease,background .15s ease}
+.bd-btn-sec:hover{border-color:var(--ink);color:var(--ink);background:var(--surface-solid)}
+.bd-btn-sec.is-active{background:var(--ink);border-color:var(--ink);color:var(--surface)}
+.bd-btn-sec:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
 
-.bd-section-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:24px 0 12px;border-bottom:var(--rule);padding-bottom:8px;flex-wrap:wrap}
-.bd-section-head h2{margin:0;font-family:var(--font-head);font-size:1.25rem;font-weight:800;letter-spacing:-.015em;color:var(--ink)}
-.bd-section-head span{font-size:.82rem;color:var(--muted);font-weight:600}
+.bd-filter-bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.bd-filter-lbl{font-size:.78rem;font-weight:700;color:var(--muted);margin-right:2px}
+.bd-chip-img{width:15px;height:15px;object-fit:contain;border-radius:2px}
 
-.bd-match{background:var(--card);border:var(--hairline);border-radius:var(--radius-lg);box-shadow:var(--shadow);overflow:hidden;margin-bottom:18px}
-.bd-match-head{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line-soft)}
-.bd-crest{width:40px;height:40px;object-fit:contain;border-radius:var(--radius);background:var(--surface-solid);padding:5px;border:1px solid var(--line-soft);flex-shrink:0}
-.bd-match-title{margin:0;font-family:var(--font-head);font-size:1.12rem;font-weight:800;line-height:1.25;color:var(--ink)}
-.bd-score-pill{display:inline-block;margin-left:6px;padding:2px 8px;border-radius:var(--radius-pill);background:var(--surface-solid);border:1px solid var(--line);font-size:.82rem;font-weight:800;font-variant-numeric:tabular-nums;color:var(--ink)}
-.bd-match-meta{display:flex;flex-wrap:wrap;gap:6px 12px;margin-top:5px;font-size:.84rem;color:var(--muted)}
-.bd-goal-badge{display:inline-flex;align-items:center;gap:5px;padding:6px 12px;border-radius:var(--radius);background:var(--accent-soft);color:var(--accent);border:1px solid rgba(14,122,79,.22);font-family:var(--font-head);font-size:.82rem;font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums}
-.bd-goal-badge.is-hat{background:var(--gold-soft);color:var(--gold);border-color:rgba(138,99,0,.28)}
-.bd-tags{display:flex;flex-wrap:wrap;gap:6px;padding:11px 20px;background:var(--surface-solid);border-bottom:1px solid var(--line-soft)}
-.bd-tag{display:inline-flex;align-items:center;gap:4px;padding:3px 9px;border-radius:var(--radius-pill);background:var(--card);border:1px solid var(--line);font-size:.76rem;font-weight:700;color:var(--ink-soft)}
-.bd-tag.is-min{border-color:var(--brand);color:var(--brand)}
+.bd-sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:32px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.bd-sec-head h2{margin:0;font-family:var(--font-head);font-size:1.25rem;font-weight:800;letter-spacing:-.018em;color:var(--ink);text-wrap:balance}
+.bd-sec-head span{font-size:.82rem;color:var(--muted);font-weight:600}
 
-.bd-player-wrap{padding:16px 20px 18px}
-.bd-thumb-btn{position:relative;display:block;width:100%;aspect-ratio:16/9;max-height:420px;padding:0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#0b0d10;cursor:pointer;text-align:left;group:true}
-.bd-thumb-btn img{width:100%;height:100%;object-fit:cover;display:block;opacity:.88;transition:transform .25s ease,opacity .2s ease}
-.bd-thumb-btn:hover img{transform:scale(1.025);opacity:1}
-.bd-thumb-scrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,9,11,.25) 0%,rgba(9,9,11,.15) 45%,rgba(9,9,11,.82) 100%);display:flex;flex-direction:column;justify-content:space-between;padding:14px 16px}
-.bd-thumb-top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
-.bd-ts-pill{display:inline-flex;align-items:center;gap:6px;padding:5px 10px;border-radius:var(--radius-pill);background:rgba(9,9,11,.82);color:#fff;font-size:.75rem;font-weight:800;letter-spacing:.03em;border:1px solid rgba(255,255,255,.22);font-variant-numeric:tabular-nums}
-.bd-ts-pill.is-gold{background:rgba(138,99,0,.92);color:#fff;border-color:var(--gold-bright)}
-.bd-play-center{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:66px;height:66px;border-radius:50%;background:var(--brand);border:2px solid #fff;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.45);transition:transform .18s ease,background .18s ease}
-.bd-thumb-btn:hover .bd-play-center{transform:translate(-50%,-50%) scale(1.08);background:#d1151b}
-.bd-play-center svg{width:26px;height:26px;fill:#fff;margin-left:3px}
-.bd-thumb-bot{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap}
-.bd-thumb-title{color:#fff;font-family:var(--font-head);font-size:.94rem;font-weight:800;line-height:1.25;text-shadow:0 1px 4px rgba(0,0,0,.6);max-width:72ch}
-.bd-thumb-pub{color:rgba(255,255,255,.82);font-size:.78rem;font-weight:600;margin-top:2px}
-.bd-video-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:12px}
-.bd-video-note{font-size:.82rem;color:var(--muted);margin:0}
-.bd-video-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
-.bd-iframe-shell{position:relative;width:100%;aspect-ratio:16/9;background:#000;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line)}
-.bd-iframe-shell iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.bd-match{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-bottom:20px;container-type:inline-size;scroll-margin-top:24px}
+.bd-match-head{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;padding:18px 20px}
+.bd-crest-link{display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:10px;background:var(--surface-solid);border:1px solid var(--line-soft);padding:6px;transition:border-color .15s ease}
+.bd-crest-link:hover{border-color:var(--ink)}
+.bd-crest-link img{width:100%;height:100%;object-fit:contain}
+.bd-match-title{margin:0;font-family:var(--font-head);font-size:1.14rem;font-weight:800;line-height:1.25;color:var(--ink);text-wrap:balance}
+.bd-match-title a{color:inherit;text-decoration:none}
+.bd-match-title a:hover{color:var(--brand);text-decoration:underline;text-underline-offset:3px}
+.bd-score{display:inline-block;margin-left:6px;padding:2px 9px;border-radius:999px;background:var(--surface-solid);border:1px solid var(--line);font-size:.8rem;font-weight:800;font-variant-numeric:tabular-nums;color:var(--ink);vertical-align:middle}
+.bd-match-meta{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:5px;font-size:.84rem;color:var(--muted)}
+.bd-match-meta a{color:var(--ink-soft);font-weight:600;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+.bd-match-meta a:hover{color:var(--brand);text-decoration-color:var(--brand)}
+.bd-goal-pill{display:inline-flex;align-items:center;gap:5px;padding:6px 12px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-family:var(--font-head);font-size:.8rem;font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums;text-decoration:none}
+.bd-goal-pill.is-hat{background:var(--gold-soft);color:var(--gold)}
 
-.bd-day-nav{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:stretch;margin:24px 0 8px}
-.bd-nav-card{display:flex;flex-direction:column;justify-content:center;padding:13px 16px;background:var(--card);border:var(--hairline);border-radius:var(--radius);box-shadow:var(--shadow-sm);text-decoration:none;color:var(--ink);transition:border-color .15s ease,transform .12s ease}
-.bd-nav-card:hover{border-color:var(--brand);transform:translateY(-1px)}
-.bd-nav-card.is-next{text-align:right}
-.bd-nav-card.is-hub{text-align:center;font-family:var(--font-head);font-weight:800;font-size:.88rem;padding:13px 20px;background:var(--surface-solid)}
-.bd-nav-dir{font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
-.bd-nav-lbl{font-family:var(--font-head);font-size:.95rem;font-weight:800;margin-top:2px;color:var(--ink)}
+.bd-meta-strip{display:flex;flex-wrap:wrap;gap:6px;padding:10px 20px;border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft);background:var(--surface-solid);font-size:.78rem;font-weight:700;color:var(--ink-soft)}
+.bd-meta-chip{display:inline-flex;align-items:center;gap:5px;padding:3px 10px;border-radius:999px;background:var(--card);border:1px solid var(--line)}
+.bd-meta-chip.is-min{color:var(--brand);border-color:rgba(179,18,23,.28)}
 
-.bd-empty{background:var(--card);border:var(--hairline);border-radius:var(--radius-lg);box-shadow:var(--shadow);padding:34px 26px;text-align:center;margin-bottom:18px}
-.bd-empty h2{margin:0 0 8px;font-family:var(--font-head);font-size:1.35rem;font-weight:800;color:var(--ink)}
-.bd-empty p{margin:0 auto 16px;max-width:56ch;color:var(--muted);line-height:1.55}
+.bd-player{padding:16px 20px 18px}
+.bd-facade{position:relative;display:block;width:100%;aspect-ratio:16/9;padding:0;border:0;border-radius:12px;overflow:hidden;background:#090b0f;cursor:pointer;text-align:left}
+.bd-facade img{width:100%;height:100%;object-fit:cover;display:block;opacity:.88;transition:transform .32s cubic-bezier(.16,1,.3,1),opacity .2s ease}
+.bd-facade:hover img{transform:scale(1.028);opacity:1}
+.bd-facade:focus-visible{outline:2px solid var(--brand);outline-offset:3px}
+.bd-scrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,11,15,.32) 0%,rgba(9,11,15,.08) 44%,rgba(9,11,15,.88) 100%);display:flex;flex-direction:column;justify-content:space-between;padding:14px 16px}
+.bd-facade-top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.bd-badge{display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;background:rgba(9,11,15,.78);color:#fff;font-size:.74rem;font-weight:700;font-variant-numeric:tabular-nums}
+.bd-badge.is-ts{background:var(--brand);color:#fff}
+.bd-play-ring{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:64px;height:64px;border-radius:50%;background:var(--brand);color:#fff;display:flex;align-items:center;justify-content:center;transition:transform .2s cubic-bezier(.16,1,.3,1),background .15s ease}
+.bd-play-ring svg{margin-left:3px}
+.bd-facade:hover .bd-play-ring{transform:translate(-50%,-50%) scale(1.09);background:#d1151b}
+.bd-facade-bot{display:flex;flex-direction:column;gap:2px}
+.bd-facade-title{color:#fff;font-family:var(--font-head);font-size:.96rem;font-weight:800;line-height:1.25;max-width:70ch}
+.bd-facade-sub{color:rgba(255,255,255,.82);font-size:.78rem;font-weight:600}
 
-.bd-months{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:24px}
-.bd-month{background:var(--card);border:var(--hairline);border-radius:var(--radius-lg);box-shadow:var(--shadow-sm);padding:16px}
+.bd-frame{position:relative;width:100%;aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden}
+.bd-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.bd-player-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:12px}
+.bd-player-note{margin:0;font-size:.82rem;color:var(--muted)}
+.bd-player-acts{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+
+.bd-nav-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:28px 0 8px}
+.bd-nav-cell{display:flex;flex-direction:column;justify-content:center;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);text-decoration:none;color:var(--ink);transition:border-color .15s ease,transform .12s ease}
+.bd-nav-cell:hover{border-color:var(--ink);transform:translateY(-1px)}
+.bd-nav-cell.is-hub{align-items:center;justify-content:center;background:var(--surface-solid);font-family:var(--font-head);font-weight:800;font-size:.86rem;gap:4px}
+.bd-nav-dir{display:inline-flex;align-items:center;gap:4px;font-size:.7rem;font-weight:700;color:var(--muted)}
+.bd-nav-cell.is-right{text-align:right;align-items:flex-end}
+.bd-nav-lbl{font-family:var(--font-head);font-size:.9rem;font-weight:800;margin-top:2px;font-variant-numeric:tabular-nums}
+
+.bd-empty{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:34px 26px;text-align:center;margin-bottom:20px}
+.bd-empty h2{margin:0 0 8px;font-family:var(--font-head);font-size:1.35rem;font-weight:800}
+.bd-empty p{margin:0 auto 18px;max-width:56ch;color:var(--muted);line-height:1.55}
+
+.bd-months{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:28px}
+.bd-month{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
 .bd-month-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px;padding-bottom:6px;border-bottom:1px solid var(--line-soft)}
-.bd-month-head h3{margin:0;font-family:var(--font-head);font-size:1rem;font-weight:800;color:var(--ink)}
-.bd-month-head span{font-size:.74rem;font-weight:700;color:var(--muted);font-variant-numeric:tabular-nums}
+.bd-month-head h3{margin:0;font-family:var(--font-head);font-size:1rem;font-weight:800}
+.bd-month-head span{font-size:.76rem;font-weight:700;color:var(--muted);font-variant-numeric:tabular-nums}
 .bd-cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
-.bd-cell{display:flex;flex-direction:column;align-items:center;justify-content:center;aspect-ratio:1/1;border-radius:var(--radius);text-decoration:none;font-variant-numeric:tabular-nums;border:1px solid transparent;transition:transform .1s ease,border-color .12s ease}
-.bd-cell:hover{transform:scale(1.08);border-color:var(--ink);z-index:2}
+.bd-cell{display:flex;flex-direction:column;align-items:center;justify-content:center;aspect-ratio:1/1;border-radius:7px;text-decoration:none;font-variant-numeric:tabular-nums;transition:transform .12s ease,opacity .15s ease,outline-color .12s ease}
+.bd-cell:hover{transform:scale(1.08);outline:2px solid var(--ink);z-index:2}
+.bd-cell.is-dim{opacity:.18}
 .bd-cell-d{font-size:.74rem;font-weight:800;line-height:1}
 .bd-cell-g{font-size:.58rem;font-weight:700;margin-top:1px;opacity:.85}
-.bd-tier-0{background:var(--bday-tier-0);color:var(--bday-tier-0-ink)}
-.bd-tier-1{background:#d9e6ef;color:#14425e}
-.bd-tier-2{background:#9fc4de;color:#0d2c42}
-.bd-tier-3{background:#122a5e;color:#fff}
-.bd-tier-4{background:#b31217;color:#fff}
-.bd-legend{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:.78rem;color:var(--muted);margin-top:10px}
-.bd-swatch{width:13px;height:13px;border-radius:2px;display:inline-block;vertical-align:middle}
+.bd-t0{background:var(--bday-tier-0);color:var(--bday-tier-0-ink)}
+.bd-t1{background:#d9e6ef;color:#14425e}
+.bd-t2{background:#9fc4de;color:#0d2c42}
+.bd-t3{background:#122a5e;color:#fff}
+.bd-t4{background:#b31217;color:#fff}
+.bd-legend{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:.78rem;color:var(--muted)}
+.bd-sw{width:12px;height:12px;border-radius:3px;display:inline-block;vertical-align:middle;margin-right:3px}
 
-.bd-top-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:24px}
-.bd-top-card{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px 14px;background:var(--card);border:var(--hairline);border-radius:var(--radius);box-shadow:var(--shadow-sm);text-decoration:none;color:var(--ink);transition:border-color .12s ease}
-.bd-top-card:hover{border-color:var(--brand)}
-.bd-top-date{font-family:var(--font-head);font-weight:800;font-size:.92rem}
-.bd-top-sub{font-size:.74rem;color:var(--muted)}
-.bd-top-num{font-family:var(--font-head);font-size:1.15rem;font-weight:800;color:var(--brand);font-variant-numeric:tabular-nums}
+.bd-top-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:28px}
+.bd-top-card{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:14px 16px;background:var(--card);border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--ink);transition:border-color .15s ease,transform .12s ease}
+.bd-top-card:hover{border-color:var(--ink);transform:translateY(-1px)}
+.bd-top-date{font-family:var(--font-head);font-weight:800;font-size:.94rem}
+.bd-top-sub{font-size:.76rem;color:var(--muted)}
+.bd-top-num{font-family:var(--font-head);font-size:1.25rem;font-weight:800;color:var(--brand);font-variant-numeric:tabular-nums}
 
-[data-theme="dark"] .bd-tier-0{background:#1a1e24;color:#626a75}
-[data-theme="dark"] .bd-tier-1{background:#1d3547;color:#a8d4f0}
-[data-theme="dark"] .bd-tier-2{background:#234c6e;color:#e6f4ff}
-[data-theme="dark"] .bd-tier-3{background:#28488a;color:#fff}
-[data-theme="dark"] .bd-tier-4{background:#c81d25;color:#fff}
-[data-theme="dark"] .bd-goal-badge{background:rgba(14,122,79,.18);color:#5ee6ae;border-color:rgba(94,230,174,.28)}
-[data-theme="dark"] .bd-goal-badge.is-hat{background:rgba(242,206,107,.16);color:#f2ce6b;border-color:rgba(242,206,107,.32)}
+.bd-related{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 
-@media (max-width:900px){
+[data-theme="dark"] .bd-t0{background:#1a1e24;color:#626a75}
+[data-theme="dark"] .bd-t1{background:#1d3547;color:#a8d4f0}
+[data-theme="dark"] .bd-t2{background:#234c6e;color:#e6f4ff}
+[data-theme="dark"] .bd-t3{background:#28488a;color:#fff}
+[data-theme="dark"] .bd-t4{background:#c81d25;color:#fff}
+[data-theme="dark"] .bd-goal-pill{background:rgba(14,122,79,.22);color:#6ef2bb}
+[data-theme="dark"] .bd-goal-pill.is-hat{background:rgba(242,206,107,.16);color:#f2ce6b}
+
+@media (max-width:960px){
   .bd-months{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .bd-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .bd-nav-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .bd-nav-cell.is-hub{grid-column:1 / -1;order:5}
   .bd-top-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .bd-ledger{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .bd-ledger > div:nth-child(2){border-right:0}
+  .bd-ledger > div:nth-child(-n+2){border-bottom:1px solid var(--line-soft)}
 }
-@media (max-width:580px){
-  .bd-hero{padding:20px 18px}
+@media (max-width:600px){
+  .bd-header{grid-template-columns:1fr;gap:14px}
+  .bd-big-count{text-align:left;padding-left:0;border-left:0;border-top:1px solid var(--line-soft);padding-top:12px;display:flex;align-items:baseline;gap:10px}
   .bd-months{grid-template-columns:1fr}
   .bd-match-head{grid-template-columns:auto 1fr;padding:14px 16px}
-  .bd-goal-badge{grid-column:1 / -1;justify-self:start}
-  .bd-tags,.bd-player-wrap{padding-left:16px;padding-right:16px}
-  .bd-day-nav{grid-template-columns:1fr 1fr}
-  .bd-nav-card.is-hub{grid-column:1 / -1;order:3}
+  .bd-goal-pill{grid-column:1 / -1;justify-self:start}
+  .bd-meta-strip,.bd-player{padding-left:16px;padding-right:16px}
   .bd-top-grid{grid-template-columns:1fr}
-  .bd-play-center{width:54px;height:54px}
+  .bd-play-ring{width:54px;height:54px}
+}
+@media (prefers-reduced-motion:reduce){
+  .bd-facade img,.bd-play-ring,.bd-cell,.bd-btn,.bd-nav-cell,.bd-top-card{transition:none}
 }
 </style>`;
 
-// Clean shared inline click handler for expanding the cinema YouTube player
 const BDAY_PLAYER_JS = `<script>
 window.__rsPlayGoal = function(btn) {
-  var wrap = btn.closest('.bd-player-wrap');
+  var wrap = btn.closest('.bd-player');
   if (!wrap) return;
   var stage = wrap.querySelector('.bd-stage');
   var ytId = btn.getAttribute('data-yt');
   var start = parseInt(btn.getAttribute('data-start') || '0', 10) || 0;
   var title = btn.getAttribute('data-title') || 'Ronaldo goal video';
   if (!stage || !ytId) return;
+  stage.dataset.thumbHtml = stage.dataset.thumbHtml || btn.outerHTML;
   var src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(ytId) + '?rel=0&modestbranding=1&autoplay=1' + (start > 0 ? '&start=' + start : '');
-  stage.innerHTML = '<div class="bd-iframe-shell"><iframe src="' + src + '" title="' + title.replace(/"/g, '&quot;') + '" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>';
+  stage.innerHTML = '<div class="bd-frame"><iframe src="' + src + '" title="' + title.replace(/"/g, '&quot;') + '" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>';
   var closeBtn = wrap.querySelector('.bd-close-btn');
   if (closeBtn) closeBtn.hidden = false;
-  stage.dataset.thumbHtml = stage.dataset.thumbHtml || btn.outerHTML;
 };
 window.__rsCloseGoal = function(closeBtn) {
-  var wrap = closeBtn.closest('.bd-player-wrap');
+  var wrap = closeBtn.closest('.bd-player');
   if (!wrap) return;
   var stage = wrap.querySelector('.bd-stage');
-  if (stage && stage.dataset.thumbHtml) {
-    stage.innerHTML = stage.dataset.thumbHtml;
-  }
+  if (stage && stage.dataset.thumbHtml) stage.innerHTML = stage.dataset.thumbHtml;
   closeBtn.hidden = true;
+};
+window.__rsFilterTeam = function(btn, slug) {
+  document.querySelectorAll('[data-team-filter]').forEach(function(b) { b.classList.toggle('is-active', b === btn); });
+  document.querySelectorAll('.bd-cell').forEach(function(c) {
+    if (slug === 'all') { c.classList.remove('is-dim'); return; }
+    var teams = (c.getAttribute('data-teams') || '').split(' ');
+    c.classList.toggle('is-dim', teams.indexOf(slug) === -1);
+  });
 };
 </script>`;
 
@@ -297,9 +324,28 @@ const months = [
   "January", "February", "March", "April", "May", "June",
   "July", "August", "September", "October", "November", "December",
 ];
-
-// Helper for heatmap tier (0..4)
 const tierOf = (g) => (g === 0 ? 0 : g <= 2 ? 1 : g <= 4 ? 2 : g <= 6 ? 3 : 4);
+
+const findGoalDay = (startIdx, step) => {
+  for (let n = 1; n < keys.length; n++) {
+    const idx = (startIdx + n * step + keys.length) % keys.length;
+    if ((days[keys[idx]].goalsCount || 0) > 0) return { key: keys[idx], day: days[keys[idx]] };
+  }
+  return { key: keys[startIdx], day: days[keys[startIdx]] };
+};
+
+const RELATED_STRIP = `<section class="bd-sec-head"><h2>Explore More Ronaldo Archives</h2><span>Cross-linked career data</span></section>
+<div class="bd-related">
+  <a class="bd-btn-sec" href="/en/hat-tricks">67 Hat-Tricks</a>
+  <a class="bd-btn-sec" href="/en/road-to-1000">Road to 1,000 Goals</a>
+  <a class="bd-btn-sec" href="/en/real-madrid">Real Madrid (450G)</a>
+  <a class="bd-btn-sec" href="/en/manchester-united">Man United (145G)</a>
+  <a class="bd-btn-sec" href="/en/al-nassr">Al Nassr (145G)</a>
+  <a class="bd-btn-sec" href="/en/portugal">Portugal (146G)</a>
+  <a class="bd-btn-sec" href="/en/champions-league">Champions League (140G)</a>
+  <a class="bd-btn-sec" href="/en/trophies">36 Trophies</a>
+  <a class="bd-btn-sec" href="/en/ronaldo-vs-messi">Ronaldo vs Messi</a>
+</div>`;
 
 // 1. Generate all 366 day pages
 for (let i = 0; i < keys.length; i++) {
@@ -309,6 +355,8 @@ for (let i = 0; i < keys.length; i++) {
   const nextKey = keys[(i + 1) % keys.length];
   const prevDay = days[prevKey];
   const nextDay = days[nextKey];
+  const prevGoal = findGoalDay(i, -1);
+  const nextGoal = findGoalDay(i, 1);
   const { formatted, goalsCount, matches = [] } = day;
   const isCr7Bday = key === "02-05";
 
@@ -321,10 +369,8 @@ for (let i = 0; i < keys.length; i++) {
     : `Check whether Cristiano Ronaldo scored on ${formatted}. Across ${totalGoals} career goals, he has scored on ${daysWithGoals} of 366 calendar days (${percentDays}%).`;
 
   const url = `https://www.ronaldostats.site/en/birthday/${key}`;
-
-  // Sort matches newest first for immediate freshness
   const sortedMatches = [...matches].sort((a, b) => (b.date || "").localeCompare(a.date || ""));
-  const teamsSet = new Set(sortedMatches.map((m) => fixText(m.team)));
+  const teamsSet = new Set(sortedMatches.map((m) => m.team));
   const spanLabel = sortedMatches.length
     ? (sortedMatches[sortedMatches.length - 1].year === sortedMatches[0].year
       ? String(sortedMatches[0].year)
@@ -335,26 +381,23 @@ for (let i = 0; i < keys.length; i++) {
   const matchesHtml = goalsCount > 0
     ? sortedMatches
         .map((m) => {
-          const team = fixText(m.team);
-          const opp = fixText(m.opponent);
-          const comp = fixText(m.competition);
-          const venue = fixText(m.venue);
+          const info = teamInfo(m.team);
+          const cUrl = compLink(m.competition);
           const mins = (m.minutes || []).filter(Boolean);
-          const types = [...new Set((m.types || []).filter(Boolean).map(fixText))];
+          const types = [...new Set((m.types || []).filter(Boolean))];
           const vids = (m.videos || []).filter((v) => v && v.videoUrl);
           const vid = vids.find((v) => ytIdFromUrl(v.videoUrl)) || vids[0];
           const ytId = vid ? (vid.youtubeId || ytIdFromUrl(vid.videoUrl)) : null;
 
-          const crest = crestForTeam(team);
-          const badgeClass = m.goalsCount >= 3 ? "bd-goal-badge is-hat" : "bd-goal-badge";
-          const goalLabel = m.goalsCount >= 3
-            ? `🎩 ${m.goalsCount} Goals · Hat-Trick`
-            : `${m.goalsCount} Goal${m.goalsCount > 1 ? "s" : ""}`;
+          const isHat = (m.goalsCount || 0) >= 3;
+          const badgeHtml = isHat
+            ? `<a class="bd-goal-pill is-hat" href="/en/hat-tricks">${ICON.award} ${m.goalsCount} Goals · Hat-Trick</a>`
+            : `<span class="bd-goal-pill">${m.goalsCount} Goal${m.goalsCount > 1 ? "s" : ""}</span>`;
 
-          const tags = [
-            mins.length ? `<span class="bd-tag is-min">⚽ ${esc(mins.join("', "))}'</span>` : "",
-            ...types.slice(0, 3).map((t) => `<span class="bd-tag">${esc(t)}</span>`),
-            m.year ? `<span class="bd-tag">${esc(m.year)}</span>` : "",
+          const metaChips = [
+            mins.length ? `<span class="bd-meta-chip is-min">${ICON.clock} ${esc(mins.map((x) => x.replace(/'/g, "") + "'").join(", "))}</span>` : "",
+            ...types.slice(0, 3).map((t) => `<span class="bd-meta-chip">${esc(t)}</span>`),
+            m.year ? `<span class="bd-meta-chip">${esc(m.year)}</span>` : "",
           ].filter(Boolean).join("");
 
           let playerBlock = "";
@@ -367,120 +410,129 @@ for (let i = 0; i < keys.length; i++) {
             const isComp = vid.kind === "compilation";
             const tsText = vid.startLabel
               ? `Starts ~${esc(vid.startLabel)}`
-              : isComp ? "Full Compilation" : "Match Clip";
-            const videoTitle = fixText(vid.videoTitle || `${team} vs ${opp} (${m.date})`);
-            const pub = fixText(vid.publisher || "YouTube");
+              : isComp ? "Full Compilation" : "Match Highlights";
+            const videoTitle = vid.videoTitle || `${m.team} vs ${m.opponent} (${m.date})`;
+            const pub = vid.publisher || "YouTube";
             const noteStr = vid.startLabel
-              ? `Jumps near <strong>${esc(vid.startLabel)}</strong> inside ${esc(pub)}'s chronological compilation`
-              : `Verified embed from ${esc(pub)}`;
+              ? `Starts near <strong>${esc(vid.startLabel)}</strong> inside ${esc(pub)}'s season-ordered compilation`
+              : `Verified embed · ${esc(pub)}`;
             const officialLink = vid.officialUrl
-              ? `<a class="bd-btn-ghost" href="${esc(vid.officialUrl)}" target="_blank" rel="noopener noreferrer">Official Link →</a>`
+              ? `<a class="bd-btn-sec" href="${esc(vid.officialUrl)}" target="_blank" rel="noopener noreferrer">Official ${ICON.external}</a>`
               : "";
 
-            playerBlock = `<div class="bd-player-wrap">
+            playerBlock = `<div class="bd-player">
         <div class="bd-stage">
-          <button type="button" class="bd-thumb-btn" data-yt="${esc(ytId)}" data-start="${startSec}" data-title="${esc(videoTitle)}" onclick="window.__rsPlayGoal(this)" aria-label="Play Ronaldo vs ${esc(opp)} goal video">
+          <button type="button" class="bd-facade" data-yt="${esc(ytId)}" data-start="${startSec}" data-title="${esc(videoTitle)}" onclick="window.__rsPlayGoal(this)" aria-label="Play Ronaldo vs ${esc(m.opponent)} goal video">
             <img src="${thumbUrl}" alt="${esc(videoTitle)}" loading="lazy" decoding="async"/>
-            <span class="bd-thumb-scrim">
-              <span class="bd-thumb-top">
-                <span class="bd-ts-pill ${vid.startLabel ? "is-gold" : ""}">▶ ${tsText}</span>
-                <span class="bd-ts-pill">${esc(pub)}</span>
+            <span class="bd-scrim">
+              <span class="bd-facade-top">
+                <span class="bd-badge ${vid.startLabel ? "is-ts" : ""}">${ICON.clock} ${tsText}</span>
+                <span class="bd-badge">${esc(pub)}</span>
               </span>
-              <span class="bd-play-center" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><polygon points="6 4 20 12 6 20 6 4"/></svg>
-              </span>
-              <span class="bd-thumb-bot">
-                <span>
-                  <span class="bd-thumb-title">${esc(videoTitle)}</span>
-                  <span class="bd-thumb-pub" style="display:block;">Click to play inline · ${esc(m.date)}</span>
-                </span>
+              <span class="bd-play-ring" aria-hidden="true">${ICON.play}</span>
+              <span class="bd-facade-bot">
+                <span class="bd-facade-title">${esc(videoTitle)}</span>
+                <span class="bd-facade-sub">Click to play inline · ${esc(m.date)}</span>
               </span>
             </span>
           </button>
         </div>
-        <div class="bd-video-bar">
-          <p class="bd-video-note">${noteStr}</p>
-          <div class="bd-video-actions">
-            <button type="button" class="bd-btn-ghost bd-close-btn" hidden onclick="window.__rsCloseGoal(this)">✕ Close Player</button>
-            <a class="bd-btn-ghost" href="${esc(ytDirect)}" target="_blank" rel="noopener noreferrer">${vid.startLabel ? `Open at ~${esc(vid.startLabel)} ↗` : "Watch on YouTube ↗"}</a>
+        <div class="bd-player-foot">
+          <p class="bd-player-note">${noteStr}</p>
+          <div class="bd-player-acts">
+            <button type="button" class="bd-btn-sec bd-close-btn" hidden onclick="window.__rsCloseGoal(this)">${ICON.close} Close</button>
+            <a class="bd-btn-sec" href="${esc(ytDirect)}" target="_blank" rel="noopener noreferrer">${vid.startLabel ? `YouTube ~${esc(vid.startLabel)}` : "YouTube"} ${ICON.external}</a>
             ${officialLink}
           </div>
         </div>
       </div>`;
           } else if (vid) {
-            playerBlock = `<div class="bd-player-wrap"><a class="bd-btn-primary" href="${esc(vid.videoUrl)}" target="_blank" rel="noopener noreferrer">Watch Goal Clip →</a></div>`;
+            playerBlock = `<div class="bd-player"><a class="bd-btn" href="${esc(vid.videoUrl)}" target="_blank" rel="noopener noreferrer">Watch Goal Clip ${ICON.external}</a></div>`;
           }
 
-          return `<article class="bd-match">
-      <div class="bd-match-head">
-        <img class="bd-crest" src="${crest}" alt="${esc(team)} crest" width="40" height="40" loading="lazy"/>
+          return `<article class="bd-match" id="m-${esc(m.date)}">
+      <header class="bd-match-head">
+        <a class="bd-crest-link" href="${info.href}" title="View all ${esc(info.label)} stats">
+          <img src="${info.crest}" alt="${esc(info.label)} crest" width="32" height="32" loading="lazy"/>
+        </a>
         <div>
-          <h3 class="bd-match-title">${esc(team)} vs ${esc(opp)} <span class="bd-score-pill">${esc(m.score)}</span></h3>
+          <h3 class="bd-match-title"><a href="${info.href}">${esc(m.team)}</a> vs ${esc(m.opponent)} <span class="bd-score">${esc(m.score)}</span></h3>
           <div class="bd-match-meta">
             <strong>${esc(m.date)}</strong>
-            <span>${esc(comp)}</span>
-            ${venue ? `<span>${esc(venue)}</span>` : ""}
+            ${cUrl ? `<a href="${cUrl}">${esc(m.competition)}</a>` : `<span>${esc(m.competition)}</span>`}
+            ${m.venue ? `<span>${esc(m.venue)}</span>` : ""}
           </div>
         </div>
-        <span class="${badgeClass}">${goalLabel}</span>
-      </div>
-      ${tags ? `<div class="bd-tags">${tags}</div>` : ""}
+        ${badgeHtml}
+      </header>
+      ${metaChips ? `<div class="bd-meta-strip">${metaChips}</div>` : ""}
       ${playerBlock}
     </article>`;
         })
         .join("\n")
     : `<section class="bd-empty">
         <h2>No Official Senior Goals on ${esc(formatted)} Yet</h2>
-        <p>${isCr7Bday ? "Even on his own birthday, Ronaldo hasn't scored an official senior goal yet! " : ""}Across ${totalGoals} career goals for Sporting CP, Manchester United, Real Madrid, Juventus, Al Nassr, and Portugal, he has scored on <strong>${daysWithGoals} of 366 calendar days (${percentDays}%)</strong> — ${esc(formatted)} is one of the ${366 - daysWithGoals} remaining blank dates.</p>
-        <a class="bd-btn-primary" href="/en/birthday">Browse All 366 Dates →</a>
+        <p>${isCr7Bday ? "Even on his own birthday, Ronaldo hasn't scored an official senior goal yet. " : ""}Across ${totalGoals} career goals, he has scored on <strong>${daysWithGoals} of 366 calendar days (${percentDays}%)</strong> — ${esc(formatted)} is one of the ${366 - daysWithGoals} remaining blank dates.</p>
+        <div class="bd-player-acts" style="justify-content:center;">
+          <a class="bd-btn" href="/en/birthday/${prevGoal.key}">${ICON.arrowLeft} ${esc(prevGoal.day.formatted)} (${prevGoal.day.goalsCount}G)</a>
+          <a class="bd-btn-sec" href="/en/birthday">Browse All 366 Dates</a>
+          <a class="bd-btn" href="/en/birthday/${nextGoal.key}">${esc(nextGoal.day.formatted)} (${nextGoal.day.goalsCount}G) ${ICON.arrowRight}</a>
+        </div>
       </section>`;
 
-  const statsStrip = goalsCount > 0 ? `<div class="bd-stats">
-      <div class="bd-stat"><span class="bd-stat-lbl">Goals on ${esc(formatted)}</span><span class="bd-stat-val">${goalsCount}</span><span class="bd-stat-note">Official senior tally</span></div>
-      <div class="bd-stat"><span class="bd-stat-lbl">Scoring Matches</span><span class="bd-stat-val">${matches.length}</span><span class="bd-stat-note">${esc(spanLabel)}</span></div>
-      <div class="bd-stat"><span class="bd-stat-lbl">Teams Represented</span><span class="bd-stat-val">${teamsSet.size}</span><span class="bd-stat-note">${esc([...teamsSet].slice(0, 2).join(", "))}${teamsSet.size > 2 ? "…" : ""}</span></div>
-      <div class="bd-stat"><span class="bd-stat-lbl">Best Haul</span><span class="bd-stat-val">${bestMatch?.goalsCount || 0}G</span><span class="bd-stat-note">${bestMatch ? `vs ${esc(fixText(bestMatch.opponent))}` : "—"}</span></div>
-    </div>` : "";
+  const ledger = goalsCount > 0 ? `<dl class="bd-ledger">
+      <div><dt>Goals on ${esc(formatted)}</dt><dd>${goalsCount}</dd><small>Official senior tally</small></div>
+      <div><dt>Scoring Matches</dt><dd>${matches.length}</dd><small>${esc(spanLabel)}</small></div>
+      <div><dt>Teams</dt><dd>${teamsSet.size}</dd><small>${esc([...teamsSet].slice(0, 2).join(", "))}${teamsSet.size > 2 ? "…" : ""}</small></div>
+      <div><dt>Best Haul</dt><dd>${bestMatch?.goalsCount || 0}G</dd><small>${bestMatch ? `vs ${esc(bestMatch.opponent)}` : "—"}</small></div>
+    </dl>` : "";
 
   const mainHtml = `
     <nav class="bd-crumbs" aria-label="Breadcrumb">
       <a href="/en">Home</a> <span>/</span> <a href="/en/birthday">Birthday Goals</a> <span>/</span> <span>${esc(formatted)}</span>
     </nav>
 
-    <header class="bd-hero">
-      <div class="bd-hero-inner">
-        <div>
-          <span class="bd-kicker"><span class="bd-kicker-dot"></span> ${isCr7Bday ? "CR7's Own Birthday" : "Birthday Goal Archive"} · ${esc(formatted)}</span>
-          <h1>Did Cristiano Ronaldo Score on ${esc(formatted)}?</h1>
-          <p class="bd-hero-sub">${
-            goalsCount > 0
-              ? `Yes — <strong>${goalsCount} official career goal${goalsCount > 1 ? "s" : ""}</strong> across ${matches.length} match${matches.length > 1 ? "es" : ""} between ${esc(spanLabel)}. Click any match thumbnail below to play the goal right here.`
-              : `No official senior goal recorded on ${esc(formatted)} yet across his ${totalGoals} career goals. Check the nearest scoring dates below.`
-          }</p>
-        </div>
-        <div class="bd-hero-stat">
-          <span class="bd-hero-stat-num">${goalsCount}</span>
-          <span class="bd-hero-stat-lbl">Goal${goalsCount === 1 ? "" : "s"} · ${esc(formatted)}</span>
-        </div>
+    <header class="bd-header">
+      <div>
+        <h1 class="bd-title">Did Cristiano Ronaldo Score on ${esc(formatted)}?</h1>
+        <p class="bd-lead">${isCr7Bday ? "February 5 is Cristiano Ronaldo's own birthday. " : ""}${
+          goalsCount > 0
+            ? `Yes — <strong>${goalsCount} official senior goal${goalsCount > 1 ? "s" : ""}</strong> across ${matches.length} match${matches.length > 1 ? "es" : ""} (${esc(spanLabel)}). Click any thumbnail to watch inline.`
+            : `No official senior goal recorded on ${esc(formatted)} yet across his ${totalGoals} career goals.`
+        }</p>
+      </div>
+      <div class="bd-big-count">
+        <span class="bd-big-num">${goalsCount}</span>
+        <span class="bd-big-lbl">Goal${goalsCount === 1 ? "" : "s"} · ${esc(formatted)}</span>
       </div>
     </header>
 
-    ${statsStrip}
+    ${ledger}
 
-    ${goalsCount > 0 ? `<div class="bd-section-head"><h2>Matches &amp; Goal Videos</h2><span>${matches.length} match${matches.length > 1 ? "es" : ""} · newest first</span></div>` : ""}
+    ${goalsCount > 0 ? `<div class="bd-sec-head"><h2>Matches &amp; Goal Videos</h2><span>${matches.length} match${matches.length > 1 ? "es" : ""} · newest first</span></div>` : ""}
     ${matchesHtml}
 
-    <nav class="bd-day-nav" aria-label="Browse neighboring dates">
-      <a class="bd-nav-card" href="/en/birthday/${prevKey}">
-        <span class="bd-nav-dir">← Previous Day</span>
+    <nav class="bd-nav-grid" aria-label="Navigate calendar days">
+      <a class="bd-nav-cell" href="/en/birthday/${prevGoal.key}">
+        <span class="bd-nav-dir">${ICON.arrowLeft} Prev Goal Day</span>
+        <span class="bd-nav-lbl">${esc(prevGoal.day.formatted)} (${prevGoal.day.goalsCount}G)</span>
+      </a>
+      <a class="bd-nav-cell" href="/en/birthday/${prevKey}">
+        <span class="bd-nav-dir">${ICON.arrowLeft} Yesterday</span>
         <span class="bd-nav-lbl">${esc(prevDay.formatted)} (${prevDay.goalsCount}G)</span>
       </a>
-      <a class="bd-nav-card is-hub" href="/en/birthday">All 366 Dates</a>
-      <a class="bd-nav-card is-next" href="/en/birthday/${nextKey}">
-        <span class="bd-nav-dir">Next Day →</span>
+      <a class="bd-nav-cell is-hub" href="/en/birthday">${ICON.calendar} All 366 Dates</a>
+      <a class="bd-nav-cell is-right" href="/en/birthday/${nextKey}">
+        <span class="bd-nav-dir">Tomorrow ${ICON.arrowRight}</span>
         <span class="bd-nav-lbl">${esc(nextDay.formatted)} (${nextDay.goalsCount}G)</span>
       </a>
-    </nav>`;
+      <a class="bd-nav-cell is-right" href="/en/birthday/${nextGoal.key}">
+        <span class="bd-nav-dir">Next Goal Day ${ICON.arrowRight}</span>
+        <span class="bd-nav-lbl">${esc(nextGoal.day.formatted)} (${nextGoal.day.goalsCount}G)</span>
+      </a>
+    </nav>
+
+    ${RELATED_STRIP}`;
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -514,7 +566,7 @@ for (let i = 0; i < keys.length; i++) {
   fs.writeFileSync(path.join(outDir, `${key}.html`), buildPage({ title, desc, url, mainHtml, jsonLd, noindex: goalsCount === 0 }), "utf8");
 }
 
-// 2. Generate /en/birthday hub page with KPIs, lookup bar, top days & 12-month heatmap
+// 2. Generate /en/birthday hub with team-filterable 12-month heatmap
 const topDays = [...keys]
   .map((k) => ({ key: k, ...days[k] }))
   .sort((a, b) => (b.goalsCount || 0) - (a.goalsCount || 0) || a.key.localeCompare(b.key))
@@ -539,7 +591,8 @@ const monthGroupsHtml = months
       .map((k) => {
         const d = days[k];
         const tier = tierOf(d.goalsCount || 0);
-        return `<a href="/en/birthday/${k}" class="bd-cell bd-tier-${tier}" title="${esc(d.formatted)}: ${d.goalsCount} goal${d.goalsCount === 1 ? "" : "s"}">
+        const slugs = [...new Set((d.matches || []).map((m) => teamInfo(m.team).slug))].join(" ");
+        return `<a href="/en/birthday/${k}" class="bd-cell bd-t${tier}" data-teams="${slugs}" title="${esc(d.formatted)}: ${d.goalsCount} goal${d.goalsCount === 1 ? "" : "s"}">
           <span class="bd-cell-d">${d.day}</span>
           ${d.goalsCount > 0 ? `<span class="bd-cell-g">${d.goalsCount}G</span>` : ""}
         </a>`;
@@ -552,33 +605,37 @@ const monthGroupsHtml = months
   })
   .join("\n");
 
+const filterChips = [
+  `<button type="button" class="bd-btn-sec is-active" data-team-filter onclick="window.__rsFilterTeam(this,'all')">All Teams</button>`,
+  ...TEAM_INFO.map((t) =>
+    `<button type="button" class="bd-btn-sec" data-team-filter onclick="window.__rsFilterTeam(this,'${t.slug}')"><img class="bd-chip-img" src="${t.crest}" alt="" width="15" height="15"/>${esc(t.label)}</button>`
+  ),
+].join("");
+
 const hubMain = `
     <nav class="bd-crumbs" aria-label="Breadcrumb">
       <a href="/en">Home</a> <span>/</span> <span>Birthday Goal Finder</span>
     </nav>
 
-    <header class="bd-hero">
-      <div class="bd-hero-inner">
-        <div>
-          <span class="bd-kicker"><span class="bd-kicker-dot"></span> Interactive 366-Day Archive</span>
-          <h1>Did Cristiano Ronaldo Score on Your Birthday?</h1>
-          <p class="bd-hero-sub">Pick your date below to explore every official senior goal Ronaldo scored on your birthday — complete with club crests, match logs, and timestamped inline video previews.</p>
-        </div>
-        <div class="bd-hero-stat">
-          <span class="bd-hero-stat-num">${percentDays}%</span>
-          <span class="bd-hero-stat-lbl">${daysWithGoals} / 366 Days</span>
-        </div>
+    <header class="bd-header">
+      <div>
+        <h1 class="bd-title">Did Cristiano Ronaldo Score on Your Birthday?</h1>
+        <p class="bd-lead">Browse all 366 calendar days across Ronaldo's ${totalGoals} official senior goals. Pick any date for verified match logs, club crests, and timestamped inline video previews.</p>
+      </div>
+      <div class="bd-big-count">
+        <span class="bd-big-num">${percentDays}%</span>
+        <span class="bd-big-lbl">${daysWithGoals} / 366 Days</span>
       </div>
     </header>
 
-    <div class="bd-stats">
-      <div class="bd-stat"><span class="bd-stat-lbl">Career Total</span><span class="bd-stat-val">${totalGoals}</span><span class="bd-stat-note">Official senior goals</span></div>
-      <div class="bd-stat"><span class="bd-stat-lbl">Days With Goals</span><span class="bd-stat-val">${daysWithGoals}</span><span class="bd-stat-note">Out of 366 calendar days</span></div>
-      <div class="bd-stat"><span class="bd-stat-lbl">Top Scoring Day</span><span class="bd-stat-val">${esc(topDays[0]?.formatted || "—")}</span><span class="bd-stat-note">${topDays[0]?.goalsCount || 0} goals scored</span></div>
-      <div class="bd-stat"><span class="bd-stat-lbl">Blank Dates Left</span><span class="bd-stat-val">${366 - daysWithGoals}</span><span class="bd-stat-note">Waiting for a goal</span></div>
-    </div>
+    <dl class="bd-ledger">
+      <div><dt>Career Goals</dt><dd>${totalGoals}</dd><small>Official senior record</small></div>
+      <div><dt>Days With Goals</dt><dd>${daysWithGoals}</dd><small>Out of 366 dates</small></div>
+      <div><dt>Top Scoring Day</dt><dd>${esc(topDays[0]?.formatted || "—")}</dd><small>${topDays[0]?.goalsCount || 0} goals scored</small></div>
+      <div><dt>Blank Dates Left</dt><dd>${366 - daysWithGoals}</dd><small>Still waiting</small></div>
+    </dl>
 
-    <section class="bd-picker">
+    <section class="bd-controls" aria-label="Find a birthday">
       <div class="bd-picker-row">
         <select id="cr7-bday-m" class="bd-select" aria-label="Select month">
           ${months.map((m, i) => `<option value="${String(i + 1).padStart(2, "0")}">${m}</option>`).join("")}
@@ -586,24 +643,30 @@ const hubMain = `
         <select id="cr7-bday-d" class="bd-select" aria-label="Select day">
           ${Array.from({ length: 31 }, (_, i) => `<option value="${String(i + 1).padStart(2, "0")}">${i + 1}</option>`).join("")}
         </select>
-        <button type="button" class="bd-btn-primary" onclick="(function(){var m=document.getElementById('cr7-bday-m').value,d=document.getElementById('cr7-bday-d').value;location.href='/en/birthday/'+m+'-'+d;})()">Check My Birthday →</button>
-        <a class="bd-btn-ghost" href="/en/birthday/${topDays[0]?.key || "09-12"}">Top Day (${esc(topDays[0]?.formatted || "12 Sep")})</a>
+        <button type="button" class="bd-btn" onclick="(function(){var m=document.getElementById('cr7-bday-m').value,d=document.getElementById('cr7-bday-d').value;location.href='/en/birthday/'+m+'-'+d;})()">Check Date ${ICON.arrowRight}</button>
+        <a class="bd-btn-sec" href="/en/birthday/${topDays[0]?.key || "09-12"}">Top Day (${esc(topDays[0]?.formatted || "12 Sep")})</a>
+      </div>
+      <div class="bd-filter-bar">
+        <span class="bd-filter-lbl">Highlight team:</span>
+        ${filterChips}
       </div>
       <div class="bd-legend">
-        <span>Intensity:</span>
-        <span><i class="bd-swatch bd-tier-0"></i> 0</span>
-        <span><i class="bd-swatch bd-tier-1"></i> 1–2</span>
-        <span><i class="bd-swatch bd-tier-2"></i> 3–4</span>
-        <span><i class="bd-swatch bd-tier-3"></i> 5–6</span>
-        <span><i class="bd-swatch bd-tier-4"></i> 7+</span>
+        <span>Goals per day:</span>
+        <span><i class="bd-sw bd-t0"></i>0</span>
+        <span><i class="bd-sw bd-t1"></i>1–2</span>
+        <span><i class="bd-sw bd-t2"></i>3–4</span>
+        <span><i class="bd-sw bd-t3"></i>5–6</span>
+        <span><i class="bd-sw bd-t4"></i>7+</span>
       </div>
     </section>
 
-    <div class="bd-section-head"><h2>Highest-Scoring Calendar Days</h2><span>Top 8 dates of all time</span></div>
+    <div class="bd-sec-head"><h2>Highest-Scoring Calendar Days</h2><span>Top 8 of all time</span></div>
     <div class="bd-top-grid">${topDaysHtml}</div>
 
-    <div class="bd-section-head"><h2>Full 12-Month Goal Heatmap</h2><span>Click any date for videos &amp; match details</span></div>
-    <div class="bd-months">${monthGroupsHtml}</div>`;
+    <div class="bd-sec-head"><h2>Full 12-Month Goal Heatmap</h2><span>Click any date to watch</span></div>
+    <div class="bd-months">${monthGroupsHtml}</div>
+
+    ${RELATED_STRIP}`;
 
 const hubHtml = buildPage({
   title: `Did Cristiano Ronaldo Score on Your Birthday? | RonaldoStats`,
@@ -622,4 +685,4 @@ fs.writeFileSync(path.join(distDir, "birthday.html"), hubHtml, "utf8");
 fs.writeFileSync(path.join(distDir, "en", "birthday.html"), hubHtml, "utf8");
 fs.writeFileSync(path.join(outDir, "index.html"), hubHtml, "utf8");
 
-console.log(`[generate-birthday-pages] Generated editorial /en/birthday hub + ${keys.length} day pages.`);
+console.log(`[generate-birthday-pages] Generated anti-slop editorial /en/birthday hub + ${keys.length} day pages.`);

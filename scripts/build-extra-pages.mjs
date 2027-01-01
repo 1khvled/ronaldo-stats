@@ -91,7 +91,23 @@ function writePage({ filename, slug, title, description, keywords, pageKey, body
     .replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/i, `<script type="application/ld+json">${JSON.stringify(ld)}</script>`)
     .replace(/data-page="real-madrid"/i, `data-page="${esc(pageKey)}"`);
 
-  const out = `${head}\n${bodyHtml}\n${bottomChrome}`;
+  const RELATED_ARCHIVES = `<section class="card" style="padding:18px 20px;margin:24px 0 0;">
+  <h2 style="margin:0 0 10px;font-size:1.05rem;">Explore Related Archives</h2>
+  <div style="display:flex;flex-wrap:wrap;gap:8px;">
+    <a href="/en/birthday" style="padding:7px 12px;border:1px solid var(--line);border-radius:999px;font-size:.84rem;font-weight:700;text-decoration:none;">Birthday Goal Finder (366 Days)</a>
+    <a href="/en/hat-tricks" style="padding:7px 12px;border:1px solid var(--line);border-radius:999px;font-size:.84rem;font-weight:700;text-decoration:none;">67 Hat-Tricks</a>
+    <a href="/en/road-to-1000" style="padding:7px 12px;border:1px solid var(--line);border-radius:999px;font-size:.84rem;font-weight:700;text-decoration:none;">Road to 1,000 Goals</a>
+    <a href="/en/real-madrid" style="padding:7px 12px;border:1px solid var(--line);border-radius:999px;font-size:.84rem;font-weight:700;text-decoration:none;">Real Madrid (450G)</a>
+    <a href="/en/manchester-united" style="padding:7px 12px;border:1px solid var(--line);border-radius:999px;font-size:.84rem;font-weight:700;text-decoration:none;">Man United (145G)</a>
+    <a href="/en/al-nassr" style="padding:7px 12px;border:1px solid var(--line);border-radius:999px;font-size:.84rem;font-weight:700;text-decoration:none;">Al Nassr (145G)</a>
+    <a href="/en/portugal" style="padding:7px 12px;border:1px solid var(--line);border-radius:999px;font-size:.84rem;font-weight:700;text-decoration:none;">Portugal (146G)</a>
+    <a href="/en/champions-league" style="padding:7px 12px;border:1px solid var(--line);border-radius:999px;font-size:.84rem;font-weight:700;text-decoration:none;">Champions League (140G)</a>
+    <a href="/en/trophies" style="padding:7px 12px;border:1px solid var(--line);border-radius:999px;font-size:.84rem;font-weight:700;text-decoration:none;">36 Trophies</a>
+    <a href="/en/ronaldo-vs-messi" style="padding:7px 12px;border:1px solid var(--line);border-radius:999px;font-size:.84rem;font-weight:700;text-decoration:none;">Ronaldo vs Messi</a>
+  </div>
+</section>`;
+
+const out = `${head}\n${bodyHtml}\n${RELATED_ARCHIVES}\n${bottomChrome}`;
   fs.writeFileSync(path.join(ROOT, filename), out, "utf8");
   console.log("[extra-pages] Wrote", filename);
 }
@@ -279,6 +295,12 @@ for (const k of Object.keys(bData.calendar || {})) {
 }
 allCalMatches.sort((a, b) => (b.date || "").localeCompare(a.date || ""));
 
+const watchHref = (m) => {
+  const dt = String(m.date || "");
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(dt)) return "/en/birthday";
+  return `/en/birthday/${dt.slice(5)}#m-${dt}`;
+};
+
 // 5. HAT-TRICKS HUB
 const htMatches = allCalMatches.filter((m) => (m.goalsCount || 0) >= 3);
 const htRows = htMatches
@@ -291,6 +313,7 @@ const htRows = htMatches
   <td>${esc(m.competition)}</td>
   <td class="tnum"><strong>${m.goalsCount}</strong></td>
   <td class="tnum">${esc(m.score || "—")}</td>
+  <td><a href="${watchHref(m)}" style="font-weight:700;white-space:nowrap;">Watch →</a></td>
 </tr>`
   )
   .join("\n");
@@ -335,7 +358,7 @@ writePage({
     <div class="shead"><h2>Complete Chronological List of All ${htMatches.length} Hat-Tricks</h2></div>
     <div class="table-wrap card">
       <table class="data-table">
-        <thead><tr><th>#</th><th>Date</th><th>Team</th><th>Opponent</th><th>Competition</th><th>Goals</th><th>Score</th></tr></thead>
+        <thead><tr><th>#</th><th>Date</th><th>Team</th><th>Opponent</th><th>Competition</th><th>Goals</th><th>Score</th><th>Video</th></tr></thead>
         <tbody>${htRows}</tbody>
       </table>
     </div>`
@@ -373,11 +396,12 @@ function renderTeamMatches(matches, limit = 60) {
     <td>${esc(m.competition)}</td>
     <td class="tnum"><strong>${m.goalsCount}</strong></td>
     <td class="tnum">${esc(m.score || "—")}</td>
+    <td><a href="${watchHref(m)}" style="font-weight:700;white-space:nowrap;">Watch →</a></td>
   </tr>`
     )
     .join("\n");
   return `<div class="table-wrap card"><table class="data-table">
-    <thead><tr><th>Date</th><th>Opponent</th><th>Competition</th><th>Goals</th><th>Score</th></tr></thead>
+    <thead><tr><th>Date</th><th>Opponent</th><th>Competition</th><th>Goals</th><th>Score</th><th>Video</th></tr></thead>
     <tbody>${rows}</tbody>
   </table></div>`;
 }
