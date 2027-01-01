@@ -1,0 +1,2593 @@
+{
+  "meta": {
+    "updated": "2027-01-01",
+    "source": "YouTube oEmbed-verified embeds ($0, no re-hosting)",
+    "totalMappedMatches": 313,
+    "matchSpecific": 90,
+    "compilationFallbacks": 223,
+    "deadIdsReplaced": [
+      "BMzp4Ob2OK8",
+      "tsE-zIFQuXY",
+      "Nt8198a0acA",
+      "b7i2nWrYsXI"
+    ]
+  },
+  "fallbacks": {
+    "Real Madrid": {
+      "id": "aeapZzsujqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aeapZzsujqc",
+      "title": "CRISTIANO RONALDO: ALL 451 GOALS FOR REAL MADRID (2009-2018)",
+      "publisher": "Real Madrid",
+      "kind": "compilation"
+    },
+    "Manchester United": {
+      "id": "JC90NBGC_bA",
+      "videoUrl": "https://www.youtube.com/watch?v=JC90NBGC_bA",
+      "title": "Cristiano Ronaldo: All The Goals 1️⃣4️⃣5️⃣🇵🇹",
+      "publisher": "Manchester United",
+      "kind": "compilation"
+    },
+    "Juventus": {
+      "id": "wHMvbG3Ox7w",
+      "videoUrl": "https://www.youtube.com/watch?v=wHMvbG3Ox7w",
+      "title": "CRISTIANO RONALDO SCORES 100TH JUVENTUS GOAL! | ALL 100 GOALS | #CR100 🔥⚽️",
+      "publisher": "Juventus",
+      "kind": "compilation"
+    },
+    "Al Nassr 2023": {
+      "id": "7saB9lDMQHU",
+      "videoUrl": "https://www.youtube.com/watch?v=7saB9lDMQHU",
+      "title": "Cristiano Ronaldo 2023 All Goals with AlNassr جميع أهداف كريستيانو رونالدو مع النصر لعام 2023 💛💙🐐",
+      "publisher": "نادي النصر السعودي - AlNassr FC",
+      "kind": "compilation"
+    },
+    "Al Nassr 2024": {
+      "id": "62Qj7l4U1fk",
+      "videoUrl": "https://www.youtube.com/watch?v=62Qj7l4U1fk",
+      "title": "Cristiano Ronaldo 2024 All Goals with AlNassr 💛 جميع أهداف كريستيانو رونالدو مع النصر لعام 2024 🐐",
+      "publisher": "نادي النصر السعودي - AlNassr FC",
+      "kind": "compilation"
+    },
+    "Al Nassr 2025": {
+      "id": "7luPd6Grrmk",
+      "videoUrl": "https://www.youtube.com/watch?v=7luPd6Grrmk",
+      "title": "Cristiano Ronaldo 30 Crazy Goals with Al-Nassr FC",
+      "publisher": "rom7ooo",
+      "kind": "compilation"
+    },
+    "Al Nassr 2026": {
+      "id": "qUFAYud9Q1A",
+      "videoUrl": "https://www.youtube.com/watch?v=qUFAYud9Q1A",
+      "title": "Cristiano Ronaldo 🤯🔥 | All Goals in 2025/26 | Roshn Saudi League",
+      "publisher": "الدوري السعودي للمحترفين - Saudi Pro League",
+      "kind": "compilation"
+    },
+    "Portugal": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation"
+    },
+    "Sporting CP": {
+      "id": "OBV57bqFvrw",
+      "videoUrl": "https://www.youtube.com/watch?v=OBV57bqFvrw",
+      "title": "Cristiano Ronaldo - All 5 Goals For Sporting Lisbon",
+      "publisher": "The Ultimate Scar™️",
+      "kind": "compilation"
+    },
+    "Champions League": {
+      "id": "LVDMiG_7EHA",
+      "videoUrl": "https://www.youtube.com/watch?v=LVDMiG_7EHA",
+      "title": "Cristiano Ronaldo's All 140 UEFA Champions League Goals | English Commentary |",
+      "publisher": "CR7 STUDIO HD",
+      "kind": "compilation"
+    }
+  },
+  "matches": {
+    "2026-01-08|al qadsiah": {
+      "id": "kA8v20NDvjQ",
+      "videoUrl": "https://www.youtube.com/watch?v=kA8v20NDvjQ",
+      "title": "Ronaldo's goal 988 wins Al Nassr's BIG CLASH against Al Qadsiah | Powered by Toyota",
+      "publisher": "الدوري السعودي للمحترفين - Saudi Pro League",
+      "kind": "match",
+      "score": 103
+    },
+    "2011-01-13|atletico de madrid": {
+      "id": "rIjxU5tBPHE",
+      "videoUrl": "https://www.youtube.com/watch?v=rIjxU5tBPHE",
+      "title": "Gol de Cristiano Ronaldo en el FC Barcelona - Real Madrid 2011/2012 - HD",
+      "publisher": "LALIGA EA SPORTS",
+      "kind": "clip",
+      "score": 117
+    },
+    "2026-01-12|al hilal": {
+      "id": "VQU7zVK9_oE",
+      "videoUrl": "https://www.youtube.com/watch?v=VQU7zVK9_oE",
+      "title": "Cristiano scores first goal at 41, Al Nassr press Al Hilal at the top 💥 | Powered by Toyota",
+      "publisher": "الدوري السعودي للمحترفين - Saudi Pro League",
+      "kind": "match",
+      "score": 103
+    },
+    "2025-01-09|al okhdood club": {
+      "id": "NKbc1F_G9IY",
+      "videoUrl": "https://www.youtube.com/watch?v=NKbc1F_G9IY",
+      "title": "Cristiano Ronaldo AGAIN! 🔥 Al Nassr see off Al Okhdood ⏱️ | Powered by Toyota",
+      "publisher": "الدوري السعودي للمحترفين - Saudi Pro League",
+      "kind": "match",
+      "score": 91
+    },
+    "2013-01-09|celta de vigo": {
+      "id": "ygEsZ3ME138",
+      "videoUrl": "https://www.youtube.com/watch?v=ygEsZ3ME138",
+      "title": "Cristiano Ronaldo's First goal Against Celta De Vigo In Cop Del Ray 2013",
+      "publisher": "MGCR71990",
+      "kind": "clip",
+      "score": 142
+    },
+    "2014-01-15|ca osasuna": {
+      "id": "oWoqIzzzJR8",
+      "videoUrl": "https://www.youtube.com/watch?v=oWoqIzzzJR8",
+      "title": "Cristiano Ronaldo's stunning brace against Osasuna in 2014",
+      "publisher": "Real Madrid",
+      "kind": "clip",
+      "score": 129
+    },
+    "2015-01-15|atletico de madrid": {
+      "id": "Ts94VXiJXpA",
+      "videoUrl": "https://www.youtube.com/watch?v=Ts94VXiJXpA",
+      "title": "Gol de Cristiano Ronaldo (1-0) Real Madrid vs Atlético de Madrid",
+      "publisher": "LALIGA EA SPORTS",
+      "kind": "clip",
+      "score": 109
+    },
+    "2011-01-20|atletico de madrid": {
+      "id": "Ts94VXiJXpA",
+      "videoUrl": "https://www.youtube.com/watch?v=Ts94VXiJXpA",
+      "title": "Gol de Cristiano Ronaldo (1-0) Real Madrid vs Atlético de Madrid",
+      "publisher": "LALIGA EA SPORTS",
+      "kind": "clip",
+      "score": 109
+    },
+    "2021-01-20|ssc napoli": {
+      "id": "m50kFJzksJM",
+      "videoUrl": "https://www.youtube.com/watch?v=m50kFJzksJM",
+      "title": "Juventus vs Napoli (2-0) | Ronaldo breaks ALL-TIME goalscoring record! | Supercoppa Final Highlights",
+      "publisher": "TNT Sports Football",
+      "kind": "match",
+      "score": 109
+    },
+    "2018-01-21|deportivo de la corua a": {
+      "id": "BCFQValapoQ",
+      "videoUrl": "https://www.youtube.com/watch?v=BCFQValapoQ",
+      "title": "Cristiano Ronaldo 2 goals vs Deportivo 21/01/2018",
+      "publisher": "Hyp3rDr4gon",
+      "kind": "clip",
+      "score": 107
+    },
+    "2025-01-21|al khaleej fc": {
+      "id": "PDT5NlsvB24",
+      "videoUrl": "https://www.youtube.com/watch?v=PDT5NlsvB24",
+      "title": "Ronaldo reaches 935 career goals against Al Khaleej 🐐| Highlights presented by Visit Saudi",
+      "publisher": "الدوري السعودي للمحترفين - Saudi Pro League",
+      "kind": "match",
+      "score": 109
+    },
+    "2017-01-25|celta de vigo": {
+      "id": "5w-AOb_S7Ss",
+      "videoUrl": "https://www.youtube.com/watch?v=5w-AOb_S7Ss",
+      "title": "Celta Vigo vs Real Madrid 0-1 Cristiano Ronaldo Goal 17/05/2017",
+      "publisher": "Football Highlights HD TV",
+      "kind": "clip",
+      "score": 142
+    },
+    "2026-01-21|damac fc": {
+      "id": "SNK27spwCuA",
+      "videoUrl": "https://www.youtube.com/watch?v=SNK27spwCuA",
+      "title": "Brace, Trophy & Glory Tears 🏆 | Ronaldo's Unforgettable Night vs Damac",
+      "publisher": "الدوري السعودي للمحترفين - Saudi Pro League",
+      "kind": "match",
+      "score": 109
+    },
+    "2014-01-06|celta de vigo": {
+      "id": "LuayxaQhJ6Q",
+      "videoUrl": "https://www.youtube.com/watch?v=LuayxaQhJ6Q",
+      "title": "Cristiano Ronaldo Amazing Bicycle Kick vs Celta Vigo 06 12 2014",
+      "publisher": "Cristiano Ronaldo",
+      "kind": "clip",
+      "score": 142
+    },
+    "2020-01-26|ssc napoli": {
+      "id": "m50kFJzksJM",
+      "videoUrl": "https://www.youtube.com/watch?v=m50kFJzksJM",
+      "title": "Juventus vs Napoli (2-0) | Ronaldo breaks ALL-TIME goalscoring record! | Supercoppa Final Highlights",
+      "publisher": "TNT Sports Football",
+      "kind": "match",
+      "score": 109
+    },
+    "2016-01-31|rcd espanyol barcelona": {
+      "id": "SmHTQERylVw",
+      "videoUrl": "https://www.youtube.com/watch?v=SmHTQERylVw",
+      "title": "Ronaldo's solo goal vs Espanyol 2016 (4K 50fps)",
+      "publisher": "completemessi",
+      "kind": "clip",
+      "score": 107
+    },
+    "2026-01-30|al kholood club": {
+      "id": "mLqFLOeEKCY",
+      "videoUrl": "https://www.youtube.com/watch?v=mLqFLOeEKCY",
+      "title": "Cristiano Ronaldo HAT-TRICK 🔥 All 3 Goals vs Al Kholood | Al Nassr 5-3 Highlights 2026",
+      "publisher": "RalfAi Ralfo",
+      "kind": "clip",
+      "score": 107
+    },
+    "2025-01-30|al raed sfc": {
+      "id": "hCHJkbv2ILY",
+      "videoUrl": "https://www.youtube.com/watch?v=hCHJkbv2ILY",
+      "title": "Cristiano Ronaldo goal vs al raed saudi professional leauge 2024/2025 session",
+      "publisher": "@cristiano",
+      "kind": "clip",
+      "score": 107
+    },
+    "2025-01-26|al fateh sc": {
+      "id": "zP8AFs9ghoI",
+      "videoUrl": "https://www.youtube.com/watch?v=zP8AFs9ghoI",
+      "title": "Cristiano Ronaldo Goal With Al Nassr Vs Al Fateh 2025",
+      "publisher": "FOOTBALL GOAT",
+      "kind": "clip",
+      "score": 107
+    },
+    "2016-01-17|sporting gija n": {
+      "id": "aeapZzsujqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aeapZzsujqc",
+      "title": "CRISTIANO RONALDO: ALL 451 GOALS FOR REAL MADRID (2009-2018)",
+      "publisher": "Real Madrid",
+      "kind": "compilation",
+      "fallbackKey": "Real Madrid"
+    },
+    "2012-01-28|real zaragoza": {
+      "id": "65QLAOvUGgw",
+      "videoUrl": "https://www.youtube.com/watch?v=65QLAOvUGgw",
+      "title": "Cristiano Ronaldo Vs Real Zaragoza Home HD 1080i (03/11/2012)",
+      "publisher": "Anass Teaser",
+      "kind": "match",
+      "score": 95
+    },
+    "2021-02-02|inter milan": {
+      "id": "MQo0H759mV0",
+      "videoUrl": "https://www.youtube.com/watch?v=MQo0H759mV0",
+      "title": "Cristiano Ronaldo vs Inter Milan [02/02/2021] (Coppa Italia) - HD",
+      "publisher": "VIBE Football Club",
+      "kind": "match",
+      "score": 130
+    },
+    "2020-02-02|acf fiorentina": {
+      "id": "L0Y8MWM3LC8",
+      "videoUrl": "https://www.youtube.com/watch?v=L0Y8MWM3LC8",
+      "title": "Ronaldo Goal vs Fiorentina | 02/02/2020",
+      "publisher": "Yuvraj Singh",
+      "kind": "clip",
+      "score": 107
+    },
+    "2025-02-07|al fayha fc": {
+      "id": "uTrXch1msa0",
+      "videoUrl": "https://www.youtube.com/watch?v=uTrXch1msa0",
+      "title": "Cristiano Ronaldo Scores Stunning Brace vs Al Fayha | Saudi Pro League 2025",
+      "publisher": "Sportify USA",
+      "kind": "match",
+      "score": 107
+    },
+    "2013-02-06|ecuador": {
+      "id": "aMwEAx-4pqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aMwEAx-4pqc",
+      "title": "Cristiano Ronaldo Amazing Goal vs Ecuador | 2013 HD",
+      "publisher": "mrConti7",
+      "kind": "clip",
+      "score": 107
+    },
+    "2025-02-03|al wasl fc": {
+      "id": "0-JyYZuR-6A",
+      "videoUrl": "https://www.youtube.com/watch?v=0-JyYZuR-6A",
+      "title": "Cristiano ronaldo 2 GOAL || Al Nassr 4-0 Al wasl Fc || Higlights & Goal- AFC Champions league 2025",
+      "publisher": "SRchanel",
+      "kind": "match",
+      "score": 107
+    },
+    "2009-02-11|finland": {
+      "id": "Ci5FyjOyv4o",
+      "videoUrl": "https://www.youtube.com/watch?v=Ci5FyjOyv4o",
+      "title": "Cristiano Ronaldo 2009 vs Finland",
+      "publisher": "CR7FootballCR7",
+      "kind": "match",
+      "score": 95
+    },
+    "2014-02-11|atletico de madrid": {
+      "id": "Ts94VXiJXpA",
+      "videoUrl": "https://www.youtube.com/watch?v=Ts94VXiJXpA",
+      "title": "Gol de Cristiano Ronaldo (1-0) Real Madrid vs Atlético de Madrid",
+      "publisher": "LALIGA EA SPORTS",
+      "kind": "clip",
+      "score": 109
+    },
+    "2017-02-11|ca osasuna": {
+      "id": "cXe6msQfV68",
+      "videoUrl": "https://www.youtube.com/watch?v=cXe6msQfV68",
+      "title": "Cristiano Ronaldo goal vs Osasuna   Osasuna vs Real Madrid 0 1 2017 HD - New 1018",
+      "publisher": "Goal ᴴᴰ",
+      "kind": "clip",
+      "score": 107
+    },
+    "2011-02-09|argentina": {
+      "id": "WYxS5Dwq_IA",
+      "videoUrl": "https://www.youtube.com/watch?v=WYxS5Dwq_IA",
+      "title": "Cristiano Ronaldo vs. Argentina 2011 Goals and Highlights",
+      "publisher": "Ak Productions",
+      "kind": "match",
+      "score": 107
+    },
+    "2026-02-14|al fateh sc": {
+      "id": "IOmKH-2uLVw",
+      "videoUrl": "https://www.youtube.com/watch?v=IOmKH-2uLVw",
+      "title": "Ronaldo is Back , Goal Number 962 | Al Nassr vs Al Fateh 2026",
+      "publisher": "Reason",
+      "kind": "clip",
+      "score": 107
+    },
+    "2012-02-21|cska moscow": {
+      "id": "cOQxocflGVA",
+      "videoUrl": "https://www.youtube.com/watch?v=cOQxocflGVA",
+      "title": "Cristiano Ronaldo Vs CSKA Moscow Away HD 720p 21022012",
+      "publisher": "Spor Tv",
+      "kind": "match",
+      "score": 130
+    },
+    "2015-02-18|fc schalke 04": {
+      "id": "RymYnagf3kA",
+      "videoUrl": "https://www.youtube.com/watch?v=RymYnagf3kA",
+      "title": "Goal Cristiano Ronaldo 1 1 Real Madrid vs Schalke04 2015",
+      "publisher": "Spanish Primera",
+      "kind": "clip",
+      "score": 107
+    },
+    "2016-02-17|as roma": {
+      "id": "9AqgATjQBNs",
+      "videoUrl": "https://www.youtube.com/watch?v=9AqgATjQBNs",
+      "title": "Best goal C Ronaldo Champions League 2016 Against Roma",
+      "publisher": "Ibrahim Sn",
+      "kind": "clip",
+      "score": 107
+    },
+    "2026-02-21|al hazem sc": {
+      "id": "p1nxxiV6xtg",
+      "videoUrl": "https://www.youtube.com/watch?v=p1nxxiV6xtg",
+      "title": "Nassr vs Al Hazem 4-2 Highlights & All Goals 2026 | Cristiano Ronaldo Epic Performance #youtube ",
+      "publisher": "CR7X GAMING ",
+      "kind": "match",
+      "score": 101
+    },
+    "2026-02-25|al najma sc": {
+      "id": "dvMGvJIAxhw",
+      "videoUrl": "https://www.youtube.com/watch?v=dvMGvJIAxhw",
+      "title": "Cristiano Ronaldo 2 goals vs Al Najma | 03/04/2026",
+      "publisher": "Football Highlights ",
+      "kind": "clip",
+      "score": 107
+    },
+    "2014-02-26|fc schalke 04": {
+      "id": "5g7U1YjSAiU",
+      "videoUrl": "https://www.youtube.com/watch?v=5g7U1YjSAiU",
+      "title": "Cristiano Ronaldo Vs Schalke 04 Home HD 1080i (18/03/2014) ",
+      "publisher": "Cristiano cr7x UEFA Comps - Alfayas Bin Abdulla",
+      "kind": "match",
+      "score": 117
+    },
+    "2018-02-24|deportivo alaves": {
+      "id": "lN9VFFEySb0",
+      "videoUrl": "https://www.youtube.com/watch?v=lN9VFFEySb0",
+      "title": "Cristiano Ronaldo Vs Deportivo Alaves Home (24-02-2018)",
+      "publisher": "rjegcuewghguiwewui",
+      "kind": "match",
+      "score": 130
+    },
+    "2013-02-13|manchester united": {
+      "id": "U3LDlLli9ek",
+      "videoUrl": "https://www.youtube.com/watch?v=U3LDlLli9ek",
+      "title": "Cristiano Ronaldo vs  Manchester United Coming Home 2013",
+      "publisher": "Fredrik sundalskleiv",
+      "kind": "match",
+      "score": 95
+    },
+    "2007-02-24|fulham fc": {
+      "id": "JC90NBGC_bA",
+      "videoUrl": "https://www.youtube.com/watch?v=JC90NBGC_bA",
+      "title": "Cristiano Ronaldo: All The Goals 1️⃣4️⃣5️⃣🇵🇹",
+      "publisher": "Manchester United",
+      "kind": "compilation",
+      "fallbackKey": "Manchester United"
+    },
+    "2017-03-01|ud las palmas": {
+      "id": "aeapZzsujqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aeapZzsujqc",
+      "title": "CRISTIANO RONALDO: ALL 451 GOALS FOR REAL MADRID (2009-2018)",
+      "publisher": "Real Madrid",
+      "kind": "compilation",
+      "fallbackKey": "Real Madrid"
+    },
+    "2025-02-25|al wehda fc": {
+      "id": "7luPd6Grrmk",
+      "videoUrl": "https://www.youtube.com/watch?v=7luPd6Grrmk",
+      "title": "Cristiano Ronaldo 30 Crazy Goals with Al-Nassr FC",
+      "publisher": "rom7ooo",
+      "kind": "compilation",
+      "fallbackKey": "Al Nassr 2025"
+    },
+    "2006-03-01|saudi arabia": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2014-03-02|atletico de madrid": {
+      "id": "aeapZzsujqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aeapZzsujqc",
+      "title": "CRISTIANO RONALDO: ALL 451 GOALS FOR REAL MADRID (2009-2018)",
+      "publisher": "Real Madrid",
+      "kind": "compilation",
+      "fallbackKey": "Real Madrid"
+    },
+    "2008-03-04|olympique lyon": {
+      "id": "JC90NBGC_bA",
+      "videoUrl": "https://www.youtube.com/watch?v=JC90NBGC_bA",
+      "title": "Cristiano Ronaldo: All The Goals 1️⃣4️⃣5️⃣🇵🇹",
+      "publisher": "Manchester United",
+      "kind": "compilation",
+      "fallbackKey": "Manchester United"
+    },
+    "2013-03-05|manchester united": {
+      "id": "LVDMiG_7EHA",
+      "videoUrl": "https://www.youtube.com/watch?v=LVDMiG_7EHA",
+      "title": "Cristiano Ronaldo's All 140 UEFA Champions League Goals | English Commentary |",
+      "publisher": "CR7 STUDIO HD",
+      "kind": "compilation",
+      "fallbackKey": "Champions League"
+    },
+    "2010-03-10|olympique lyon": {
+      "id": "IjwpkcKfN8A",
+      "videoUrl": "https://www.youtube.com/watch?v=IjwpkcKfN8A",
+      "title": "Cristiano Ronaldo Vs Lyon Home HD 1080i (10/03/2010) By Cristiano cr7x",
+      "publisher": "Cristiano cr7x UEFA Comps - Alfayas Bin Abdulla",
+      "kind": "match",
+      "score": 117
+    },
+    "2012-03-04|rcd espanyol barcelona": {
+      "id": "aeapZzsujqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aeapZzsujqc",
+      "title": "CRISTIANO RONALDO: ALL 451 GOALS FOR REAL MADRID (2009-2018)",
+      "publisher": "Real Madrid",
+      "kind": "compilation",
+      "fallbackKey": "Real Madrid"
+    },
+    "2025-03-10|esteghlal fc": {
+      "id": "nBZh5QetkCo",
+      "videoUrl": "https://www.youtube.com/watch?v=nBZh5QetkCo",
+      "title": "Ronaldo scores a hat-trick against Esteghlal, Al-Nassr vs Esteghlal 6-2, all goals 2025",
+      "publisher": "Sports US",
+      "kind": "match",
+      "score": 101
+    },
+    "2016-03-05|celta de vigo": {
+      "id": "aeapZzsujqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aeapZzsujqc",
+      "title": "CRISTIANO RONALDO: ALL 451 GOALS FOR REAL MADRID (2009-2018)",
+      "publisher": "Real Madrid",
+      "kind": "compilation",
+      "fallbackKey": "Real Madrid"
+    },
+    "2014-03-05|cameroon": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2025-03-07|al shabab fc": {
+      "id": "7luPd6Grrmk",
+      "videoUrl": "https://www.youtube.com/watch?v=7luPd6Grrmk",
+      "title": "Cristiano Ronaldo 30 Crazy Goals with Al-Nassr FC",
+      "publisher": "rom7ooo",
+      "kind": "compilation",
+      "fallbackKey": "Al Nassr 2025"
+    },
+    "2016-03-08|as roma": {
+      "id": "LVDMiG_7EHA",
+      "videoUrl": "https://www.youtube.com/watch?v=LVDMiG_7EHA",
+      "title": "Cristiano Ronaldo's All 140 UEFA Champions League Goals | English Commentary |",
+      "publisher": "CR7 STUDIO HD",
+      "kind": "compilation",
+      "fallbackKey": "Champions League"
+    },
+    "2013-03-10|celta de vigo": {
+      "id": "aeapZzsujqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aeapZzsujqc",
+      "title": "CRISTIANO RONALDO: ALL 451 GOALS FOR REAL MADRID (2009-2018)",
+      "publisher": "Real Madrid",
+      "kind": "compilation",
+      "fallbackKey": "Real Madrid"
+    },
+    "2015-03-10|fc schalke 04": {
+      "id": "LVDMiG_7EHA",
+      "videoUrl": "https://www.youtube.com/watch?v=LVDMiG_7EHA",
+      "title": "Cristiano Ronaldo's All 140 UEFA Champions League Goals | English Commentary |",
+      "publisher": "CR7 STUDIO HD",
+      "kind": "compilation",
+      "fallbackKey": "Champions League"
+    },
+    "2009-03-11|fc internazionale": {
+      "id": "JC90NBGC_bA",
+      "videoUrl": "https://www.youtube.com/watch?v=JC90NBGC_bA",
+      "title": "Cristiano Ronaldo: All The Goals 1️⃣4️⃣5️⃣🇵🇹",
+      "publisher": "Manchester United",
+      "kind": "compilation",
+      "fallbackKey": "Manchester United"
+    },
+    "2019-03-12|atletico de madrid": {
+      "id": "wHMvbG3Ox7w",
+      "videoUrl": "https://www.youtube.com/watch?v=wHMvbG3Ox7w",
+      "title": "CRISTIANO RONALDO SCORES 100TH JUVENTUS GOAL! | ALL 100 GOALS | #CR100 🔥⚽️",
+      "publisher": "Juventus",
+      "kind": "compilation",
+      "fallbackKey": "Juventus"
+    },
+    "2010-03-14|real valladolid cf": {
+      "id": "aeapZzsujqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aeapZzsujqc",
+      "title": "CRISTIANO RONALDO: ALL 451 GOALS FOR REAL MADRID (2009-2018)",
+      "publisher": "Real Madrid",
+      "kind": "compilation",
+      "fallbackKey": "Real Madrid"
+    },
+    "2012-03-14|cska moscow": {
+      "id": "LVDMiG_7EHA",
+      "videoUrl": "https://www.youtube.com/watch?v=LVDMiG_7EHA",
+      "title": "Cristiano Ronaldo's All 140 UEFA Champions League Goals | English Commentary |",
+      "publisher": "CR7 STUDIO HD",
+      "kind": "compilation",
+      "fallbackKey": "Champions League"
+    },
+    "2025-03-14|al kholood club": {
+      "id": "7luPd6Grrmk",
+      "videoUrl": "https://www.youtube.com/watch?v=7luPd6Grrmk",
+      "title": "Cristiano Ronaldo 30 Crazy Goals with Al-Nassr FC",
+      "publisher": "rom7ooo",
+      "kind": "compilation",
+      "fallbackKey": "Al Nassr 2025"
+    },
+    "2013-03-16|rcd mallorca": {
+      "id": "aeapZzsujqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aeapZzsujqc",
+      "title": "CRISTIANO RONALDO: ALL 451 GOALS FOR REAL MADRID (2009-2018)",
+      "publisher": "Real Madrid",
+      "kind": "compilation",
+      "fallbackKey": "Real Madrid"
+    },
+    "2018-03-23|egypt": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2014-03-18|fc schalke 04": {
+      "id": "LVDMiG_7EHA",
+      "videoUrl": "https://www.youtube.com/watch?v=LVDMiG_7EHA",
+      "title": "Cristiano Ronaldo's All 140 UEFA Champions League Goals | English Commentary |",
+      "publisher": "CR7 STUDIO HD",
+      "kind": "compilation",
+      "fallbackKey": "Champions League"
+    },
+    "2023-03-23|liechtenstein": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2025-03-23|denmark": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2007-03-24|belgium": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2017-03-25|hungary": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2023-03-26|luxembourg": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2017-03-28|sweden": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2016-03-29|belgium": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2013-03-30|real zaragoza": {
+      "id": "aeapZzsujqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aeapZzsujqc",
+      "title": "CRISTIANO RONALDO: ALL 451 GOALS FOR REAL MADRID (2009-2018)",
+      "publisher": "Real Madrid",
+      "kind": "compilation",
+      "fallbackKey": "Real Madrid"
+    },
+    "2021-03-30|luxembourg": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2012-03-31|ca osasuna": {
+      "id": "aeapZzsujqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aeapZzsujqc",
+      "title": "CRISTIANO RONALDO: ALL 451 GOALS FOR REAL MADRID (2009-2018)",
+      "publisher": "Real Madrid",
+      "kind": "compilation",
+      "fallbackKey": "Real Madrid"
+    },
+    "2014-04-02|borussia dortmund": {
+      "id": "LVDMiG_7EHA",
+      "videoUrl": "https://www.youtube.com/watch?v=LVDMiG_7EHA",
+      "title": "Cristiano Ronaldo's All 140 UEFA Champions League Goals | English Commentary |",
+      "publisher": "CR7 STUDIO HD",
+      "kind": "compilation",
+      "fallbackKey": "Champions League"
+    },
+    "2008-04-01|as roma": {
+      "id": "JC90NBGC_bA",
+      "videoUrl": "https://www.youtube.com/watch?v=JC90NBGC_bA",
+      "title": "Cristiano Ronaldo: All The Goals 1️⃣4️⃣5️⃣🇵🇹",
+      "publisher": "Manchester United",
+      "kind": "compilation",
+      "fallbackKey": "Manchester United"
+    },
+    "2013-04-03|galatasaray": {
+      "id": "LVDMiG_7EHA",
+      "videoUrl": "https://www.youtube.com/watch?v=LVDMiG_7EHA",
+      "title": "Cristiano Ronaldo's All 140 UEFA Champions League Goals | English Commentary |",
+      "publisher": "CR7 STUDIO HD",
+      "kind": "compilation",
+      "fallbackKey": "Champions League"
+    },
+    "2026-04-03|al najma sc": {
+      "id": "qUFAYud9Q1A",
+      "videoUrl": "https://www.youtube.com/watch?v=qUFAYud9Q1A",
+      "title": "Cristiano Ronaldo 🤯🔥 | All Goals in 2025/26 | Roshn Saudi League",
+      "publisher": "الدوري السعودي للمحترفين - Saudi Pro League",
+      "kind": "compilation",
+      "fallbackKey": "Al Nassr 2026"
+    },
+    "2012-04-04|apoel nicosia": {
+      "id": "LVDMiG_7EHA",
+      "videoUrl": "https://www.youtube.com/watch?v=LVDMiG_7EHA",
+      "title": "Cristiano Ronaldo's All 140 UEFA Champions League Goals | English Commentary |",
+      "publisher": "CR7 STUDIO HD",
+      "kind": "compilation",
+      "fallbackKey": "Champions League"
+    },
+    "2025-04-04|al hilal sfc": {
+      "id": "7luPd6Grrmk",
+      "videoUrl": "https://www.youtube.com/watch?v=7luPd6Grrmk",
+      "title": "Cristiano Ronaldo 30 Crazy Goals with Al-Nassr FC",
+      "publisher": "rom7ooo",
+      "kind": "compilation",
+      "fallbackKey": "Al Nassr 2025"
+    },
+    "2011-04-05|tottenham hotspur": {
+      "id": "LVDMiG_7EHA",
+      "videoUrl": "https://www.youtube.com/watch?v=LVDMiG_7EHA",
+      "title": "Cristiano Ronaldo's All 140 UEFA Champions League Goals | English Commentary |",
+      "publisher": "CR7 STUDIO HD",
+      "kind": "compilation",
+      "fallbackKey": "Champions League"
+    },
+    "2021-04-07|ssc napoli": {
+      "id": "wHMvbG3Ox7w",
+      "videoUrl": "https://www.youtube.com/watch?v=wHMvbG3Ox7w",
+      "title": "CRISTIANO RONALDO SCORES 100TH JUVENTUS GOAL! | ALL 100 GOALS | #CR100 🔥⚽️",
+      "publisher": "Juventus",
+      "kind": "compilation",
+      "fallbackKey": "Juventus"
+    },
+    "2018-04-08|atletico de madrid": {
+      "id": "aeapZzsujqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aeapZzsujqc",
+      "title": "CRISTIANO RONALDO: ALL 451 GOALS FOR REAL MADRID (2009-2018)",
+      "publisher": "Real Madrid",
+      "kind": "compilation",
+      "fallbackKey": "Real Madrid"
+    },
+    "2013-04-09|galatasaray": {
+      "id": "LVDMiG_7EHA",
+      "videoUrl": "https://www.youtube.com/watch?v=LVDMiG_7EHA",
+      "title": "Cristiano Ronaldo's All 140 UEFA Champions League Goals | English Commentary |",
+      "publisher": "CR7 STUDIO HD",
+      "kind": "compilation",
+      "fallbackKey": "Champions League"
+    },
+    "2007-04-10|as roma": {
+      "id": "JC90NBGC_bA",
+      "videoUrl": "https://www.youtube.com/watch?v=JC90NBGC_bA",
+      "title": "Cristiano Ronaldo: All The Goals 1️⃣4️⃣5️⃣🇵🇹",
+      "publisher": "Manchester United",
+      "kind": "compilation",
+      "fallbackKey": "Manchester United"
+    },
+    "2012-04-11|atletico de madrid": {
+      "id": "aeapZzsujqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aeapZzsujqc",
+      "title": "CRISTIANO RONALDO: ALL 451 GOALS FOR REAL MADRID (2009-2018)",
+      "publisher": "Real Madrid",
+      "kind": "compilation",
+      "fallbackKey": "Real Madrid"
+    },
+    "2007-04-24|ac milan": {
+      "id": "H86qsKXVcNs",
+      "videoUrl": "https://www.youtube.com/watch?v=H86qsKXVcNs",
+      "title": "Cristiano Ronaldo skills vs AC Milan UCL Semi Final 2007",
+      "publisher": "cristianoronaldoskills",
+      "kind": "clip",
+      "score": 95
+    },
+    "2026-04-11|al okhdood club": {
+      "id": "qUFAYud9Q1A",
+      "videoUrl": "https://www.youtube.com/watch?v=qUFAYud9Q1A",
+      "title": "Cristiano Ronaldo 🤯🔥 | All Goals in 2025/26 | Roshn Saudi League",
+      "publisher": "الدوري السعودي للمحترفين - Saudi Pro League",
+      "kind": "compilation",
+      "fallbackKey": "Al Nassr 2026"
+    },
+    "2016-04-12|vfl wolfsburg": {
+      "id": "LVDMiG_7EHA",
+      "videoUrl": "https://www.youtube.com/watch?v=LVDMiG_7EHA",
+      "title": "Cristiano Ronaldo's All 140 UEFA Champions League Goals | English Commentary |",
+      "publisher": "CR7 STUDIO HD",
+      "kind": "compilation",
+      "fallbackKey": "Champions League"
+    },
+    "2011-04-13|tottenham hotspur": {
+      "id": "LVDMiG_7EHA",
+      "videoUrl": "https://www.youtube.com/watch?v=LVDMiG_7EHA",
+      "title": "Cristiano Ronaldo's All 140 UEFA Champions League Goals | English Commentary |",
+      "publisher": "CR7 STUDIO HD",
+      "kind": "compilation",
+      "fallbackKey": "Champions League"
+    },
+    "2012-04-14|sporting gija n": {
+      "id": "aeapZzsujqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aeapZzsujqc",
+      "title": "CRISTIANO RONALDO: ALL 451 GOALS FOR REAL MADRID (2009-2018)",
+      "publisher": "Real Madrid",
+      "kind": "compilation",
+      "fallbackKey": "Real Madrid"
+    },
+    "2013-04-24|borussia dortmund": {
+      "id": "wNzfl-AvNRo",
+      "videoUrl": "https://www.youtube.com/watch?v=wNzfl-AvNRo",
+      "title": "HIGHLIGHTS | Real Madrid 3-0 Borussia Dortmund | Champions League 2013/2014",
+      "publisher": "Real Madrid",
+      "kind": "clip",
+      "score": 99
+    },
+    "2014-04-26|ca osasuna": {
+      "id": "oWoqIzzzJR8",
+      "videoUrl": "https://www.youtube.com/watch?v=oWoqIzzzJR8",
+      "title": "Cristiano Ronaldo's stunning brace against Osasuna in 2014",
+      "publisher": "Real Madrid",
+      "kind": "clip",
+      "score": 129
+    },
+    "2012-04-25|bayern munich": {
+      "id": "yOomuShH3fk",
+      "videoUrl": "https://www.youtube.com/watch?v=yOomuShH3fk",
+      "title": "Real Madrid C.F Vs. Bayern Munich Ronaldo Penalty Miss! 24/4/2012",
+      "publisher": "HecticHighlights",
+      "kind": "clip",
+      "score": 132
+    },
+    "2010-05-02|ca osasuna": {
+      "id": "zIK3bmjmxe8",
+      "videoUrl": "https://www.youtube.com/watch?v=zIK3bmjmxe8",
+      "title": "Cristiano Ronaldo Was A BEAST Against Osasuna In 2010 (CRAZY Solo Goal)",
+      "publisher": "CrixRonnieOfficial",
+      "kind": "match",
+      "score": 101
+    },
+    "2017-05-02|atletico de madrid": {
+      "id": "hA_RAfIDuDU",
+      "videoUrl": "https://www.youtube.com/watch?v=hA_RAfIDuDU",
+      "title": "Cristiano Ronaldo, Real Madrid vs Atletico Madrid (2017) Champions League classic displays",
+      "publisher": "TNT Sports Football",
+      "kind": "match",
+      "score": 117
+    },
+    "2009-04-15|fc porto": {
+      "id": "JC90NBGC_bA",
+      "videoUrl": "https://www.youtube.com/watch?v=JC90NBGC_bA",
+      "title": "Cristiano Ronaldo: All The Goals 1️⃣4️⃣5️⃣🇵🇹",
+      "publisher": "Manchester United",
+      "kind": "compilation",
+      "fallbackKey": "Manchester United"
+    },
+    "2010-04-15|ud almeria": {
+      "id": "aeapZzsujqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aeapZzsujqc",
+      "title": "CRISTIANO RONALDO: ALL 451 GOALS FOR REAL MADRID (2009-2018)",
+      "publisher": "Real Madrid",
+      "kind": "compilation",
+      "fallbackKey": "Real Madrid"
+    },
+    "2007-05-05|manchester city": {
+      "id": "3wpiXxVrUIk",
+      "videoUrl": "https://www.youtube.com/watch?v=3wpiXxVrUIk",
+      "title": "Cristiano Ronaldo vs Manchester City (Premier League) Home 2007-2008",
+      "publisher": "CR7comps-Old comps",
+      "kind": "match",
+      "score": 95
+    },
+    "2015-05-05|juventus fc": {
+      "id": "IpWgmDlCsQI",
+      "videoUrl": "https://www.youtube.com/watch?v=IpWgmDlCsQI",
+      "title": "Cristiano Ronaldo Vs Juventus Away HD 1080i (05/05/2015)",
+      "publisher": "Cristiano cr7x UEFA Comps - Alfayas Bin Abdulla",
+      "kind": "match",
+      "score": 117
+    },
+    "2009-05-05|arsenal fc": {
+      "id": "imCMkq7_J8U",
+      "videoUrl": "https://www.youtube.com/watch?v=imCMkq7_J8U",
+      "title": "Cristiano Ronaldo Free Kick Vs Arsenal 2009 (4k 60FPS) (FREE CLIP)",
+      "publisher": "Rankify",
+      "kind": "clip",
+      "score": 107
+    },
+    "2014-04-29|bayern munich": {
+      "id": "57nlDquyD5E",
+      "videoUrl": "https://www.youtube.com/watch?v=57nlDquyD5E",
+      "title": "Cristiano Ronaldo vs Bayern Munich Home HD 1080i 23 04 2014 by CR7 Crazy",
+      "publisher": "CR7 Crazy",
+      "kind": "match",
+      "score": 130
+    },
+    "2025-04-26|yokohama f marinos": {
+      "id": "7luPd6Grrmk",
+      "videoUrl": "https://www.youtube.com/watch?v=7luPd6Grrmk",
+      "title": "Cristiano Ronaldo 30 Crazy Goals with Al-Nassr FC",
+      "publisher": "rom7ooo",
+      "kind": "compilation",
+      "fallbackKey": "Al Nassr 2025"
+    },
+    "2019-04-27|inter milan": {
+      "id": "h0R0gPEmSOc",
+      "videoUrl": "https://www.youtube.com/watch?v=h0R0gPEmSOc",
+      "title": "FOCUS ON: CRISTIANO RONALDO SCORES 600TH CLUB GOAL VS. INTER MILAN",
+      "publisher": "Juventus",
+      "kind": "clip",
+      "score": 144
+    },
+    "2015-05-13|juventus fc": {
+      "id": "DEeNqvacBfA",
+      "videoUrl": "https://www.youtube.com/watch?v=DEeNqvacBfA",
+      "title": "HIGHLIGHTS: Real Madrid vs Juventus 1-1 | UEFA Champions League | 13.05.2015",
+      "publisher": "Juventus",
+      "kind": "clip",
+      "score": 99
+    },
+    "2013-05-04|real valladolid cf": {
+      "id": "Xzg8zbmC6YM",
+      "videoUrl": "https://www.youtube.com/watch?v=Xzg8zbmC6YM",
+      "title": "Cristiano Ronaldo Goal vs Valladolid (Real Madrid 4-3 Valladolid) 4.5.2013 HD",
+      "publisher": "CR7RonaldoHDTV",
+      "kind": "clip",
+      "score": 107
+    },
+    "2026-04-29|al ahli sfc": {
+      "id": "qUFAYud9Q1A",
+      "videoUrl": "https://www.youtube.com/watch?v=qUFAYud9Q1A",
+      "title": "Cristiano Ronaldo 🤯🔥 | All Goals in 2025/26 | Roshn Saudi League",
+      "publisher": "الدوري السعودي للمحترفين - Saudi Pro League",
+      "kind": "compilation",
+      "fallbackKey": "Al Nassr 2026"
+    },
+    "2010-05-05|rcd mallorca": {
+      "id": "aeapZzsujqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aeapZzsujqc",
+      "title": "CRISTIANO RONALDO: ALL 451 GOALS FOR REAL MADRID (2009-2018)",
+      "publisher": "Real Madrid",
+      "kind": "compilation",
+      "fallbackKey": "Real Madrid"
+    },
+    "2026-05-07|al shabab fc": {
+      "id": "qUFAYud9Q1A",
+      "videoUrl": "https://www.youtube.com/watch?v=qUFAYud9Q1A",
+      "title": "Cristiano Ronaldo 🤯🔥 | All Goals in 2025/26 | Roshn Saudi League",
+      "publisher": "الدوري السعودي للمحترفين - Saudi Pro League",
+      "kind": "compilation",
+      "fallbackKey": "Al Nassr 2026"
+    },
+    "2012-05-13|rcd mallorca": {
+      "id": "aeapZzsujqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aeapZzsujqc",
+      "title": "CRISTIANO RONALDO: ALL 451 GOALS FOR REAL MADRID (2009-2018)",
+      "publisher": "Real Madrid",
+      "kind": "compilation",
+      "fallbackKey": "Real Madrid"
+    },
+    "2009-05-10|manchester city": {
+      "id": "BL7LPIb3YGw",
+      "videoUrl": "https://www.youtube.com/watch?v=BL7LPIb3YGw",
+      "title": "Cristiano Ronaldo Vs Manchester City ● Manchester United ● 2008-2009 ● 1080i HD",
+      "publisher": "StefanoBolis96",
+      "kind": "match",
+      "score": 95
+    },
+    "2016-05-14|deportivo de la corua a": {
+      "id": "aeapZzsujqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aeapZzsujqc",
+      "title": "CRISTIANO RONALDO: ALL 451 GOALS FOR REAL MADRID (2009-2018)",
+      "publisher": "Real Madrid",
+      "kind": "compilation",
+      "fallbackKey": "Real Madrid"
+    },
+    "2013-05-17|atletico de madrid": {
+      "id": "aeapZzsujqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aeapZzsujqc",
+      "title": "CRISTIANO RONALDO: ALL 451 GOALS FOR REAL MADRID (2009-2018)",
+      "publisher": "Real Madrid",
+      "kind": "compilation",
+      "fallbackKey": "Real Madrid"
+    },
+    "2021-05-15|inter milan": {
+      "id": "wHMvbG3Ox7w",
+      "videoUrl": "https://www.youtube.com/watch?v=wHMvbG3Ox7w",
+      "title": "CRISTIANO RONALDO SCORES 100TH JUVENTUS GOAL! | ALL 100 GOALS | #CR100 🔥⚽️",
+      "publisher": "Juventus",
+      "kind": "compilation",
+      "fallbackKey": "Juventus"
+    },
+    "2015-05-17|rcd espanyol barcelona": {
+      "id": "aeapZzsujqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aeapZzsujqc",
+      "title": "CRISTIANO RONALDO: ALL 451 GOALS FOR REAL MADRID (2009-2018)",
+      "publisher": "Real Madrid",
+      "kind": "compilation",
+      "fallbackKey": "Real Madrid"
+    },
+    "2017-05-17|celta de vigo": {
+      "id": "aeapZzsujqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aeapZzsujqc",
+      "title": "CRISTIANO RONALDO: ALL 451 GOALS FOR REAL MADRID (2009-2018)",
+      "publisher": "Real Madrid",
+      "kind": "compilation",
+      "fallbackKey": "Real Madrid"
+    },
+    "2008-05-21|chelsea fc": {
+      "id": "JC90NBGC_bA",
+      "videoUrl": "https://www.youtube.com/watch?v=JC90NBGC_bA",
+      "title": "Cristiano Ronaldo: All The Goals 1️⃣4️⃣5️⃣🇵🇹",
+      "publisher": "Manchester United",
+      "kind": "compilation",
+      "fallbackKey": "Manchester United"
+    },
+    "2025-05-21|al khaleej fc": {
+      "id": "7luPd6Grrmk",
+      "videoUrl": "https://www.youtube.com/watch?v=7luPd6Grrmk",
+      "title": "Cristiano Ronaldo 30 Crazy Goals with Al-Nassr FC",
+      "publisher": "rom7ooo",
+      "kind": "compilation",
+      "fallbackKey": "Al Nassr 2025"
+    },
+    "2011-05-21|ud almeria": {
+      "id": "aeapZzsujqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aeapZzsujqc",
+      "title": "CRISTIANO RONALDO: ALL 451 GOALS FOR REAL MADRID (2009-2018)",
+      "publisher": "Real Madrid",
+      "kind": "compilation",
+      "fallbackKey": "Real Madrid"
+    },
+    "2025-05-26|al fateh sc": {
+      "id": "7luPd6Grrmk",
+      "videoUrl": "https://www.youtube.com/watch?v=7luPd6Grrmk",
+      "title": "Cristiano Ronaldo 30 Crazy Goals with Al-Nassr FC",
+      "publisher": "rom7ooo",
+      "kind": "compilation",
+      "fallbackKey": "Al Nassr 2025"
+    },
+    "2026-05-21|damac fc": {
+      "id": "qUFAYud9Q1A",
+      "videoUrl": "https://www.youtube.com/watch?v=qUFAYud9Q1A",
+      "title": "Cristiano Ronaldo 🤯🔥 | All Goals in 2025/26 | Roshn Saudi League",
+      "publisher": "الدوري السعودي للمحترفين - Saudi Pro League",
+      "kind": "compilation",
+      "fallbackKey": "Al Nassr 2026"
+    },
+    "2014-05-24|atletico de madrid": {
+      "id": "LVDMiG_7EHA",
+      "videoUrl": "https://www.youtube.com/watch?v=LVDMiG_7EHA",
+      "title": "Cristiano Ronaldo's All 140 UEFA Champions League Goals | English Commentary |",
+      "publisher": "CR7 STUDIO HD",
+      "kind": "compilation",
+      "fallbackKey": "Champions League"
+    },
+    "2005-06-04|slovakia": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2025-06-04|germany": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2019-06-05|switzerland": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2022-06-05|switzerland": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2024-06-11|ireland": {
+      "id": "7VcorFUdNCw",
+      "videoUrl": "https://www.youtube.com/watch?v=7VcorFUdNCw",
+      "title": "CRISTIANO RONALDO VS IRELAND 2024 ● RARE CLIPS ● SCENEPACK ● 4K 60FPS (With AE CC and TOPAZ)",
+      "publisher": "KB15Shorts™",
+      "kind": "clip",
+      "score": 95
+    },
+    "2005-06-08|estonia": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2016-06-08|estonia": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2017-06-09|latvia": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2025-06-08|spain": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2021-06-09|israel": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2004-06-12|greece": {
+      "id": "lwa3ibeE_jo",
+      "videoUrl": "https://www.youtube.com/watch?v=lwa3ibeE_jo",
+      "title": "Euro 2004: Cristiano Ronaldo goal against Greece (1-2)",
+      "publisher": "Real Madrid Videos",
+      "kind": "clip",
+      "score": 129
+    },
+    "2013-06-10|croatia": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2021-06-19|germany": {
+      "id": "_-fhA5FBzbA",
+      "videoUrl": "https://www.youtube.com/watch?v=_-fhA5FBzbA",
+      "title": "Cristiano Ronaldo vs Germany (EURO 2020) HD 1080i (19/06/2021) by kurosawajin4869",
+      "publisher": "kurosawajin4869",
+      "kind": "match",
+      "score": 95
+    },
+    "2008-06-11|czech republic": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2012-06-17|netherlands": {
+      "id": "uf5PgBACRy4",
+      "videoUrl": "https://www.youtube.com/watch?v=uf5PgBACRy4",
+      "title": "ronaldo vs netherlands || euro 2012",
+      "publisher": "pastvn",
+      "kind": "clip",
+      "score": 95
+    },
+    "2015-06-13|armenia": {
+      "id": "s4k_8d3z9GM",
+      "videoUrl": "https://www.youtube.com/watch?v=s4k_8d3z9GM",
+      "title": "Cristiano Ronaldo Vs Armenia (Away) 2015 HD 720p",
+      "publisher": "RGcompsHD",
+      "kind": "match",
+      "score": 95
+    },
+    "2006-06-17|iran": {
+      "id": "EwW-MMBG-g4",
+      "videoUrl": "https://www.youtube.com/watch?v=EwW-MMBG-g4",
+      "title": "Cristiano Ronaldo's 1st World Cup goal comes in group stage | June 17, 2006 | Portugal vs. Iran",
+      "publisher": "Milestone Highlights",
+      "kind": "clip",
+      "score": 107
+    },
+    "2016-06-22|hungary": {
+      "id": "kmt3R1UP7qo",
+      "videoUrl": "https://www.youtube.com/watch?v=kmt3R1UP7qo",
+      "title": "Ronaldo Incredible Backheel goal vs Hungary (Euro 2016) HD",
+      "publisher": "Well Fit Highlights MOI",
+      "kind": "clip",
+      "score": 107
+    },
+    "2021-06-15|hungary": {
+      "id": "sSs38S54XnM",
+      "videoUrl": "https://www.youtube.com/watch?v=sSs38S54XnM",
+      "title": "Cristiano Ronaldo vs Hungary (15 | 06 | 2021) Away 1080i",
+      "publisher": "AT COMPS",
+      "kind": "match",
+      "score": 95
+    },
+    "2017-06-24|new zealand": {
+      "id": "SLkTWSVJ6OU",
+      "videoUrl": "https://www.youtube.com/watch?v=SLkTWSVJ6OU",
+      "title": "Ronaldo penalty goal vs new zealand in confederation cup 2017",
+      "publisher": "CLASSY FUTBALL",
+      "kind": "clip",
+      "score": 142
+    },
+    "2018-06-15|spain": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2018-06-20|morocco": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2023-06-20|iceland": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2010-06-21|town north korea": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2012-06-21|czech republic": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2017-06-21|russia": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2021-06-23|france": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2014-06-26|ghana": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2004-06-30|netherlands": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2014-08-12|sevilla fc": {
+      "id": "BV550PGajH8",
+      "videoUrl": "https://www.youtube.com/watch?v=BV550PGajH8",
+      "title": "🔥 UEFA Super Cup 2014 | Real Madrid 2-0 Sevilla | 2 Cristiano goals!",
+      "publisher": "Real Madrid",
+      "kind": "clip",
+      "score": 129
+    },
+    "2005-08-09|debreceni vsc": {
+      "id": "-1r87B8CuNE",
+      "videoUrl": "https://www.youtube.com/watch?v=-1r87B8CuNE",
+      "title": "Cristiano Ronaldo vs Debreceni 09/08/2005",
+      "publisher": "Fb_clips05",
+      "kind": "match",
+      "score": 95
+    },
+    "2013-08-14|netherlands": {
+      "id": "Yl3ZkeurcRg",
+      "videoUrl": "https://www.youtube.com/watch?v=Yl3ZkeurcRg",
+      "title": "Cristiano Ronaldo Vs Netherlands Home (14/08/2013)",
+      "publisher": "Anass Teaser",
+      "kind": "match",
+      "score": 95
+    },
+    "2006-08-20|fulham fc": {
+      "id": "JivQ2w1J38k",
+      "videoUrl": "https://www.youtube.com/watch?v=JivQ2w1J38k",
+      "title": "Cristiano Ronaldo Best Free Kick vs Fulham 2006 | The ball moved twice",
+      "publisher": "R.Madrid TV",
+      "kind": "clip",
+      "score": 107
+    },
+    "2025-08-23|al ahli sfc": {
+      "id": "QsBZnW9XjiA",
+      "videoUrl": "https://www.youtube.com/watch?v=QsBZnW9XjiA",
+      "title": "Cristiano Ronaldo GOAL vs Al-Ahli | All Goals & HIGHLIGHTS | FINAL 2025 👑❤️",
+      "publisher": "knarty",
+      "kind": "match",
+      "score": 107
+    },
+    "2020-08-07|olympique lyon": {
+      "id": "_1PDXOpArAg",
+      "videoUrl": "https://www.youtube.com/watch?v=_1PDXOpArAg",
+      "title": "Juventus Vs Lyon | Ronaldo Did Everything he can | Match (7/08/2020)",
+      "publisher": "Jarviz Since 2016",
+      "kind": "match",
+      "score": 95
+    },
+    "2014-08-25|ca rdoba cf": {
+      "id": "KNPtqVym6UA",
+      "videoUrl": "https://www.youtube.com/watch?v=KNPtqVym6UA",
+      "title": "Cristiano Ronaldo Goal Real Madrid vs Cordoba 2-0 HD 2014",
+      "publisher": "Real Madrid",
+      "kind": "clip",
+      "score": 129
+    },
+    "2016-07-06|wales": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2020-07-26|uc sampdoria": {
+      "id": "wHMvbG3Ox7w",
+      "videoUrl": "https://www.youtube.com/watch?v=wHMvbG3Ox7w",
+      "title": "CRISTIANO RONALDO SCORES 100TH JUVENTUS GOAL! | ALL 100 GOALS | #CR100 🔥⚽️",
+      "publisher": "Juventus",
+      "kind": "compilation",
+      "fallbackKey": "Juventus"
+    },
+    "2011-08-10|luxembourg": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2012-08-15|panama": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2026-08-21|al riyadh sc": {
+      "id": "qUFAYud9Q1A",
+      "videoUrl": "https://www.youtube.com/watch?v=qUFAYud9Q1A",
+      "title": "Cristiano Ronaldo 🤯🔥 | All Goals in 2025/26 | Roshn Saudi League",
+      "publisher": "الدوري السعودي للمحترفين - Saudi Pro League",
+      "kind": "compilation",
+      "fallbackKey": "Al Nassr 2026"
+    },
+    "2007-08-22|armenia": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2011-08-28|real zaragoza": {
+      "id": "aeapZzsujqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aeapZzsujqc",
+      "title": "CRISTIANO RONALDO: ALL 451 GOALS FOR REAL MADRID (2009-2018)",
+      "publisher": "Real Madrid",
+      "kind": "compilation",
+      "fallbackKey": "Real Madrid"
+    },
+    "2026-08-28|al taawoun fc": {
+      "id": "qUFAYud9Q1A",
+      "videoUrl": "https://www.youtube.com/watch?v=qUFAYud9Q1A",
+      "title": "Cristiano Ronaldo 🤯🔥 | All Goals in 2025/26 | Roshn Saudi League",
+      "publisher": "الدوري السعودي للمحترفين - Saudi Pro League",
+      "kind": "compilation",
+      "fallbackKey": "Al Nassr 2026"
+    },
+    "2009-08-29|deportivo de la corua a": {
+      "id": "aeapZzsujqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aeapZzsujqc",
+      "title": "CRISTIANO RONALDO: ALL 451 GOALS FOR REAL MADRID (2009-2018)",
+      "publisher": "Real Madrid",
+      "kind": "compilation",
+      "fallbackKey": "Real Madrid"
+    },
+    "2025-08-29|al taawoun fc": {
+      "id": "7luPd6Grrmk",
+      "videoUrl": "https://www.youtube.com/watch?v=7luPd6Grrmk",
+      "title": "Cristiano Ronaldo 30 Crazy Goals with Al-Nassr FC",
+      "publisher": "rom7ooo",
+      "kind": "compilation",
+      "fallbackKey": "Al Nassr 2025"
+    },
+    "2017-08-31|faroe islands": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2019-08-31|ssc napoli": {
+      "id": "wHMvbG3Ox7w",
+      "videoUrl": "https://www.youtube.com/watch?v=wHMvbG3Ox7w",
+      "title": "CRISTIANO RONALDO SCORES 100TH JUVENTUS GOAL! | ALL 100 GOALS | #CR100 🔥⚽️",
+      "publisher": "Juventus",
+      "kind": "compilation",
+      "fallbackKey": "Juventus"
+    },
+    "2021-09-01|ireland": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2011-09-02|cyprus": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2004-09-04|latvia": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2013-09-06|n ireland": {
+      "id": "KcNAK90LyL8",
+      "videoUrl": "https://www.youtube.com/watch?v=KcNAK90LyL8",
+      "title": "Cristiano Ronaldo Amazing Hat Trick vs Northern Ireland (06.09.2013)",
+      "publisher": "RamosRonaldoComps",
+      "kind": "match",
+      "score": 107
+    },
+    "2024-09-05|croatia": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2025-09-06|armenia": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2012-09-07|luxembourg": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2019-09-07|serbia": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2004-09-08|estonia": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2007-09-08|poland": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2020-09-08|sweden": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2024-09-08|scotland": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2025-09-09|hungary": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2026-09-09|abha club": {
+      "id": "qUFAYud9Q1A",
+      "videoUrl": "https://www.youtube.com/watch?v=qUFAYud9Q1A",
+      "title": "Cristiano Ronaldo 🤯🔥 | All Goals in 2025/26 | Roshn Saudi League",
+      "publisher": "الدوري السعودي للمحترفين - Saudi Pro League",
+      "kind": "compilation",
+      "fallbackKey": "Al Nassr 2026"
+    },
+    "2016-09-10|ca osasuna": {
+      "id": "aeapZzsujqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aeapZzsujqc",
+      "title": "CRISTIANO RONALDO: ALL 451 GOALS FOR REAL MADRID (2009-2018)",
+      "publisher": "Real Madrid",
+      "kind": "compilation",
+      "fallbackKey": "Real Madrid"
+    },
+    "2019-09-10|lithuania": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2009-09-12|rcd espanyol barcelona": {
+      "id": "aeapZzsujqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aeapZzsujqc",
+      "title": "CRISTIANO RONALDO: ALL 451 GOALS FOR REAL MADRID (2009-2018)",
+      "publisher": "Real Madrid",
+      "kind": "compilation",
+      "fallbackKey": "Real Madrid"
+    },
+    "2015-09-12|rcd espanyol barcelona": {
+      "id": "aeapZzsujqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aeapZzsujqc",
+      "title": "CRISTIANO RONALDO: ALL 451 GOALS FOR REAL MADRID (2009-2018)",
+      "publisher": "Real Madrid",
+      "kind": "compilation",
+      "fallbackKey": "Real Madrid"
+    },
+    "2009-09-15|fc za rich": {
+      "id": "LVDMiG_7EHA",
+      "videoUrl": "https://www.youtube.com/watch?v=LVDMiG_7EHA",
+      "title": "Cristiano Ronaldo's All 140 UEFA Champions League Goals | English Commentary |",
+      "publisher": "CR7 STUDIO HD",
+      "kind": "compilation",
+      "fallbackKey": "Champions League"
+    },
+    "2014-09-13|atletico de madrid": {
+      "id": "aeapZzsujqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aeapZzsujqc",
+      "title": "CRISTIANO RONALDO: ALL 451 GOALS FOR REAL MADRID (2009-2018)",
+      "publisher": "Real Madrid",
+      "kind": "compilation",
+      "fallbackKey": "Real Madrid"
+    },
+    "2021-09-14|bsc young boys": {
+      "id": "JC90NBGC_bA",
+      "videoUrl": "https://www.youtube.com/watch?v=JC90NBGC_bA",
+      "title": "Cristiano Ronaldo: All The Goals 1️⃣4️⃣5️⃣🇵🇹",
+      "publisher": "Manchester United",
+      "kind": "compilation",
+      "fallbackKey": "Manchester United"
+    },
+    "2022-09-15|fc sheriff": {
+      "id": "JC90NBGC_bA",
+      "videoUrl": "https://www.youtube.com/watch?v=JC90NBGC_bA",
+      "title": "Cristiano Ronaldo: All The Goals 1️⃣4️⃣5️⃣🇵🇹",
+      "publisher": "Manchester United",
+      "kind": "compilation",
+      "fallbackKey": "Manchester United"
+    },
+    "2015-09-15|shakhtar donetsk": {
+      "id": "LVDMiG_7EHA",
+      "videoUrl": "https://www.youtube.com/watch?v=LVDMiG_7EHA",
+      "title": "Cristiano Ronaldo's All 140 UEFA Champions League Goals | English Commentary |",
+      "publisher": "CR7 STUDIO HD",
+      "kind": "compilation",
+      "fallbackKey": "Champions League"
+    },
+    "2014-09-16|fc basel 1893": {
+      "id": "Gwjj0NwZJDs",
+      "videoUrl": "https://www.youtube.com/watch?v=Gwjj0NwZJDs",
+      "title": "Cristiano Ronaldo Goal ~ Basel vs Real Madrid 0 1 ~ 26 11 2014",
+      "publisher": "Mix Max",
+      "kind": "clip",
+      "score": 107
+    },
+    "2013-09-17|galatasaray": {
+      "id": "LVDMiG_7EHA",
+      "videoUrl": "https://www.youtube.com/watch?v=LVDMiG_7EHA",
+      "title": "Cristiano Ronaldo's All 140 UEFA Champions League Goals | English Commentary |",
+      "publisher": "CR7 STUDIO HD",
+      "kind": "compilation",
+      "fallbackKey": "Champions League"
+    },
+    "2007-09-19|sporting cp": {
+      "id": "JC90NBGC_bA",
+      "videoUrl": "https://www.youtube.com/watch?v=JC90NBGC_bA",
+      "title": "Cristiano Ronaldo: All The Goals 1️⃣4️⃣5️⃣🇵🇹",
+      "publisher": "Manchester United",
+      "kind": "compilation",
+      "fallbackKey": "Manchester United"
+    },
+    "2014-09-20|deportivo de la corua a": {
+      "id": "aeapZzsujqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aeapZzsujqc",
+      "title": "CRISTIANO RONALDO: ALL 451 GOALS FOR REAL MADRID (2009-2018)",
+      "publisher": "Real Madrid",
+      "kind": "compilation",
+      "fallbackKey": "Real Madrid"
+    },
+    "2020-09-20|uc sampdoria": {
+      "id": "wHMvbG3Ox7w",
+      "videoUrl": "https://www.youtube.com/watch?v=wHMvbG3Ox7w",
+      "title": "CRISTIANO RONALDO SCORES 100TH JUVENTUS GOAL! | ALL 100 GOALS | #CR100 🔥⚽️",
+      "publisher": "Juventus",
+      "kind": "compilation",
+      "fallbackKey": "Juventus"
+    },
+    "2012-09-18|manchester city": {
+      "id": "LVDMiG_7EHA",
+      "videoUrl": "https://www.youtube.com/watch?v=LVDMiG_7EHA",
+      "title": "Cristiano Ronaldo's All 140 UEFA Champions League Goals | English Commentary |",
+      "publisher": "CR7 STUDIO HD",
+      "kind": "compilation",
+      "fallbackKey": "Champions League"
+    },
+    "2025-09-20|al riyadh sc": {
+      "id": "gDD6jzK1p4U",
+      "videoUrl": "https://www.youtube.com/watch?v=gDD6jzK1p4U",
+      "title": "cristiano ronaldo goal vs AL Riyadh - alnassr 1-1 al riyadh 12-4-2025",
+      "publisher": "♡°Gamer Glory ",
+      "kind": "clip",
+      "score": 107
+    },
+    "2010-09-21|rcd espanyol barcelona": {
+      "id": "aeapZzsujqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aeapZzsujqc",
+      "title": "CRISTIANO RONALDO: ALL 451 GOALS FOR REAL MADRID (2009-2018)",
+      "publisher": "Real Madrid",
+      "kind": "compilation",
+      "fallbackKey": "Real Madrid"
+    },
+    "2025-09-26|al ittihad club": {
+      "id": "7luPd6Grrmk",
+      "videoUrl": "https://www.youtube.com/watch?v=7luPd6Grrmk",
+      "title": "Cristiano Ronaldo 30 Crazy Goals with Al-Nassr FC",
+      "publisher": "rom7ooo",
+      "kind": "compilation",
+      "fallbackKey": "Al Nassr 2025"
+    },
+    "2011-09-27|ajax amsterdam": {
+      "id": "LVDMiG_7EHA",
+      "videoUrl": "https://www.youtube.com/watch?v=LVDMiG_7EHA",
+      "title": "Cristiano Ronaldo's All 140 UEFA Champions League Goals | English Commentary |",
+      "publisher": "CR7 STUDIO HD",
+      "kind": "compilation",
+      "fallbackKey": "Champions League"
+    },
+    "2021-09-29|villarreal cf": {
+      "id": "JC90NBGC_bA",
+      "videoUrl": "https://www.youtube.com/watch?v=JC90NBGC_bA",
+      "title": "Cristiano Ronaldo: All The Goals 1️⃣4️⃣5️⃣🇵🇹",
+      "publisher": "Manchester United",
+      "kind": "compilation",
+      "fallbackKey": "Manchester United"
+    },
+    "2009-09-30|olympique marseille": {
+      "id": "LVDMiG_7EHA",
+      "videoUrl": "https://www.youtube.com/watch?v=LVDMiG_7EHA",
+      "title": "Cristiano Ronaldo's All 140 UEFA Champions League Goals | English Commentary |",
+      "publisher": "CR7 STUDIO HD",
+      "kind": "compilation",
+      "fallbackKey": "Champions League"
+    },
+    "2015-09-30|malma ff": {
+      "id": "LVDMiG_7EHA",
+      "videoUrl": "https://www.youtube.com/watch?v=LVDMiG_7EHA",
+      "title": "Cristiano Ronaldo's All 140 UEFA Champions League Goals | English Commentary |",
+      "publisher": "CR7 STUDIO HD",
+      "kind": "compilation",
+      "fallbackKey": "Champions League"
+    },
+    "2012-09-30|deportivo de la corua a": {
+      "id": "aeapZzsujqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aeapZzsujqc",
+      "title": "CRISTIANO RONALDO: ALL 451 GOALS FOR REAL MADRID (2009-2018)",
+      "publisher": "Real Madrid",
+      "kind": "compilation",
+      "fallbackKey": "Real Madrid"
+    },
+    "2014-10-01|ludogorets razgrad": {
+      "id": "LVDMiG_7EHA",
+      "videoUrl": "https://www.youtube.com/watch?v=LVDMiG_7EHA",
+      "title": "Cristiano Ronaldo's All 140 UEFA Champions League Goals | English Commentary |",
+      "publisher": "CR7 STUDIO HD",
+      "kind": "compilation",
+      "fallbackKey": "Champions League"
+    },
+    "2019-10-01|bayer 04 leverkusen": {
+      "id": "wHMvbG3Ox7w",
+      "videoUrl": "https://www.youtube.com/watch?v=wHMvbG3Ox7w",
+      "title": "CRISTIANO RONALDO SCORES 100TH JUVENTUS GOAL! | ALL 100 GOALS | #CR100 🔥⚽️",
+      "publisher": "Juventus",
+      "kind": "compilation",
+      "fallbackKey": "Juventus"
+    },
+    "2013-10-02|fc copenhagen": {
+      "id": "LVDMiG_7EHA",
+      "videoUrl": "https://www.youtube.com/watch?v=LVDMiG_7EHA",
+      "title": "Cristiano Ronaldo's All 140 UEFA Champions League Goals | English Commentary |",
+      "publisher": "CR7 STUDIO HD",
+      "kind": "compilation",
+      "fallbackKey": "Champions League"
+    },
+    "2023-10-02|istiqlol dushanbe": {
+      "id": "7saB9lDMQHU",
+      "videoUrl": "https://www.youtube.com/watch?v=7saB9lDMQHU",
+      "title": "Cristiano Ronaldo 2023 All Goals with AlNassr جميع أهداف كريستيانو رونالدو مع النصر لعام 2023 💛💙🐐",
+      "publisher": "نادي النصر السعودي - AlNassr FC",
+      "kind": "compilation",
+      "fallbackKey": "Al Nassr 2023"
+    },
+    "2012-10-03|ajax amsterdam": {
+      "id": "Eja-O58-ZBw",
+      "videoUrl": "https://www.youtube.com/watch?v=Eja-O58-ZBw",
+      "title": "Cristiano Ronaldo vs Ajax Amsterdam Away HD 1080i (04/10/2012)",
+      "publisher": "Cristiano Ronaldo",
+      "kind": "match",
+      "score": 124
+    },
+    "2006-10-07|azerbaijan": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2010-10-03|deportivo de la corua a": {
+      "id": "aeapZzsujqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aeapZzsujqc",
+      "title": "CRISTIANO RONALDO: ALL 451 GOALS FOR REAL MADRID (2009-2018)",
+      "publisher": "Real Madrid",
+      "kind": "compilation",
+      "fallbackKey": "Real Madrid"
+    },
+    "2002-10-07|moreirense fc": {
+      "id": "OBV57bqFvrw",
+      "videoUrl": "https://www.youtube.com/watch?v=OBV57bqFvrw",
+      "title": "Cristiano Ronaldo - All 5 Goals For Sporting Lisbon",
+      "publisher": "The Ultimate Scar™️",
+      "kind": "compilation",
+      "fallbackKey": "Sporting CP"
+    },
+    "2016-10-07|andorra": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2017-10-07|la v andorra": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2010-10-08|denmark": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2021-10-09|qatar": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2022-10-09|everton fc": {
+      "id": "JC90NBGC_bA",
+      "videoUrl": "https://www.youtube.com/watch?v=JC90NBGC_bA",
+      "title": "Cristiano Ronaldo: All The Goals 1️⃣4️⃣5️⃣🇵🇹",
+      "publisher": "Manchester United",
+      "kind": "compilation",
+      "fallbackKey": "Manchester United"
+    },
+    "2026-10-09|al diriyah fc": {
+      "id": "qUFAYud9Q1A",
+      "videoUrl": "https://www.youtube.com/watch?v=qUFAYud9Q1A",
+      "title": "Cristiano Ronaldo 🤯🔥 | All Goals in 2025/26 | Roshn Saudi League",
+      "publisher": "الدوري السعودي للمحترفين - Saudi Pro League",
+      "kind": "compilation",
+      "fallbackKey": "Al Nassr 2026"
+    },
+    "2011-10-11|denmark": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2016-10-10|faroe islands": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2019-10-11|luxembourg": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2014-10-14|denmark": {
+      "id": "npdaCk9iXhc",
+      "videoUrl": "https://www.youtube.com/watch?v=npdaCk9iXhc",
+      "title": "Cristiano Ronaldo Vs Denmark Away (11/10/2011)",
+      "publisher": "𝗠𝗔 Official Channel",
+      "kind": "match",
+      "score": 97
+    },
+    "2010-10-12|iceland": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2023-10-16|bosnia herzeg": {
+      "id": "r23BMGNAezI",
+      "videoUrl": "https://www.youtube.com/watch?v=r23BMGNAezI",
+      "title": "Cristiano Ronaldo Goal vs Bosnia & Herzegovina | Portugal vs Bosnia & Herzegovina.",
+      "publisher": "Manchester United TV",
+      "kind": "clip",
+      "score": 144
+    },
+    "2025-10-18|al fateh sc": {
+      "id": "zP8AFs9ghoI",
+      "videoUrl": "https://www.youtube.com/watch?v=zP8AFs9ghoI",
+      "title": "Cristiano Ronaldo Goal With Al Nassr Vs Al Fateh 2025",
+      "publisher": "FOOTBALL GOAT",
+      "kind": "clip",
+      "score": 107
+    },
+    "2010-10-19|ac milan": {
+      "id": "Ee1w2Td4JQ8",
+      "videoUrl": "https://www.youtube.com/watch?v=Ee1w2Td4JQ8",
+      "title": "REAL MADRID 4 X 2 AC MILAN (RONALDO MASTERCLASS | ucl 2010 ( highlights & goals)",
+      "publisher": "FOOTBALL INDONESIAN",
+      "kind": "match",
+      "score": 101
+    },
+    "2026-10-12|neftchi fergana": {
+      "id": "Japzt5izMEk",
+      "videoUrl": "https://www.youtube.com/watch?v=Japzt5izMEk",
+      "title": "CRISTIANO RONALDO STUNNING VOLLEY🚀 Al Nassr vs FC Neftchi Fergana 3-1 Extended Highlights | ACL 2026",
+      "publisher": "FGD SPORTS",
+      "kind": "match",
+      "score": 142
+    },
+    "2025-10-14|hungary": {
+      "id": "jwrqqiBuVeo",
+      "videoUrl": "https://www.youtube.com/watch?v=jwrqqiBuVeo",
+      "title": "Watch Portugal vs Hungary Highlights | C.Ronaldo, D.Szoboszlai UEFA World Cup Qualifiers 2025/26",
+      "publisher": "Arlus Presents",
+      "kind": "match",
+      "score": 107
+    },
+    "2012-10-20|celta de vigo": {
+      "id": "SNAgqPcOXu4",
+      "videoUrl": "https://www.youtube.com/watch?v=SNAgqPcOXu4",
+      "title": "Cristiano Ronaldo vs Celta de Vigo (H) Highlights (20-10-2012)",
+      "publisher": "OfficielCRonaldo",
+      "kind": "match",
+      "score": 136
+    },
+    "2021-10-12|luxembourg": {
+      "id": "tf5zV8kmAnE",
+      "videoUrl": "https://www.youtube.com/watch?v=tf5zV8kmAnE",
+      "title": "Cristiano Ronaldo Hattrick vs Luxembourg Highlights 2021 HD❤️‍🔥",
+      "publisher": "Crazy Lily Football",
+      "kind": "match",
+      "score": 101
+    },
+    "2024-10-12|poland": {
+      "id": "i8k-H_dBBlM",
+      "videoUrl": "https://www.youtube.com/watch?v=i8k-H_dBBlM",
+      "title": "Cristiano Ronaldo Bicycle Goal vs Poland Home HD 1080i (15/11/2024)",
+      "publisher": "1900FCBFreak7",
+      "kind": "match",
+      "score": 101
+    },
+    "2013-10-23|juventus fc": {
+      "id": "C2NdEzZs9wc",
+      "videoUrl": "https://www.youtube.com/watch?v=C2NdEzZs9wc",
+      "title": "Cristiano Ronaldo Vs Juventus Away HD 1080i (05/11/2013) ",
+      "publisher": "Cristiano cr7x UEFA Comps - Alfayas Bin Abdulla",
+      "kind": "match",
+      "score": 117
+    },
+    "2004-10-13|russia": {
+      "id": "-pqnuKi0Elg",
+      "videoUrl": "https://www.youtube.com/watch?v=-pqnuKi0Elg",
+      "title": "Cristiano Ronaldo LONG SHOT GOAL Vs Russia 2004 | World Cup Qualification",
+      "publisher": "ForxxaFootball",
+      "kind": "clip",
+      "score": 107
+    },
+    "2007-10-17|kazakhstan": {
+      "id": "davoEMZLnx8",
+      "videoUrl": "https://www.youtube.com/watch?v=davoEMZLnx8",
+      "title": "Cristiano Ronaldo vs Kazakhstan 2007-2008",
+      "publisher": "KazaK UNITED #1",
+      "kind": "match",
+      "score": 95
+    },
+    "2023-10-13|slovakia": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2014-10-22|liverpool fc": {
+      "id": "LVDMiG_7EHA",
+      "videoUrl": "https://www.youtube.com/watch?v=LVDMiG_7EHA",
+      "title": "Cristiano Ronaldo's All 140 UEFA Champions League Goals | English Commentary |",
+      "publisher": "CR7 STUDIO HD",
+      "kind": "compilation",
+      "fallbackKey": "Champions League"
+    },
+    "2007-10-23|dynamo kyiv": {
+      "id": "JC90NBGC_bA",
+      "videoUrl": "https://www.youtube.com/watch?v=JC90NBGC_bA",
+      "title": "Cristiano Ronaldo: All The Goals 1️⃣4️⃣5️⃣🇵🇹",
+      "publisher": "Manchester United",
+      "kind": "compilation",
+      "fallbackKey": "Manchester United"
+    },
+    "2012-10-24|borussia dortmund": {
+      "id": "LVDMiG_7EHA",
+      "videoUrl": "https://www.youtube.com/watch?v=LVDMiG_7EHA",
+      "title": "Cristiano Ronaldo's All 140 UEFA Champions League Goals | English Commentary |",
+      "publisher": "CR7 STUDIO HD",
+      "kind": "compilation",
+      "fallbackKey": "Champions League"
+    },
+    "2026-10-23|al faisaly fc": {
+      "id": "qUFAYud9Q1A",
+      "videoUrl": "https://www.youtube.com/watch?v=qUFAYud9Q1A",
+      "title": "Cristiano Ronaldo 🤯🔥 | All Goals in 2025/26 | Roshn Saudi League",
+      "publisher": "الدوري السعودي للمحترفين - Saudi Pro League",
+      "kind": "compilation",
+      "fallbackKey": "Al Nassr 2026"
+    },
+    "2015-10-24|celta de vigo": {
+      "id": "aeapZzsujqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aeapZzsujqc",
+      "title": "CRISTIANO RONALDO: ALL 451 GOALS FOR REAL MADRID (2009-2018)",
+      "publisher": "Real Madrid",
+      "kind": "compilation",
+      "fallbackKey": "Real Madrid"
+    },
+    "2002-10-26|boavista fc": {
+      "id": "OBV57bqFvrw",
+      "videoUrl": "https://www.youtube.com/watch?v=OBV57bqFvrw",
+      "title": "Cristiano Ronaldo - All 5 Goals For Sporting Lisbon",
+      "publisher": "The Ultimate Scar™️",
+      "kind": "compilation",
+      "fallbackKey": "Sporting CP"
+    },
+    "2025-10-25|al hazem sc": {
+      "id": "7luPd6Grrmk",
+      "videoUrl": "https://www.youtube.com/watch?v=7luPd6Grrmk",
+      "title": "Cristiano Ronaldo 30 Crazy Goals with Al-Nassr FC",
+      "publisher": "rom7ooo",
+      "kind": "compilation",
+      "fallbackKey": "Al Nassr 2025"
+    },
+    "2012-10-28|rcd mallorca": {
+      "id": "aeapZzsujqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aeapZzsujqc",
+      "title": "CRISTIANO RONALDO: ALL 451 GOALS FOR REAL MADRID (2009-2018)",
+      "publisher": "Real Madrid",
+      "kind": "compilation",
+      "fallbackKey": "Real Madrid"
+    },
+    "2016-10-29|deportivo alaves": {
+      "id": "aeapZzsujqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aeapZzsujqc",
+      "title": "CRISTIANO RONALDO: ALL 451 GOALS FOR REAL MADRID (2009-2018)",
+      "publisher": "Real Madrid",
+      "kind": "compilation",
+      "fallbackKey": "Real Madrid"
+    },
+    "2003-11-01|portsmouth fc": {
+      "id": "Q2pHfemHQ4I",
+      "videoUrl": "https://www.youtube.com/watch?v=Q2pHfemHQ4I",
+      "title": "10. Debut goal vs. Portsmouth - MadiEoo [ Cristiano Ronaldo 2003/2004 ]",
+      "publisher": "MadiEooo",
+      "kind": "clip",
+      "score": 107
+    },
+    "2021-10-30|tottenham hotspur": {
+      "id": "JC90NBGC_bA",
+      "videoUrl": "https://www.youtube.com/watch?v=JC90NBGC_bA",
+      "title": "Cristiano Ronaldo: All The Goals 1️⃣4️⃣5️⃣🇵🇹",
+      "publisher": "Manchester United",
+      "kind": "compilation",
+      "fallbackKey": "Manchester United"
+    },
+    "2026-10-29|al kholood": {
+      "id": "qUFAYud9Q1A",
+      "videoUrl": "https://www.youtube.com/watch?v=qUFAYud9Q1A",
+      "title": "Cristiano Ronaldo 🤯🔥 | All Goals in 2025/26 | Roshn Saudi League",
+      "publisher": "الدوري السعودي للمحترفين - Saudi Pro League",
+      "kind": "compilation",
+      "fallbackKey": "Al Nassr 2026"
+    },
+    "2015-10-31|ud las palmas": {
+      "id": "aeapZzsujqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aeapZzsujqc",
+      "title": "CRISTIANO RONALDO: ALL 451 GOALS FOR REAL MADRID (2009-2018)",
+      "publisher": "Real Madrid",
+      "kind": "compilation",
+      "fallbackKey": "Real Madrid"
+    },
+    "2025-11-01|al fayha fc": {
+      "id": "7luPd6Grrmk",
+      "videoUrl": "https://www.youtube.com/watch?v=7luPd6Grrmk",
+      "title": "Cristiano Ronaldo 30 Crazy Goals with Al-Nassr FC",
+      "publisher": "rom7ooo",
+      "kind": "compilation",
+      "fallbackKey": "Al Nassr 2025"
+    },
+    "2011-11-02|olympique lyon": {
+      "id": "LVDMiG_7EHA",
+      "videoUrl": "https://www.youtube.com/watch?v=LVDMiG_7EHA",
+      "title": "Cristiano Ronaldo's All 140 UEFA Champions League Goals | English Commentary |",
+      "publisher": "CR7 STUDIO HD",
+      "kind": "compilation",
+      "fallbackKey": "Champions League"
+    },
+    "2013-11-05|juventus fc": {
+      "id": "LVDMiG_7EHA",
+      "videoUrl": "https://www.youtube.com/watch?v=LVDMiG_7EHA",
+      "title": "Cristiano Ronaldo's All 140 UEFA Champions League Goals | English Commentary |",
+      "publisher": "CR7 STUDIO HD",
+      "kind": "compilation",
+      "fallbackKey": "Champions League"
+    },
+    "2011-11-06|ca osasuna": {
+      "id": "aeapZzsujqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aeapZzsujqc",
+      "title": "CRISTIANO RONALDO: ALL 451 GOALS FOR REAL MADRID (2009-2018)",
+      "publisher": "Real Madrid",
+      "kind": "compilation",
+      "fallbackKey": "Real Madrid"
+    },
+    "2007-11-07|dynamo kyiv": {
+      "id": "JC90NBGC_bA",
+      "videoUrl": "https://www.youtube.com/watch?v=JC90NBGC_bA",
+      "title": "Cristiano Ronaldo: All The Goals 1️⃣4️⃣5️⃣🇵🇹",
+      "publisher": "Manchester United",
+      "kind": "compilation",
+      "fallbackKey": "Manchester United"
+    },
+    "2025-11-08|neom sc": {
+      "id": "7luPd6Grrmk",
+      "videoUrl": "https://www.youtube.com/watch?v=7luPd6Grrmk",
+      "title": "Cristiano Ronaldo 30 Crazy Goals with Al-Nassr FC",
+      "publisher": "rom7ooo",
+      "kind": "compilation",
+      "fallbackKey": "Al Nassr 2025"
+    },
+    "2010-11-10|real murcia cf": {
+      "id": "aeapZzsujqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aeapZzsujqc",
+      "title": "CRISTIANO RONALDO: ALL 451 GOALS FOR REAL MADRID (2009-2018)",
+      "publisher": "Real Madrid",
+      "kind": "compilation",
+      "fallbackKey": "Real Madrid"
+    },
+    "2020-11-11|andorra": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2016-11-13|latvia": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2014-11-14|armenia": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2019-11-14|lithuania": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2019-11-14|ukraine": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2006-11-15|kazakhstan": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2011-11-15|bosnia herzeg": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2013-11-15|sweden": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2023-11-16|liechtenstein": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2024-11-15|poland": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2010-11-23|ajax amsterdam": {
+      "id": "ab2Uh7Ce89c",
+      "videoUrl": "https://www.youtube.com/watch?v=ab2Uh7Ce89c",
+      "title": "Cristiano Ronaldo Vs Ajax Amsterdam Home HD (15/09/2010)",
+      "publisher": "Cristiano cr7x UEFA Comps - Alfayas Bin Abdulla",
+      "kind": "match",
+      "score": 152
+    },
+    "2013-11-19|sweden": {
+      "id": "6V9XfGvYQn4",
+      "videoUrl": "https://www.youtube.com/watch?v=6V9XfGvYQn4",
+      "title": "Cristiano Ronaldo's weird celebration Vs Sweden (AMAZING GOAL 19.11.2013)",
+      "publisher": "Real Madrid Edited",
+      "kind": "clip",
+      "score": 129
+    },
+    "2004-11-17|luxembourg": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2019-11-17|luxembourg": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2016-11-19|atletico de madrid": {
+      "id": "aeapZzsujqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aeapZzsujqc",
+      "title": "CRISTIANO RONALDO: ALL 451 GOALS FOR REAL MADRID (2009-2018)",
+      "publisher": "Real Madrid",
+      "kind": "compilation",
+      "fallbackKey": "Real Madrid"
+    },
+    "2026-11-20|al ahli": {
+      "id": "qUFAYud9Q1A",
+      "videoUrl": "https://www.youtube.com/watch?v=qUFAYud9Q1A",
+      "title": "Cristiano Ronaldo 🤯🔥 | All Goals in 2025/26 | Roshn Saudi League",
+      "publisher": "الدوري السعودي للمحترفين - Saudi Pro League",
+      "kind": "compilation",
+      "fallbackKey": "Al Nassr 2026"
+    },
+    "2013-11-23|ud almeria": {
+      "id": "aeapZzsujqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aeapZzsujqc",
+      "title": "CRISTIANO RONALDO: ALL 451 GOALS FOR REAL MADRID (2009-2018)",
+      "publisher": "Real Madrid",
+      "kind": "compilation",
+      "fallbackKey": "Real Madrid"
+    },
+    "2020-11-24|ferencvarosi tc": {
+      "id": "wHMvbG3Ox7w",
+      "videoUrl": "https://www.youtube.com/watch?v=wHMvbG3Ox7w",
+      "title": "CRISTIANO RONALDO SCORES 100TH JUVENTUS GOAL! | ALL 100 GOALS | #CR100 🔥⚽️",
+      "publisher": "Juventus",
+      "kind": "compilation",
+      "fallbackKey": "Juventus"
+    },
+    "2025-11-23|al khaleej fc": {
+      "id": "7luPd6Grrmk",
+      "videoUrl": "https://www.youtube.com/watch?v=7luPd6Grrmk",
+      "title": "Cristiano Ronaldo 30 Crazy Goals with Al-Nassr FC",
+      "publisher": "rom7ooo",
+      "kind": "compilation",
+      "fallbackKey": "Al Nassr 2025"
+    },
+    "2002-11-24|cd estarreja": {
+      "id": "OBV57bqFvrw",
+      "videoUrl": "https://www.youtube.com/watch?v=OBV57bqFvrw",
+      "title": "Cristiano Ronaldo - All 5 Goals For Sporting Lisbon",
+      "publisher": "The Ultimate Scar™️",
+      "kind": "compilation",
+      "fallbackKey": "Sporting CP"
+    },
+    "2022-11-24|ghana": {
+      "id": "JRBpxuznrPw",
+      "videoUrl": "https://www.youtube.com/watch?v=JRBpxuznrPw",
+      "title": "Cristiano Ronaldo All 146 Goals For Portugal 🇵🇹",
+      "publisher": "kGZ",
+      "kind": "compilation",
+      "fallbackKey": "Portugal"
+    },
+    "2026-11-24|al sadd": {
+      "id": "qUFAYud9Q1A",
+      "videoUrl": "https://www.youtube.com/watch?v=qUFAYud9Q1A",
+      "title": "Cristiano Ronaldo 🤯🔥 | All Goals in 2025/26 | Roshn Saudi League",
+      "publisher": "الدوري السعودي للمحترفين - Saudi Pro League",
+      "kind": "compilation",
+      "fallbackKey": "Al Nassr 2026"
+    },
+    "2015-11-25|shakhtar donetsk": {
+      "id": "LVDMiG_7EHA",
+      "videoUrl": "https://www.youtube.com/watch?v=LVDMiG_7EHA",
+      "title": "Cristiano Ronaldo's All 140 UEFA Champions League Goals | English Commentary |",
+      "publisher": "CR7 STUDIO HD",
+      "kind": "compilation",
+      "fallbackKey": "Champions League"
+    },
+    "2016-11-26|sporting gija n": {
+      "id": "aeapZzsujqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aeapZzsujqc",
+      "title": "CRISTIANO RONALDO: ALL 451 GOALS FOR REAL MADRID (2009-2018)",
+      "publisher": "Real Madrid",
+      "kind": "compilation",
+      "fallbackKey": "Real Madrid"
+    },
+    "2011-11-26|atletico de madrid": {
+      "id": "aeapZzsujqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aeapZzsujqc",
+      "title": "CRISTIANO RONALDO: ALL 451 GOALS FOR REAL MADRID (2009-2018)",
+      "publisher": "Real Madrid",
+      "kind": "compilation",
+      "fallbackKey": "Real Madrid"
+    },
+    "2014-11-26|fc basel 1893": {
+      "id": "LVDMiG_7EHA",
+      "videoUrl": "https://www.youtube.com/watch?v=LVDMiG_7EHA",
+      "title": "Cristiano Ronaldo's All 140 UEFA Champions League Goals | English Commentary |",
+      "publisher": "CR7 STUDIO HD",
+      "kind": "compilation",
+      "fallbackKey": "Champions League"
+    },
+    "2012-12-01|atletico de madrid": {
+      "id": "aeapZzsujqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aeapZzsujqc",
+      "title": "CRISTIANO RONALDO: ALL 451 GOALS FOR REAL MADRID (2009-2018)",
+      "publisher": "Real Madrid",
+      "kind": "compilation",
+      "fallbackKey": "Real Madrid"
+    },
+    "2007-11-27|sporting cp": {
+      "id": "JC90NBGC_bA",
+      "videoUrl": "https://www.youtube.com/watch?v=JC90NBGC_bA",
+      "title": "Cristiano Ronaldo: All The Goals 1️⃣4️⃣5️⃣🇵🇹",
+      "publisher": "Manchester United",
+      "kind": "compilation",
+      "fallbackKey": "Manchester United"
+    },
+    "2011-12-03|sporting gija n": {
+      "id": "aeapZzsujqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aeapZzsujqc",
+      "title": "CRISTIANO RONALDO: ALL 451 GOALS FOR REAL MADRID (2009-2018)",
+      "publisher": "Real Madrid",
+      "kind": "compilation",
+      "fallbackKey": "Real Madrid"
+    },
+    "2018-12-01|acf fiorentina": {
+      "id": "wHMvbG3Ox7w",
+      "videoUrl": "https://www.youtube.com/watch?v=wHMvbG3Ox7w",
+      "title": "CRISTIANO RONALDO SCORES 100TH JUVENTUS GOAL! | ALL 100 GOALS | #CR100 🔥⚽️",
+      "publisher": "Juventus",
+      "kind": "compilation",
+      "fallbackKey": "Juventus"
+    },
+    "2012-12-04|ajax amsterdam": {
+      "id": "LVDMiG_7EHA",
+      "videoUrl": "https://www.youtube.com/watch?v=LVDMiG_7EHA",
+      "title": "Cristiano Ronaldo's All 140 UEFA Champions League Goals | English Commentary |",
+      "publisher": "CR7 STUDIO HD",
+      "kind": "compilation",
+      "fallbackKey": "Champions League"
+    },
+    "2026-12-04|al qadsiah": {
+      "id": "qUFAYud9Q1A",
+      "videoUrl": "https://www.youtube.com/watch?v=qUFAYud9Q1A",
+      "title": "Cristiano Ronaldo 🤯🔥 | All Goals in 2025/26 | Roshn Saudi League",
+      "publisher": "الدوري السعودي للمحترفين - Saudi Pro League",
+      "kind": "compilation",
+      "fallbackKey": "Al Nassr 2026"
+    },
+    "2009-12-05|ud almeria": {
+      "id": "aeapZzsujqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aeapZzsujqc",
+      "title": "CRISTIANO RONALDO: ALL 451 GOALS FOR REAL MADRID (2009-2018)",
+      "publisher": "Real Madrid",
+      "kind": "compilation",
+      "fallbackKey": "Real Madrid"
+    },
+    "2014-12-06|celta de vigo": {
+      "id": "aeapZzsujqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aeapZzsujqc",
+      "title": "CRISTIANO RONALDO: ALL 451 GOALS FOR REAL MADRID (2009-2018)",
+      "publisher": "Real Madrid",
+      "kind": "compilation",
+      "fallbackKey": "Real Madrid"
+    },
+    "2010-12-08|aj auxerre": {
+      "id": "LVDMiG_7EHA",
+      "videoUrl": "https://www.youtube.com/watch?v=LVDMiG_7EHA",
+      "title": "Cristiano Ronaldo's All 140 UEFA Champions League Goals | English Commentary |",
+      "publisher": "CR7 STUDIO HD",
+      "kind": "compilation",
+      "fallbackKey": "Champions League"
+    },
+    "2009-12-08|olympique marseille": {
+      "id": "LVDMiG_7EHA",
+      "videoUrl": "https://www.youtube.com/watch?v=LVDMiG_7EHA",
+      "title": "Cristiano Ronaldo's All 140 UEFA Champions League Goals | English Commentary |",
+      "publisher": "CR7 STUDIO HD",
+      "kind": "compilation",
+      "fallbackKey": "Champions League"
+    },
+    "2015-12-08|malma ff": {
+      "id": "LVDMiG_7EHA",
+      "videoUrl": "https://www.youtube.com/watch?v=LVDMiG_7EHA",
+      "title": "Cristiano Ronaldo's All 140 UEFA Champions League Goals | English Commentary |",
+      "publisher": "CR7 STUDIO HD",
+      "kind": "compilation",
+      "fallbackKey": "Champions League"
+    },
+    "2014-12-09|ludogorets razgrad": {
+      "id": "LVDMiG_7EHA",
+      "videoUrl": "https://www.youtube.com/watch?v=LVDMiG_7EHA",
+      "title": "Cristiano Ronaldo's All 140 UEFA Champions League Goals | English Commentary |",
+      "publisher": "CR7 STUDIO HD",
+      "kind": "compilation",
+      "fallbackKey": "Champions League"
+    },
+    "2013-12-10|fc copenhagen": {
+      "id": "LVDMiG_7EHA",
+      "videoUrl": "https://www.youtube.com/watch?v=LVDMiG_7EHA",
+      "title": "Cristiano Ronaldo's All 140 UEFA Champions League Goals | English Commentary |",
+      "publisher": "CR7 STUDIO HD",
+      "kind": "compilation",
+      "fallbackKey": "Champions League"
+    },
+    "2010-12-12|real zaragoza": {
+      "id": "hLUzS4FRYVU",
+      "videoUrl": "https://www.youtube.com/watch?v=hLUzS4FRYVU",
+      "title": "Zaragoza vs Real Madrid HD [1:3] Cristiano Ronaldo AMAZING Freekick Goal [2:0] 12/12/2010 Liga",
+      "publisher": "Samir",
+      "kind": "clip",
+      "score": 107
+    },
+    "2019-12-11|bayer 04 leverkusen": {
+      "id": "wHMvbG3Ox7w",
+      "videoUrl": "https://www.youtube.com/watch?v=wHMvbG3Ox7w",
+      "title": "CRISTIANO RONALDO SCORES 100TH JUVENTUS GOAL! | ALL 100 GOALS | #CR100 🔥⚽️",
+      "publisher": "Juventus",
+      "kind": "compilation",
+      "fallbackKey": "Juventus"
+    },
+    "2021-12-11|norwich city": {
+      "id": "JC90NBGC_bA",
+      "videoUrl": "https://www.youtube.com/watch?v=JC90NBGC_bA",
+      "title": "Cristiano Ronaldo: All The Goals 1️⃣4️⃣5️⃣🇵🇹",
+      "publisher": "Manchester United",
+      "kind": "compilation",
+      "fallbackKey": "Manchester United"
+    },
+    "2012-12-12|celta de vigo": {
+      "id": "aeapZzsujqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aeapZzsujqc",
+      "title": "CRISTIANO RONALDO: ALL 451 GOALS FOR REAL MADRID (2009-2018)",
+      "publisher": "Real Madrid",
+      "kind": "compilation",
+      "fallbackKey": "Real Madrid"
+    },
+    "2014-12-12|ud almeria": {
+      "id": "aeapZzsujqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aeapZzsujqc",
+      "title": "CRISTIANO RONALDO: ALL 451 GOALS FOR REAL MADRID (2009-2018)",
+      "publisher": "Real Madrid",
+      "kind": "compilation",
+      "fallbackKey": "Real Madrid"
+    },
+    "2026-12-12|al shabab": {
+      "id": "qUFAYud9Q1A",
+      "videoUrl": "https://www.youtube.com/watch?v=qUFAYud9Q1A",
+      "title": "Cristiano Ronaldo 🤯🔥 | All Goals in 2025/26 | Roshn Saudi League",
+      "publisher": "الدوري السعودي للمحترفين - Saudi Pro League",
+      "kind": "compilation",
+      "fallbackKey": "Al Nassr 2026"
+    },
+    "2012-12-16|rcd espanyol barcelona": {
+      "id": "aeapZzsujqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aeapZzsujqc",
+      "title": "CRISTIANO RONALDO: ALL 451 GOALS FOR REAL MADRID (2009-2018)",
+      "publisher": "Real Madrid",
+      "kind": "compilation",
+      "fallbackKey": "Real Madrid"
+    },
+    "2026-12-16|al fayha": {
+      "id": "qUFAYud9Q1A",
+      "videoUrl": "https://www.youtube.com/watch?v=qUFAYud9Q1A",
+      "title": "Cristiano Ronaldo 🤯🔥 | All Goals in 2025/26 | Roshn Saudi League",
+      "publisher": "الدوري السعودي للمحترفين - Saudi Pro League",
+      "kind": "compilation",
+      "fallbackKey": "Al Nassr 2026"
+    },
+    "2017-12-16|gra mio foot ball porto alegrense": {
+      "id": "aeapZzsujqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aeapZzsujqc",
+      "title": "CRISTIANO RONALDO: ALL 451 GOALS FOR REAL MADRID (2009-2018)",
+      "publisher": "Real Madrid",
+      "kind": "compilation",
+      "fallbackKey": "Real Madrid"
+    },
+    "2002-12-18|fc oliveira do hospital": {
+      "id": "OBV57bqFvrw",
+      "videoUrl": "https://www.youtube.com/watch?v=OBV57bqFvrw",
+      "title": "Cristiano Ronaldo - All 5 Goals For Sporting Lisbon",
+      "publisher": "The Ultimate Scar™️",
+      "kind": "compilation",
+      "fallbackKey": "Sporting CP"
+    },
+    "2019-12-18|uc sampdoria": {
+      "id": "wHMvbG3Ox7w",
+      "videoUrl": "https://www.youtube.com/watch?v=wHMvbG3Ox7w",
+      "title": "CRISTIANO RONALDO SCORES 100TH JUVENTUS GOAL! | ALL 100 GOALS | #CR100 🔥⚽️",
+      "publisher": "Juventus",
+      "kind": "compilation",
+      "fallbackKey": "Juventus"
+    },
+    "2026-12-23|al ahli": {
+      "id": "qUFAYud9Q1A",
+      "videoUrl": "https://www.youtube.com/watch?v=qUFAYud9Q1A",
+      "title": "Cristiano Ronaldo 🤯🔥 | All Goals in 2025/26 | Roshn Saudi League",
+      "publisher": "الدوري السعودي للمحترفين - Saudi Pro League",
+      "kind": "compilation",
+      "fallbackKey": "Al Nassr 2026"
+    },
+    "2009-12-19|real zaragoza": {
+      "id": "aeapZzsujqc",
+      "videoUrl": "https://www.youtube.com/watch?v=aeapZzsujqc",
+      "title": "CRISTIANO RONALDO: ALL 451 GOALS FOR REAL MADRID (2009-2018)",
+      "publisher": "Real Madrid",
+      "kind": "compilation",
+      "fallbackKey": "Real Madrid"
+    },
+    "2025-12-27|al okhdood": {
+      "id": "7luPd6Grrmk",
+      "videoUrl": "https://www.youtube.com/watch?v=7luPd6Grrmk",
+      "title": "Cristiano Ronaldo 30 Crazy Goals with Al-Nassr FC",
+      "publisher": "rom7ooo",
+      "kind": "compilation",
+      "fallbackKey": "Al Nassr 2025"
+    },
+    "2007-12-26|sunderland afc": {
+      "id": "JC90NBGC_bA",
+      "videoUrl": "https://www.youtube.com/watch?v=JC90NBGC_bA",
+      "title": "Cristiano Ronaldo: All The Goals 1️⃣4️⃣5️⃣🇵🇹",
+      "publisher": "Manchester United",
+      "kind": "compilation",
+      "fallbackKey": "Manchester United"
+    },
+    "2018-12-29|uc sampdoria": {
+      "id": "wHMvbG3Ox7w",
+      "videoUrl": "https://www.youtube.com/watch?v=wHMvbG3Ox7w",
+      "title": "CRISTIANO RONALDO SCORES 100TH JUVENTUS GOAL! | ALL 100 GOALS | #CR100 🔥⚽️",
+      "publisher": "Juventus",
+      "kind": "compilation",
+      "fallbackKey": "Juventus"
+    },
+    "2025-12-30|al ettifaq": {
+      "id": "7luPd6Grrmk",
+      "videoUrl": "https://www.youtube.com/watch?v=7luPd6Grrmk",
+      "title": "Cristiano Ronaldo 30 Crazy Goals with Al-Nassr FC",
+      "publisher": "rom7ooo",
+      "kind": "compilation",
+      "fallbackKey": "Al Nassr 2025"
+    }
+  }
+}

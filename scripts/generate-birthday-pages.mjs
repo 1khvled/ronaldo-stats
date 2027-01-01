@@ -123,15 +123,40 @@ for (let i = 0; i < keys.length; i++) {
 
   const url = `https://www.ronaldostats.site/en/birthday/${key}`;
 
+const ytIdFromUrl = (u) => {
+  const m = String(u || "").match(/(?:youtube\.com\/(?:watch\?v=|embed\/|live\/|shorts\/)|youtu\.be\/)([A-Za-z0-9_-]{11})/);
+  return m ? m[1] : null;
+};
+
   const matchesHtml = goalsCount > 0
     ? matches
-        .map((m) => {
+        .map((m, mIdx) => {
           const mins = (m.minutes || []).filter(Boolean).join(", ");
           const types = (m.types || []).filter(Boolean).join(" · ");
-          const vid = (m.videos || []).find((v) => v.videoUrl);
-          const vidLink = vid
-            ? `<p style="margin:8px 0 0;"><a href="${esc(vid.videoUrl)}" target="_blank" rel="noopener noreferrer" style="font-weight:700;">Watch Goal Clip →</a></p>`
-            : "";
+          const vids = (m.videos || []).filter((v) => v && v.videoUrl);
+          const vid = vids.find((v) => ytIdFromUrl(v.videoUrl)) || vids[0];
+          const ytId = vid ? (vid.youtubeId || ytIdFromUrl(vid.videoUrl)) : null;
+          let vidLink = "";
+          if (ytId) {
+            const slotId = `bday-vp-${key}-${mIdx}`;
+            const label = vid.kind === "compilation"
+              ? `Preview Goal Video (${vid.publisher || "Compilation"})`
+              : vid.kind === "match"
+                ? `Preview Match Highlights`
+                : `Preview Goal Video`;
+            const officialLink = vid.officialUrl
+              ? ` <a href="${esc(vid.officialUrl)}" target="_blank" rel="noopener noreferrer" style="margin-left:12px;font-size:0.9rem;opacity:0.85;">Official link →</a>`
+              : "";
+            const noteText = vid.videoTitle
+              ? `<p style="margin:6px 0 0;font-size:0.85rem;opacity:0.75;">${esc(vid.videoTitle)}${vid.publisher ? ` · ${esc(vid.publisher)}` : ""}</p>`
+              : "";
+            vidLink = `<div style="margin:10px 0 0;">
+          <button type="button" onclick="(function(b){var s=document.getElementById('${slotId}');if(!s)return;if(s.dataset.open==='1'){s.innerHTML='';s.style.display='none';s.dataset.open='0';b.textContent='▶ ${esc(label)}';return;}s.style.display='block';s.dataset.open='1';s.innerHTML='<iframe src=&quot;https://www.youtube-nocookie.com/embed/${esc(ytId)}?rel=0&amp;modestbranding=1&amp;autoplay=1&quot; title=&quot;Ronaldo vs ${esc(m.opponent)}&quot; allow=&quot;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture&quot; allowfullscreen referrerpolicy=&quot;strict-origin-when-cross-origin&quot; style=&quot;width:100%;aspect-ratio:16/9;border:0;border-radius:10px;background:#000;display:block;margin-top:10px;&quot;></iframe>';b.textContent='✕ Close Video Player';})(this)" style="padding:8px 14px;border-radius:8px;border:1px solid var(--brand);background:var(--brand);color:#09090b;font-weight:800;font-size:0.9rem;cursor:pointer;">▶ ${esc(label)}</button>${officialLink}
+          <div id="${slotId}" style="display:none;"></div>${noteText}
+        </div>`;
+          } else if (vid) {
+            vidLink = `<p style="margin:8px 0 0;"><a href="${esc(vid.videoUrl)}" target="_blank" rel="noopener noreferrer" style="font-weight:700;">Watch Goal Clip →</a></p>`;
+          }
           return `<article class="card" style="padding:18px 20px;margin-bottom:14px;">
         <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;align-items:baseline;">
           <h3 style="margin:0;font-size:1.1rem;">${esc(m.team)} vs ${esc(m.opponent)} (${esc(m.score)})</h3>

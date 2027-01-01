@@ -2170,16 +2170,16 @@ function initFanArcade() {
   const rouletteDisplay = document.getElementById("arcade-roulette-display");
 
   const LEGENDARY_GOALS = [
-    { num: 1, date: "2002-10-07", year: 2002, opp: "Moreirense", comp: "Primeira Liga", note: "His first senior goal for Sporting CP, aged 17." },
-    { num: 8, date: "2004-06-12", videoUrl: "https://www.uefa.com/uefaeuro/history/video/028e-1b0fdd6660c4-371f1d1129d5-1000--watch-all-14-of-cristiano-ronaldo-s-euro-goals/", year: 2004, opp: "Greece", comp: "European Championship", note: "His first Portugal goal — a towering header at Euro 2004." },
+    { num: 1, date: "2002-10-07", videoUrl: "https://www.youtube.com/watch?v=OBV57bqFvrw", year: 2002, opp: "Moreirense", comp: "Primeira Liga", note: "His first senior goal for Sporting CP, aged 17." },
+    { num: 8, date: "2004-06-12", videoUrl: "https://www.youtube.com/watch?v=JRBpxuznrPw", year: 2004, opp: "Greece", comp: "European Championship", note: "His first Portugal goal — a towering header at Euro 2004." },
     { num: 100, date: "2017-04-12", videoUrl: "https://www.youtube.com/watch?v=aeapZzsujqc", year: 2017, opp: "Bayern Munich", comp: "Champions League", note: "His 100th Champions League goal, in a hat-trick at the Bernabéu." },
     { num: 200, date: "2011-04-16", videoUrl: "https://www.youtube.com/watch?v=aeapZzsujqc", year: 2011, opp: "Barcelona", comp: "Copa del Rey", note: "The header that won the Copa del Rey final — his first Spanish trophy." },
-    { num: 300, date: "2013-09-06", year: 2013, opp: "Northern Ireland", comp: "European Championship Qualifier", note: "Three goals in 15 minutes for Portugal — his first international hat-trick." },
+    { num: 300, date: "2013-09-06", videoUrl: "https://www.youtube.com/watch?v=JRBpxuznrPw", year: 2013, opp: "Northern Ireland", comp: "European Championship Qualifier", note: "Three goals in 15 minutes for Portugal — his first international hat-trick." },
     { num: 400, date: "2014-02-11", videoUrl: "https://www.youtube.com/watch?v=aeapZzsujqc", year: 2014, opp: "Atlético Madrid", comp: "Champions League", note: "The last-gasp extra-time penalty in Lisbon that sealed La Décima." },
-    { num: 500, date: "2015-09-30", videoUrl: "https://www.youtube.com/watch?v=BMzp4Ob2OK8", year: 2015, opp: "Malmö", comp: "Champions League", note: "His 500th career goal, in the season he became the all-time Champions League top scorer." },
-    { num: 700, date: "2019-10-14", year: 2019, opp: "Ukraine", comp: "Nations League", note: "His 700th career goal, in the Nations League campaign he won and topped." },
-    { num: 800, year: 2025, opp: "Al Fateh", comp: "Saudi Pro League", note: "His 800th club goal, for Al Nassr." },
-    { num: 900, date: "2024-09-05", year: 2024, opp: "Croatia", comp: "Nations League", note: "His 900th career goal, converted from the spot in Lisbon." }
+    { num: 500, date: "2015-09-30", videoUrl: "https://www.youtube.com/watch?v=LVDMiG_7EHA", year: 2015, opp: "Malmö", comp: "Champions League", note: "His 500th career goal, in the season he became the all-time Champions League top scorer." },
+    { num: 700, date: "2019-10-14", videoUrl: "https://www.youtube.com/watch?v=JRBpxuznrPw", year: 2019, opp: "Ukraine", comp: "Nations League", note: "His 700th career goal, in the Nations League campaign he won and topped." },
+    { num: 800, videoUrl: "https://www.youtube.com/watch?v=qUFAYud9Q1A", year: 2025, opp: "Al Fateh", comp: "Saudi Pro League", note: "His 800th club goal, for Al Nassr." },
+    { num: 900, date: "2024-09-05", videoUrl: "https://www.youtube.com/watch?v=JRBpxuznrPw", year: 2024, opp: "Croatia", comp: "Nations League", note: "His 900th career goal, converted from the spot in Lisbon." }
   ];
 
   if (spinBtn && rouletteDisplay) {
@@ -5536,14 +5536,16 @@ async function renderBirthday(d) {
     if (v.kind === "season") {
       note = '<p class="bday-media-note">' + String(MEDIA.seasonNote || "").replace("{season}", v.seasonLabel || "") + '</p>';
     } else if (v.kind === "compilation") {
-      note = '<p class="bday-media-note">' + (MEDIA.compilationNote || "") + '</p>';
+      note = '<p class="bday-media-note">' + (MEDIA.compilationNote || "Full team compilation containing this goal.") + '</p>';
+    } else if (v.kind === "match" && v.videoTitle) {
+      note = '<p class="bday-media-note">' + esc(v.videoTitle) + (v.publisher ? ' · ' + esc(v.publisher) : '') + '</p>';
     }
     if (v.description) {
       note += '<p class="bday-media-desc">' + esc(v.description) + '</p>';
     }
     if (id) {
       return '<div class="bday-media-frame"><iframe src="https://www.youtube-nocookie.com/embed/' + id +
-        '" title="Ronaldo goal" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen' +
+        '?rel=0&modestbranding=1" title="' + esc(v.videoTitle || "Cristiano Ronaldo goal") + '" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen' +
         ' referrerpolicy="strict-origin-when-cross-origin" style="width:100%;aspect-ratio:16/9;border:0;background:#000;display:block;"></iframe></div>' + note;
     }
     if (dmId) {
@@ -5622,30 +5624,44 @@ async function renderBirthday(d) {
       }
       if (clipLink) {
         const embeddable = !!mediaHtml(v);
-        const clipUrl = v.videoUrl || "";
-        clipLink.hidden = !clipUrl || embeddable;
+        const officialUrl = v.officialUrl || "";
+        const clipUrl = embeddable ? officialUrl : (v.videoUrl || "");
+        const pubName = embeddable ? (v.officialPublisher || "official site") : (v.publisher || "the publisher");
+        clipLink.hidden = !clipUrl;
         if (!clipLink.hidden) {
           clipLink.href = clipUrl;
-          clipLink.textContent = (MEDIA.watchOn || "Watch on {publisher}").replace("{publisher}", v.publisher || "the publisher");
+          clipLink.textContent = (MEDIA.watchOn || "Watch on {publisher}").replace("{publisher}", pubName);
         }
       }
       if (sourceLine) {
-        sourceLine.textContent = (MEDIA.sourceLine || "").replace("{source}", "cr7allgoals.com");
+        const srcLabel = v.sourceName === "youtube-oembed" ? (v.publisher || "YouTube") : "cr7allgoals.com";
+        sourceLine.textContent = (MEDIA.sourceLine || "").replace("{source}", srcLabel);
       }
 
       if (videoPlayer) {
-        videoPlayer.onerror = () => {
-          if (videoFallback) videoFallback.hidden = false;
-          if (videoBigPlayBtn) videoBigPlayBtn.hidden = true;
-        };
-        videoPlayer.src = v.videoUrl;
-        videoPlayer.load();
-        const playPromise = videoPlayer.play();
-        if (playPromise) {
-          playPromise.catch((err) => {
-            console.log("Autoplay paused by policy:", err);
-            if (videoBigPlayBtn) videoBigPlayBtn.hidden = false;
-          });
+        const isDirectVideo = /\.(mp4|webm)(\?|$)/i.test(String(v.videoUrl || ""));
+        if (isDirectVideo) {
+          videoPlayer.hidden = false;
+          videoPlayer.onerror = () => {
+            if (videoFallback) videoFallback.hidden = false;
+            if (videoBigPlayBtn) videoBigPlayBtn.hidden = true;
+          };
+          videoPlayer.src = v.videoUrl;
+          videoPlayer.load();
+          const playPromise = videoPlayer.play();
+          if (playPromise) {
+            playPromise.catch((err) => {
+              console.log("Autoplay paused by policy:", err);
+              if (videoBigPlayBtn) videoBigPlayBtn.hidden = false;
+            });
+          }
+        } else {
+          // Never feed a YouTube/web URL into <video> (causes instant onerror flash)
+          videoPlayer.onerror = null;
+          videoPlayer.pause();
+          videoPlayer.removeAttribute("src");
+          videoPlayer.load();
+          videoPlayer.hidden = true;
         }
       }
 
