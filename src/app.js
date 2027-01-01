@@ -927,14 +927,15 @@ function ensureDesktopBrandHeader() {
   const wrap = document.querySelector("#main.wrap") || document.querySelector(".wrap");
   if (!wrap) return;
   const curLang = getCurrentLangCode();
+  const gCount = LIVE.goals || 992;
   const searchPrompts = {
-    en: "Search 991 goals, years, rivals…",
-    es: "Buscar 991 goles, años, rivales…",
-    pt: "Buscar 991 gols, anos, rivais…",
-    fr: "Rechercher 991 buts, années, rivaux…",
-    ro: "Caută 991 goluri, ani, rivali…",
-    uz: "991 gol, yil va raqiblarni qidiring…",
-    ar: "ابحث في 991 هدفاً، السنوات، المنافسين…"
+    en: `Search ${gCount} goals, years, rivals…`,
+    es: `Buscar ${gCount} goles, años, rivales…`,
+    pt: `Buscar ${gCount} gols, anos, rivais…`,
+    fr: `Rechercher ${gCount} buts, années, rivaux…`,
+    ro: `Caută ${gCount} goluri, ani, rivali…`,
+    uz: `${gCount} gol, yil va raqiblarni qidiring…`,
+    ar: `ابحث في ${gCount} هدفاً، السنوات، المنافسين…`
   };
   const brandSubs = {
     en: "The Verified Cristiano Ronaldo Statistics &amp; Video Database",
@@ -948,14 +949,13 @@ function ensureDesktopBrandHeader() {
   const actionsHtml = `
     <div class="masthead-actions">
       <button type="button" class="masthead-search-trigger" data-open-cmd aria-label="Quick Search">
-        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7.5"></circle><line x1="20.5" y1="20.5" x2="16.3" y2="16.3"></line></svg>
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7.5"></circle><line x1="20.5" y1="20.5" x2="16.3" y2="16.3"></line></svg>
         <span>${searchPrompts[curLang] || searchPrompts.en}</span>
-        <kbd>⌘K</kbd>
       </button>
-      <span class="masthead-live-pill" title="Latest goal">
-        <span class="live-dot-mini" aria-hidden="true"></span>
-        <span>#<b class="tnum" data-live-goal-num>${LIVE.goals}</b> ▶</span>
-      </span>
+      <a href="${getLangUrl(curLang)}/dashboard" class="masthead-goal-link" title="Latest goal">
+        <span>Goal #<b class="tnum" data-live-goal-num>${gCount}</b></span>
+        <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
     </div>
   `;
   const existing = wrap.querySelector(".desktop-brand-header");
@@ -1870,10 +1870,9 @@ function initPortugalStreamNotification() {
         <div class="arg-banner-info">
           <div class="arg-banner-top">
             <span class="arg-stream-badge">
-              <span class="arg-live-dot" aria-hidden="true"><span class="arg-live-dot-ping"></span><span class="arg-live-dot-core"></span></span>
               <span>${t.badge}</span>
             </span>
-            <span class="arg-stream-feature">⭐ ${t.highlight}</span>
+            <span class="arg-stream-feature">${t.highlight}</span>
           </div>
           <div class="arg-banner-title">${t.matchCardTitle}</div>
           <p class="arg-banner-desc">${t.matchCardDesc}</p>
@@ -1894,10 +1893,9 @@ function initPortugalStreamNotification() {
       alert.innerHTML = `
         <div class="today-arg-stream-top">
           <span class="arg-stream-badge">
-            <span class="arg-live-dot" aria-hidden="true"><span class="arg-live-dot-ping"></span><span class="arg-live-dot-core"></span></span>
             <span>${t.badge}</span>
           </span>
-          <span class="arg-stream-feature">⭐ ${t.highlight}</span>
+          <span class="arg-stream-feature">${t.highlight}</span>
         </div>
         <div class="today-arg-stream-title">${t.matchCardTitle}</div>
         <p class="today-arg-stream-desc">${t.matchCardDesc}</p>
@@ -3808,7 +3806,7 @@ async function renderOnThisDay() {
       error: `Could not load today's match history.`,
       empty: `No match data on record for today.`,
       closestBadge: (d) => `📅 CLOSEST SCORING DAY • ${d} (UTC)`,
-      liveBadge: (d) => `<span class="live-dot pulse"></span> <b>ON THIS DAY • ${d} (UTC)</b>`,
+      liveBadge: (d) => `<b>ON THIS DAY · ${d} (UTC)</b>`,
       headlineClosest: (d, g, nowD, nowM) => `No senior match scheduled today (${nowD} ${nowM} UTC). Closest scoring day: <b>${g} goals</b> on ${d}!`,
       headlineLive: (g, m) => `On this day in history, Cristiano Ronaldo scored <b>${g} goals</b> in <b>${m} match${m > 1 ? "es" : ""}</b>!`,
       btnBday: "🎂 Did Ronaldo score on your birthday?",
@@ -3825,7 +3823,7 @@ async function renderOnThisDay() {
       error: `No se pudo cargar el historial de hoy.`,
       empty: `Sin registros de partidos en esta fecha.`,
       closestBadge: (d) => `📅 DÍA MÁS CERCANO CON GOLES • ${d} (UTC)`,
-      liveBadge: (d) => `<span class="live-dot pulse"></span> <b>UN DÍA COMO HOY • ${d} (UTC)</b>`,
+      liveBadge: (d) => `<b>UN DÍA COMO HOY · ${d} (UTC)</b>`,
       headlineClosest: (d, g, nowD, nowM) => `Sin partidos oficiales disputados hoy (${nowD} ${nowM} UTC). Día más cercano con goles: <b>${g} goles</b> el ${d}.`,
       headlineLive: (g, m) => `Un día como hoy en la historia, Cristiano Ronaldo marcó <b>${g} goles</b> en <b>${m} partido${m > 1 ? "s" : ""}</b>.`,
       btnBday: "🎂 ¿Marcó Ronaldo en tu cumpleaños?",
@@ -3842,7 +3840,7 @@ async function renderOnThisDay() {
       error: `Não foi possível carregar o histórico de hoje.`,
       empty: `Sem dados de jogos nesta data.`,
       closestBadge: (d) => `📅 DIA MAIS PRÓXIMO COM GOLS • ${d} (UTC)`,
-      liveBadge: (d) => `<span class="live-dot pulse"></span> <b>NESTE DIA NA HISTÓRIA • ${d} (UTC)</b>`,
+      liveBadge: (d) => `<b>NESTE DIA NA HISTÓRIA · ${d} (UTC)</b>`,
       headlineClosest: (d, g, nowD, nowM) => `Nenhum jogo sênior disputado hoje (${nowD} ${nowM} UTC). Dia mais próximo com gols: <b>${g} gols</b> em ${d}!`,
       headlineLive: (g, m) => `Neste dia na história, Cristiano Ronaldo marcou <b>${g} gols</b> em <b>${m} partida${m > 1 ? "s" : ""}</b>!`,
       btnBday: "🎂 Marcou Ronaldo no seu aniversário?",
@@ -3859,7 +3857,7 @@ async function renderOnThisDay() {
       error: `Impossible de charger l'historique du jour.`,
       empty: `Aucun match enregistré à cette date.`,
       closestBadge: (d) => `📅 JOUR LE PLUS PROCHE AVEC BUTS • ${d} (UTC)`,
-      liveBadge: (d) => `<span class="live-dot pulse"></span> <b>CE JOUR-LÀ DANS L'HISTOIRE • ${d} (UTC)</b>`,
+      liveBadge: (d) => `<b>CE JOUR-LÀ DANS L'HISTOIRE · ${d} (UTC)</b>`,
       headlineClosest: (d, g, nowD, nowM) => `Pas de match senior aujourd'hui (${nowD} ${nowM} UTC). Date la plus proche : <b>${g} buts</b> le ${d} !`,
       headlineLive: (g, m) => `Ce jour-là dans l'histoire, Cristiano Ronaldo a marqué <b>${g} buts</b> en <b>${m} match${m > 1 ? "s" : ""}</b> !`,
       btnBday: "🎂 Ronaldo a-t-il marqué le jour de votre anniversaire ?",

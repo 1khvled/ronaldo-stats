@@ -16859,3 +16859,170 @@ body[data-page="timeline"] .tl-photo img {
     flex: 0 0 32px !important;
   }
 }
+
+/* ============================================================================
+   9. Site-wide anti-slop cleanup (editorial restraint, zero pulsing/glow slop)
+   ============================================================================ */
+
+/* Calm browser selection & keyboard focus surfaces */
+::selection {
+  background: var(--brand-soft);
+  color: var(--ink);
+}
+:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+h1, h2, h3 {
+  text-wrap: balance;
+}
+.tnum,
+.data-table td,
+.data-table th {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Kill ALL pulsing, blinking, pinging, and glowing animations */
+.live-dot,
+.live-dot-mini,
+.arg-live-dot,
+.arg-live-dot-ping,
+.arg-live-dot-core,
+.ribbon-pulse,
+.nav-badge-hot,
+.pulse,
+[class*="live-dot"],
+[class*="pulse-dot"] {
+  animation: none !important;
+  box-shadow: none !important;
+}
+.arg-live-dot-ping,
+.live-dot-mini {
+  display: none !important;
+}
+.updated-badge .dot {
+  box-shadow: none !important;
+  width: 6px !important;
+  height: 6px !important;
+}
+
+/* Clean masthead search & latest-goal link (no fake ⌘K chip, no pink status pill) */
+.masthead-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-inline-start: auto;
+}
+.masthead-search-trigger {
+  background: var(--surface-solid) !important;
+  border: 1px solid var(--line) !important;
+  border-radius: 8px !important;
+  box-shadow: none !important;
+  color: var(--muted) !important;
+  padding: 8px 14px !important;
+  font-weight: 500 !important;
+}
+.masthead-search-trigger:hover {
+  border-color: var(--ink) !important;
+  color: var(--ink) !important;
+  background: var(--card) !important;
+}
+.masthead-search-trigger kbd {
+  display: none !important;
+}
+.masthead-goal-link,
+.masthead-live-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 13px !important;
+  border-radius: 8px !important;
+  border: 1px solid var(--line) !important;
+  background: var(--card) !important;
+  color: var(--ink) !important;
+  font-family: var(--font-head);
+  font-size: 0.82rem !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  box-shadow: none !important;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+.masthead-goal-link:hover,
+.masthead-live-pill:hover {
+  border-color: var(--brand) !important;
+  color: var(--brand) !important;
+}
+
+/* Eliminate one-sided thick accent bars on rounded boxes (declare uniform hairline border) */
+.community-strip.community-ribbon,
+.callout,
+.note,
+.faq-item[open],
+.tl-card,
+.goat-verdict-box,
+.ground-truth-card {
+  border-inline-start: 1px solid var(--line) !important;
+  border-left: 1px solid var(--line) !important;
+}
+
+/* Quiet sister-site banner — clean flat editorial row, no eyebrow label */
+.sister-ad__eyebrow {
+  display: none !important;
+}
+.sister-ad {
+  border-radius: 10px !important;
+  box-shadow: none !important;
+  background: var(--card) !important;
+  border: 1px solid var(--line) !important;
+}
+
+/* Strip residual zero-offset colored glows across badges, cards, and overlays */
+.badge,
+.pill,
+.id-chip,
+.nav-badge-hot,
+.arg-stream-badge,
+.bday-media-frame,
+.modal-card,
+.admin-kpi-card {
+  box-shadow: none !important;
+}
+.nav-badge-hot {
+  border-radius: 4px !important;
+  font-size: 0.65rem !important;
+  letter-spacing: 0.04em !important;
+}
+
+/* Soft consistent editorial radius on primary content cards */
+.card,
+.kpi,
+.kpi-card,
+.qa,
+.table-card,
+.table-wrap.card,
+.ground-truth-card,
+.bento-profile-card,
+.rivalry-tug-arena,
+.goat-verdict-box,
+.desktop-brand-header {
+  border-radius: 10px !important;
+  box-shadow: none !important;
+}
+
+@media (max-width: 720px) {
+  .masthead-actions {
+    width: 100%;
+    flex-wrap: nowrap;
+  }
+  .masthead-search-trigger {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+  .masthead-search-trigger span {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+}
