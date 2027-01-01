@@ -5536,7 +5536,8 @@ async function renderBirthday(d) {
     if (v.kind === "season") {
       note = '<p class="bday-media-note">' + String(MEDIA.seasonNote || "").replace("{season}", v.seasonLabel || "") + '</p>';
     } else if (v.kind === "compilation") {
-      note = '<p class="bday-media-note">' + (MEDIA.compilationNote || "Full team compilation containing this goal.") + '</p>';
+      const tsHint = v.startLabel ? ' — starts near <strong>' + esc(v.startLabel) + '</strong>' : '';
+      note = '<p class="bday-media-note">' + (MEDIA.compilationNote || "Full team compilation containing this goal.") + tsHint + '</p>';
     } else if (v.kind === "match" && v.videoTitle) {
       note = '<p class="bday-media-note">' + esc(v.videoTitle) + (v.publisher ? ' · ' + esc(v.publisher) : '') + '</p>';
     }
@@ -5544,8 +5545,9 @@ async function renderBirthday(d) {
       note += '<p class="bday-media-desc">' + esc(v.description) + '</p>';
     }
     if (id) {
+      const startParam = Number(v.startSeconds) > 0 ? '&start=' + Math.floor(Number(v.startSeconds)) : '';
       return '<div class="bday-media-frame"><iframe src="https://www.youtube-nocookie.com/embed/' + id +
-        '?rel=0&modestbranding=1" title="' + esc(v.videoTitle || "Cristiano Ronaldo goal") + '" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen' +
+        '?rel=0&modestbranding=1' + startParam + '" title="' + esc(v.videoTitle || "Cristiano Ronaldo goal") + '" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen' +
         ' referrerpolicy="strict-origin-when-cross-origin" style="width:100%;aspect-ratio:16/9;border:0;background:#000;display:block;"></iframe></div>' + note;
     }
     if (dmId) {
