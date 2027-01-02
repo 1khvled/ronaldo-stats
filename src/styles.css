@@ -19228,11 +19228,14 @@ body:has(#mobile-nav-drawer[open]) {
     opacity: 0.78 !important;
   }
 
-  /* Kill leftover coral-red top border / pseudo-bar on mobile Bento, KPIs & Road to 1,000 */
+  /* Kill leftover coral-red top border / pseudo-bar on Bento, KPIs & Road to 1,000 */
+  [data-theme="dark"] #profile.bento-profile-card,
   [data-theme="dark"] .bento-profile-card,
+  [data-theme="dark"] .bento-right-stack #kpis .kpi.kpi-featured,
+  [data-theme="dark"] .bento-right-stack .kpi.kpi-featured,
   [data-theme="dark"] .kpi,
   [data-theme="dark"] .road-1000-card {
-    border-top: 1px solid rgba(255, 255, 255, 0.11) !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.1) !important;
   }
   [data-theme="dark"] .kpi::after,
   [data-theme="dark"] .bento-profile-card::after {
@@ -19270,24 +19273,48 @@ body:has(#mobile-nav-drawer[open]) {
   }
 }
 
+/* Also kill leftover coral-red top border on desktop dark mode */
+[data-theme="dark"] #profile.bento-profile-card,
+[data-theme="dark"] .bento-right-stack #kpis .kpi.kpi-featured,
+[data-theme="dark"] .bento-right-stack .kpi.kpi-featured {
+  border-top: 1px solid rgba(255, 255, 255, 0.095) !important;
+}
+
 @media (max-width: 540px) {
   /* Airy 2x2 club splits grid inside Bento Profile instead of 4 crushed columns */
+  #profile.bento-profile-card .bento-club-splits,
   .bento-club-splits {
     display: grid !important;
     grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
     gap: 8px !important;
   }
+  #profile.bento-profile-card .bento-split-item,
   .bento-split-item {
     padding: 10px 12px !important;
+    border-radius: 10px !important;
   }
+  /* Single-row horizontally swipeable era filter strip (no awkward 3-row wrapping) */
+  [data-theme="dark"] .bento-era-filter,
   .bento-era-filter {
-    border-radius: 14px !important;
-    padding: 6px !important;
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none !important;
+    border-radius: 999px !important;
+    padding: 5px !important;
     gap: 6px !important;
   }
+  [data-theme="dark"] .bento-era-filter::-webkit-scrollbar,
+  .bento-era-filter::-webkit-scrollbar {
+    display: none;
+  }
+  [data-theme="dark"] .bento-era-filter button,
   .bento-era-filter button {
+    flex: 0 0 auto !important;
+    white-space: nowrap !important;
     font-size: 0.78rem !important;
-    padding: 7px 11px !important;
+    padding: 7px 12px !important;
   }
   .rs-vs-pill {
     font-size: 0.74rem !important;
