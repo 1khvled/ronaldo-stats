@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="RonaldoStats R7 Monogram">
+  <title>RonaldoStats</title>
+  <defs>
+    <linearGradient id="rs-tile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#17171D"/>
+      <stop offset="100%" stop-color="#070709"/>
+    </linearGradient>
+    <linearGradient id="rs-stroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F2CE6B" stop-opacity="0.62"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#F2CE6B" stop-opacity="0.32"/>
+    </linearGradient>
+    <linearGradient id="rs-gold" x1="0" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#FCE594"/>
+      <stop offset="52%" stop-color="#F2CE6B"/>
+      <stop offset="100%" stop-color="#CFA033"/>
+    </linearGradient>
+    <radialGradient id="rs-glow" cx="76%" cy="22%" r="68%">
+      <stop offset="0%" stop-color="#F2CE6B" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#F2CE6B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Obsidian broadcast tile matching kinetic stage -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#rs-tile)" stroke="url(#rs-stroke)" stroke-width="1.5"/>
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="13.25" fill="url(#rs-glow)"/>
+
+  <!-- Precision geometric R (pure white, chamfered broadcast corners) -->
+  <path fill="#FFFFFF" fill-rule="evenodd" d="
+    M12 16 H27.2 L32.2 21 V29.6 L27.8 34 L33.2 48 H26.2 L21.4 35.2 H18.4 V48 H12 Z
+    M18.4 21.6 V29.8 H24.8 L26 28.6 V22.8 L24.8 21.6 Z
+  "/>
+
+  <!-- Precision geometric 7 (championship gold, unmistakable athletic angle) -->
+  <path fill="url(#rs-gold)" d="
+    M35 16 H53 V21.8 L42.2 48 H35.2 L45.6 22.2 H35 Z
+  "/>
+
+  <!-- Subtle kinetic bottom accent hairline -->
+  <rect x="12" y="52.5" width="41" height="1.5" rx="0.75" fill="url(#rs-gold)" opacity="0.35"/>
+</svg>

@@ -831,7 +831,7 @@ function ensureMobileMenuDrawer() {
     <div class="mobile-drawer-sheet">
       <div class="mobile-drawer-header">
         <div class="mobile-drawer-brand">
-          <img src="/img/logo-cr7.webp" alt="RonaldoStats Logo" width="28" height="28" style="object-fit:contain;border-radius:4px;flex:0 0 28px;"/>
+          <img src="/img/logo-ronaldostats.svg" alt="RonaldoStats Logo" width="28" height="28" style="object-fit:contain;border-radius:4px;flex:0 0 28px;"/>
           <span>${txt.menuTitle}</span>
         </div>
         <button type="button" class="mobile-drawer-close" id="mobile-drawer-close-btn" aria-label="${txt.closeMenu}">
@@ -1003,7 +1003,7 @@ function ensureDesktopBrandHeader() {
   brandHeader.className = "desktop-brand-header";
   brandHeader.innerHTML = `
     <a href="${getLangUrl(curLang)}" class="desktop-brand-logo-link" aria-label="RonaldoStats Home">
-      <img src="/img/logo-cr7.webp" alt="RonaldoStats Logo" class="desktop-brand-logo" width="48" height="48" />
+      <img src="/img/logo-ronaldostats.svg" alt="RonaldoStats Logo" class="desktop-brand-logo" width="48" height="48" />
     </a>
     <div class="desktop-brand-titles">
       <div class="desktop-brand-name">Ronaldo<span>Stats</span></div>
@@ -1398,7 +1398,9 @@ function ensureDesktopBrandHeader() {
           stage.style.setProperty("--spot-y", `${py.toFixed(1)}%`);
           const rx = ((py - 50) / 50) * -1.4;
           const ry = ((px - 50) / 50) * 1.8;
-          stage.style.transform = `perspective(1200px) rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg)`;
+          if (!stage.classList.contains("has-clip")) {
+            stage.style.transform = `perspective(1200px) rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg)`;
+          }
           wm.style.transform = `translate3d(${((px - 50) * -0.22).toFixed(1)}px, ${((py - 50) * -0.14).toFixed(1)}px, 0)`;
         });
         stage.addEventListener("pointerleave", () => {
@@ -1412,6 +1414,65 @@ function ensureDesktopBrandHeader() {
       document.addEventListener("DOMContentLoaded", mount, { once: true });
     } else {
       mount();
+    }
+  } catch (_) {}
+})();
+
+/* ============ SITE-WIDE BROADCAST SPOTLIGHT & SCROLL REVEALS ============ */
+(function initBroadcastMotion() {
+  try {
+    if (typeof window === "undefined" || typeof document === "undefined") return;
+    const reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const fine = window.matchMedia && window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+
+    if (fine && !reduced) {
+      const SPOT_SEL = ".kpi, .link-card, .bento-profile-card, .road-1000-card, .support-card, .seo-topic-card";
+      let raf = 0, lastEv = null;
+      const update = () => {
+        raf = 0;
+        const e = lastEv;
+        if (!e || !e.target || typeof e.target.closest !== "function") return;
+        const card = e.target.closest(SPOT_SEL);
+        if (!card) return;
+        const r = card.getBoundingClientRect();
+        if (!r.width || !r.height) return;
+        card.style.setProperty("--mx", `${(((e.clientX - r.left) / r.width) * 100).toFixed(1)}%`);
+        card.style.setProperty("--my", `${(((e.clientY - r.top) / r.height) * 100).toFixed(1)}%`);
+      };
+      document.addEventListener("pointermove", (e) => {
+        lastEv = e;
+        if (!raf) raf = requestAnimationFrame(update);
+      }, { passive: true });
+    }
+
+    if (!reduced && typeof IntersectionObserver !== "undefined") {
+      const setupReveals = () => {
+        const targets = document.querySelectorAll(
+          ".road-1000-card, .career-gallery, .ground-truth-card, .explore, .support-card, .faq-section, .seo-analytical-index"
+        );
+        if (!targets.length) return;
+        const vh = window.innerHeight || 900;
+        const io = new IntersectionObserver((entries) => {
+          for (const entry of entries) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-in");
+              io.unobserve(entry.target);
+            }
+          }
+        }, { rootMargin: "0px 0px -40px 0px", threshold: 0.04 });
+
+        targets.forEach((node) => {
+          const rect = node.getBoundingClientRect();
+          if (rect.top < vh * 0.95) return;
+          node.classList.add("rs-reveal");
+          io.observe(node);
+        });
+      };
+      if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", setupReveals, { once: true });
+      } else {
+        setTimeout(setupReveals, 120);
+      }
     }
   } catch (_) {}
 })();
@@ -2984,7 +3045,7 @@ function initLanguageAndMobileTopBar() {
           const mark = railBadge.querySelector(".rail-mark");
           if (mark) {
             const logoImg = document.createElement("img");
-            logoImg.src = "/img/logo-cr7.webp";
+            logoImg.src = "/img/logo-ronaldostats.svg";
             logoImg.alt = "RonaldoStats";
             logoImg.className = "rail-mark-logo";
             logoImg.width = 36;
@@ -3010,7 +3071,7 @@ function initLanguageAndMobileTopBar() {
       mobileTopBar.setAttribute("aria-label", "Mobile navigation header");
       mobileTopBar.innerHTML = `
         <a href="${getLangUrl(curLangCode)}" class="mobile-topbar-brand" aria-label="RonaldoStats">
-          <img src="/img/logo-cr7.webp" alt="RonaldoStats Logo" width="28" height="28" style="object-fit:contain;border-radius:4px;flex:0 0 28px;"/>
+          <img src="/img/logo-ronaldostats.svg" alt="RonaldoStats Logo" width="28" height="28" style="object-fit:contain;border-radius:4px;flex:0 0 28px;"/>
           <span class="mobile-topbar-title">Ronaldo<b>Stats</b></span>
         </a>
         <div class="mobile-topbar-actions">
