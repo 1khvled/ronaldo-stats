@@ -7525,7 +7525,7 @@
   "pages": [
    "trophies"
   ],
-  "ctx": "35  [Real Madrid 15 · Manchester United 9 · Juventus 5 · Portugal 3.] Ballons d'Or"
+  "ctx": "36  [Real Madrid 15 · Manchester United 9 · Juventus 5 · Portugal 3.] Ballons d'Or"
  },
  "Real Madrid 2009–18 — the Bernabéu presentation and nine years of titles": {
   "count": 1,
@@ -7800,12 +7800,12 @@
   ],
   "ctx": "62  [Ronaldo (+5 hat-tricks)] International Hat-Tricks"
  },
- "Ronaldo (+54 goals, All-Time Record)": {
+ "Ronaldo (+55 goals, All-Time Record)": {
   "count": 1,
   "pages": [
    "ronaldo-vs-messi"
   ],
-  "ctx": "937  [Ronaldo (+54 goals, All-Time Record)] Senior Career Appearances"
+  "ctx": "937  [Ronaldo (+55 goals, All-Time Record)] Senior Career Appearances"
  },
  "Ronaldo (+75 penalties)": {
   "count": 1,
@@ -8414,7 +8414,7 @@
   "pages": [
    "ronaldo-vs-messi"
   ],
-  "ctx": "Ronaldo (+54 goals, All-Time Record)  [Senior Career Appearances] 1,349"
+  "ctx": "Ronaldo (+55 goals, All-Time Record)  [Senior Career Appearances] 1,349"
  },
  "Senior Career Goals": {
   "count": 1,
@@ -8443,7 +8443,7 @@
   "pages": [
    "ronaldo-vs-messi"
   ],
-  "ctx": "Messi (+0.05)  [Senior Team Trophies] 35"
+  "ctx": "Messi (+0.05)  [Senior Team Trophies] 36"
  },
  "Senior Trophies": {
   "count": 1,
@@ -8835,7 +8835,7 @@
   "pages": [
    "trophies"
   ],
-  "ctx": "Career Trophies &amp; Major Honours at a Glance  [Team trophies] 35"
+  "ctx": "Career Trophies &amp; Major Honours at a Glance  [Team trophies] 36"
  },
  "Test Your Cristiano Ronaldo Trophy & Records IQ": {
   "count": 1,
@@ -9280,7 +9280,7 @@
   "ctx": "Scored in the Moscow final for Manchester United before winning four more with Real Madrid.  [UCL Goals] 140"
  },
  "UCL Hub": {
-  "count": 20,
+  "count": 21,
   "pages": [
    "champions-league",
    "dashboard",
@@ -10727,13 +10727,6 @@
    "timeline"
   ],
   "ctx": "His nine years at Real Madrid: 450 goals, 311 in La Liga, four Champions League titles and 18 in the Clásico.  [⭐ Champions League Record] 140 UEFA Champions League goals, 42 assists, and 5 European titles."
- },
- "⭐ UCL Hub": {
-  "count": 1,
-  "pages": [
-   "ronaldo-vs-messi"
-  ],
-  "ctx": "Ronaldo at Real Madrid  [⭐ UCL Hub] Goals by Year"
  },
  "⭐ UEFA Champions League": {
   "count": 2,

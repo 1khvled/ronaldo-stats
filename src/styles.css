@@ -19065,3 +19065,247 @@ html:not([data-theme="dark"]) .rail-nav a[aria-current="page"] .rail-item-meta {
 [data-theme="dark"] .hub-monetize-watch:hover {
   filter: brightness(1.08);
 }
+
+/* ============================================================================
+   15. FULL-SITE MOBILE-FIRST OPTIMIZATION (360px–900px + COARSE TOUCH)
+   Unifies mobile topbar, bottom tab bar, drawer, bento cards, kinetic stages,
+   touch targets, iOS zoom prevention & footer spacing across EVERY page.
+   ============================================================================ */
+
+/* Prevent dual scrollbars when mobile drawer is open */
+body:has(#mobile-nav-drawer[open]) {
+  overflow: hidden !important;
+}
+
+/* Mobile Top Header Bar — obsidian + championship gold wordmark */
+[data-theme="dark"] .mobile-topbar,
+[data-theme="dark"] .mobile-header {
+  background: rgba(7, 7, 9, 0.94) !important;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.085) !important;
+}
+.mobile-topbar-brand,
+.mobile-brand-text,
+.mobile-drawer-brand span {
+  font-family: var(--font-display) !important;
+  font-size: 1.32rem !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.025em !important;
+  text-transform: uppercase !important;
+}
+[data-theme="dark"] .mobile-topbar-brand b,
+[data-theme="dark"] .mobile-brand-text b,
+[data-theme="dark"] .mobile-drawer-brand b {
+  color: #f2ce6b !important;
+}
+
+/* Mobile Drawer — complete obsidian + gold redesign */
+[data-theme="dark"] .mobile-drawer-sheet {
+  background: #070709 !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+[data-theme="dark"] .mobile-drawer-header {
+  background: #070709 !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+[data-theme="dark"] .mobile-drawer-stats-card {
+  background: #0e0e13 !important;
+  border: 1px solid rgba(255, 255, 255, 0.09) !important;
+  border-radius: 14px !important;
+}
+[data-theme="dark"] .mobile-drawer-stat .num {
+  font-family: var(--font-display) !important;
+  font-size: 1.65rem !important;
+  line-height: 1 !important;
+  color: #ffffff !important;
+}
+[data-theme="dark"] .mobile-drawer-stat:first-child .num {
+  color: #f2ce6b !important;
+}
+[data-theme="dark"] .mobile-drawer-search {
+  background: #111116 !important;
+  border: 1px solid rgba(255, 255, 255, 0.13) !important;
+  border-radius: 999px !important;
+  color: rgba(244, 244, 242, 0.72) !important;
+  min-height: 44px !important;
+}
+[data-theme="dark"] .mobile-drawer-link {
+  background: #0d0d12 !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-radius: 12px !important;
+  min-height: 46px !important;
+}
+[data-theme="dark"] .mobile-drawer-link .drawer-badge {
+  white-space: nowrap !important;
+  flex-shrink: 0 !important;
+  background: rgba(242, 206, 107, 0.12) !important;
+  color: #f2ce6b !important;
+  border: 1px solid rgba(242, 206, 107, 0.25) !important;
+  border-radius: 999px !important;
+}
+[data-theme="dark"] .mobile-drawer-link.on {
+  background: #f2ce6b !important;
+  border-color: #f2ce6b !important;
+  color: #09090b !important;
+  font-weight: 800 !important;
+}
+[data-theme="dark"] .mobile-drawer-link.on svg {
+  stroke: #09090b !important;
+  color: #09090b !important;
+}
+[data-theme="dark"] .mobile-drawer-link.on .drawer-badge {
+  background: rgba(9, 9, 11, 0.16) !important;
+  color: #09090b !important;
+  border-color: transparent !important;
+}
+[data-theme="dark"] .mobile-drawer-btn,
+[data-theme="dark"] .mobile-drawer-x-btn {
+  background: #0e0e13 !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  border-radius: 999px !important;
+  color: #f5f5f4 !important;
+  min-height: 44px !important;
+}
+
+@media (max-width: 900px) {
+  /* Bottom Fixed Mobile Tab Bar — obsidian + gold active + zero truncation */
+  [data-theme="dark"] .rail,
+  [data-theme="dark"] aside.rail {
+    background: rgba(7, 7, 9, 0.96) !important;
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-top: 1px solid rgba(255, 255, 255, 0.1) !important;
+    padding-bottom: env(safe-area-inset-bottom, 0px) !important;
+  }
+  .rail nav a .rail-link-text,
+  .rail nav button .rail-link-text {
+    font-size: 0.62rem !important;
+    letter-spacing: -0.02em !important;
+    white-space: nowrap !important;
+    overflow: visible !important;
+    text-overflow: clip !important;
+  }
+  [data-theme="dark"] .rail nav a.on,
+  [data-theme="dark"] .rail nav a[aria-current="page"] {
+    background: rgba(242, 206, 107, 0.1) !important;
+    color: #f2ce6b !important;
+    box-shadow: inset 0 2.5px 0 #f2ce6b !important;
+    border-color: transparent !important;
+  }
+  [data-theme="dark"] .rail nav a.on svg,
+  [data-theme="dark"] .rail nav a[aria-current="page"] svg {
+    color: #f2ce6b !important;
+    stroke: #f2ce6b !important;
+  }
+
+  /* Ensure footer never sits hidden underneath the fixed bottom tab bar */
+  .site-footer,
+  footer {
+    padding-bottom: calc(82px + env(safe-area-inset-bottom, 0px)) !important;
+  }
+
+  /* Footer language pills breathing room */
+  .footer-langs {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 8px !important;
+  }
+  .footer-langs a {
+    margin: 0 !important;
+    padding: 7px 12px !important;
+  }
+
+  /* Tuck floating Back-to-Top neatly above bottom bar */
+  .back-to-top,
+  #back-to-top,
+  .scroll-top-btn {
+    bottom: calc(68px + env(safe-area-inset-bottom, 0px)) !important;
+    right: 12px !important;
+    width: 38px !important;
+    height: 38px !important;
+    border-radius: 50% !important;
+    opacity: 0.78 !important;
+  }
+
+  /* Kill leftover coral-red top border / pseudo-bar on mobile Bento, KPIs & Road to 1,000 */
+  [data-theme="dark"] .bento-profile-card,
+  [data-theme="dark"] .kpi,
+  [data-theme="dark"] .road-1000-card {
+    border-top: 1px solid rgba(255, 255, 255, 0.11) !important;
+  }
+  [data-theme="dark"] .kpi::after,
+  [data-theme="dark"] .bento-profile-card::after {
+    display: none !important;
+  }
+  [data-theme="dark"] .road-1000-pin {
+    transform: translateX(-88%) !important;
+  }
+
+  /* Tighter, cleaner mobile stage spacing */
+  .rs-stage,
+  .bd-hero-stage {
+    padding: 18px 16px 16px !important;
+    border-radius: 14px !important;
+  }
+  .rs-stage-portrait-bar {
+    flex-wrap: wrap !important;
+    gap: 8px !important;
+  }
+  .rs-stage-actions {
+    gap: 8px !important;
+  }
+  .rs-play-btn,
+  .rs-clip-btn,
+  .rs-watch-btn,
+  .bd-btn,
+  .bd-btn-ghost {
+    min-height: 42px !important;
+  }
+  /* Prevent iOS Safari auto-zoom on form selects & inputs */
+  select,
+  input[type="text"],
+  input[type="search"] {
+    font-size: 16px !important;
+  }
+}
+
+@media (max-width: 540px) {
+  /* Airy 2x2 club splits grid inside Bento Profile instead of 4 crushed columns */
+  .bento-club-splits {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 8px !important;
+  }
+  .bento-split-item {
+    padding: 10px 12px !important;
+  }
+  .bento-era-filter {
+    border-radius: 14px !important;
+    padding: 6px !important;
+    gap: 6px !important;
+  }
+  .bento-era-filter button {
+    font-size: 0.78rem !important;
+    padding: 7px 11px !important;
+  }
+  .rs-vs-pill {
+    font-size: 0.74rem !important;
+    padding: 7px 11px !important;
+  }
+}
+
+/* Bigger touch-friendly slider thumb on phones/tablets */
+@media (pointer: coarse) {
+  .rs-scrub {
+    height: 6px !important;
+  }
+  .rs-scrub::-webkit-slider-thumb {
+    width: 24px !important;
+    height: 24px !important;
+  }
+  .rs-scrub::-moz-range-thumb {
+    width: 24px !important;
+    height: 24px !important;
+  }
+}

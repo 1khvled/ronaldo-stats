@@ -711,63 +711,63 @@ function ensureMobileMenuDrawer() {
       menuTitle: "Ronaldo<b>Stats</b> Menu",
       statGoals: "Total Goals", statApps: "Senior Apps", statTrophies: "Trophies", statBallons: "Ballons d'Or",
       catCore: "Core Hubs", catMatch: "Matchups & Tournaments", catHistory: "Historical Analysis",
-      home: "Career Home & Stats", dashboard: "Deep Stats & Analytics", goalsByYear: "Goals by Calendar Year", goalsBySeason: "Goals by Season",
-      vsMessi: "Ronaldo vs Messi", realMadrid: "Real Madrid years", championsLeague: "Champions League Hub",
-      timeline: "Career Timeline & Photos", trophies: "All 35 Trophies & Awards", gear: "Ronaldo Gear",
+      home: "Career Home & Stats", birthday: "Birthday Goal Finder", dashboard: "Deep Stats & Analytics", goalsByYear: "Goals by Calendar Year", goalsBySeason: "Goals by Season",
+      vsMessi: "Ronaldo vs Messi", realMadrid: "Real Madrid Years", championsLeague: "Champions League Hub",
+      timeline: "Career Timeline & Photos", trophies: `All ${LIVE.trophies} Trophies & Awards`, gear: "Ronaldo Gear",
       toggleTheme: "Toggle Dark / Light", closeMenu: "Close menu", search: "Quick search", changeLang: "Change language"
     },
     es: {
       menuTitle: "Menú Ronaldo<b>Stats</b>",
       statGoals: "Goles Totales", statApps: "Partidos", statTrophies: "Títulos", statBallons: "Balones de Oro",
       catCore: "Centros principales", catMatch: "Enfrentamientos y torneos", catHistory: "Análisis histórico",
-      home: "Inicio y Estadísticas", dashboard: "Panel de Análisis Avanzado", goalsByYear: "Goles por Año Calendario", goalsBySeason: "Goles por Temporada",
+      home: "Inicio y Estadísticas", birthday: "Goles en tu Cumpleaños", dashboard: "Panel de Análisis Avanzado", goalsByYear: "Goles por Año Calendario", goalsBySeason: "Goles por Temporada",
       vsMessi: "Ronaldo vs Messi", realMadrid: "Años en el Real Madrid", championsLeague: "Hub de la Champions League",
-      timeline: "Línea de Tiempo y Fotos", trophies: "Los 35 Títulos y Premios", gear: "Equipación de Ronaldo",
+      timeline: "Línea de Tiempo y Fotos", trophies: `Los ${LIVE.trophies} Títulos y Premios`, gear: "Equipación de Ronaldo",
       toggleTheme: "Cambiar Tema", closeMenu: "Cerrar menú", search: "Búsqueda rápida", changeLang: "Cambiar idioma"
     },
     pt: {
       menuTitle: "Menu Ronaldo<b>Stats</b>",
       statGoals: "Total de Gols", statApps: "Partidas", statTrophies: "Títulos", statBallons: "Bolas de Ouro",
       catCore: "Hubs principais", catMatch: "Confrontos e torneios", catHistory: "Análise histórica",
-      home: "Início e Estatísticas", dashboard: "Painel de Análise", goalsByYear: "Gols por Ano Calendário", goalsBySeason: "Gols por Temporada",
+      home: "Início e Estatísticas", birthday: "Gols no Seu Aniversário", dashboard: "Painel de Análise", goalsByYear: "Gols por Ano Calendário", goalsBySeason: "Gols por Temporada",
       vsMessi: "Ronaldo vs Messi", realMadrid: "Anos no Real Madrid", championsLeague: "Hub da Champions League",
-      timeline: "Linha do Tempo e Fotos", trophies: "Todos os 35 Títulos", gear: "Equipamento Ronaldo",
+      timeline: "Linha do Tempo e Fotos", trophies: `Todos os ${LIVE.trophies} Títulos`, gear: "Equipamento Ronaldo",
       toggleTheme: "Alternar Tema", closeMenu: "Fechar menu", search: "Busca rápida", changeLang: "Mudar idioma"
     },
     fr: {
       menuTitle: "Menu Ronaldo<b>Stats</b>",
       statGoals: "Total de Buts", statApps: "Matchs", statTrophies: "Trophées", statBallons: "Ballons d'Or",
       catCore: "Hubs principaux", catMatch: "Confrontations et tournois", catHistory: "Analyse historique",
-      home: "Accueil & Statistiques", dashboard: "Tableau de Bord & Analyses", goalsByYear: "Buts par Année Civile", goalsBySeason: "Buts par Saison",
+      home: "Accueil & Statistiques", birthday: "Buts Anniversaire", dashboard: "Tableau de Bord & Analyses", goalsByYear: "Buts par Année Civile", goalsBySeason: "Buts par Saison",
       vsMessi: "Ronaldo vs Messi", realMadrid: "Années au Real Madrid", championsLeague: "Hub Ligue des Champions",
-      timeline: "Chronologie & Photos", trophies: "Tous les 35 Trophées", gear: "Équipement Ronaldo",
+      timeline: "Chronologie & Photos", trophies: `Tous les ${LIVE.trophies} Trophées`, gear: "Équipement Ronaldo",
       toggleTheme: "Basculer le Thème", closeMenu: "Fermer le menu", search: "Recherche rapide", changeLang: "Changer de langue"
     },
     ro: {
       menuTitle: "Meniu Ronaldo<b>Stats</b>",
       statGoals: "Total Goluri", statApps: "Meciuri", statTrophies: "Trofee", statBallons: "Baloane de Aur",
       catCore: "Huburi principale", catMatch: "Confruntări și turnee", catHistory: "Analiză istorică",
-      home: "Acasă și Statistici Carieră", dashboard: "Panou de Analiză Avansată", goalsByYear: "Goluri pe An Calendaristic", goalsBySeason: "Goluri pe Sezon",
+      home: "Acasă și Statistici Carieră", birthday: "Goluri de Ziua Ta", dashboard: "Panou de Analiză Avansată", goalsByYear: "Goluri pe An Calendaristic", goalsBySeason: "Goluri pe Sezon",
       vsMessi: "Ronaldo vs Messi", realMadrid: "Anii la Real Madrid", championsLeague: "Hub Champions League",
-      timeline: "Cronologie și Fotografii", trophies: "Toate cele 35 de Trofee", gear: "Echipament Ronaldo",
+      timeline: "Cronologie și Fotografii", trophies: `Toate cele ${LIVE.trophies} de Trofee`, gear: "Echipament Ronaldo",
       toggleTheme: "Comutare Temă", closeMenu: "Închide meniul", search: "Căutare rapidă", changeLang: "Schimbă limba"
     },
     uz: {
       menuTitle: "Ronaldo<b>Stats</b> Menyu",
       statGoals: "Jami Gollar", statApps: "O'yinlar", statTrophies: "Sovrinlar", statBallons: "Oltin To'plar",
       catCore: "Asosiy bo'limlar", catMatch: "To'qnashuvlar va turnirlar", catHistory: "Tarixiy tahlil",
-      home: "Asosiy va Statistika", dashboard: "Tahliliy Panel", goalsByYear: "Yillar Bo'yicha Gollar", goalsBySeason: "Mavsumlar Bo'yicha Gollar",
+      home: "Asosiy va Statistika", birthday: "Tugʻilgan kun gollari", dashboard: "Tahliliy Panel", goalsByYear: "Yillar Bo'yicha Gollar", goalsBySeason: "Mavsumlar Bo'yicha Gollar",
       vsMessi: "Ronaldo vs Messi", realMadrid: "Real Madrid Yillari", championsLeague: "Chempionlar Ligasi Xabi",
-      timeline: "Xronologiya va Suratlar", trophies: "Barcha 35 ta Sovrin", gear: "Ronaldo Jihozlari",
+      timeline: "Xronologiya va Suratlar", trophies: `Barcha ${LIVE.trophies} ta Sovrin`, gear: "Ronaldo Jihozlari",
       toggleTheme: "Rejimni O'zgartirish", closeMenu: "Menyu yopish", search: "Tezkor qidiruv", changeLang: "Tilni o'zgartirish"
     },
     ar: {
       menuTitle: "قائمة Ronaldo<b>Stats</b>",
       statGoals: "إجمالي الأهداف", statApps: "المباريات الرسمية", statTrophies: "الألقاب", statBallons: "الكرة الذهبية",
       catCore: "المراكز الرئيسية", catMatch: "المواجهات والبطولات", catHistory: "التحليل التاريخي",
-      home: "الرئيسية والإحصائيات", dashboard: "لوحة الإحصائيات الشاملة", goalsByYear: "الأهداف حسب السنة", goalsBySeason: "الأهداف حسب الموسم",
+      home: "الرئيسية والإحصائيات", birthday: "أهداف يوم ميلادك", dashboard: "لوحة الإحصائيات الشاملة", goalsByYear: "الأهداف حسب السنة", goalsBySeason: "الأهداف حسب الموسم",
       vsMessi: "رونالدو ضد ميسي", realMadrid: "سنوات ريال مدريد", championsLeague: "دوري أبطال أوروبا",
-      timeline: "المسيرة والصور", trophies: "جميع البطولات الـ 35", gear: "معدات رونالدو",
+      timeline: "المسيرة والصور", trophies: `جميع البطولات الـ ${LIVE.trophies}`, gear: "معدات رونالدو",
       toggleTheme: "تبديل المظهر", closeMenu: "إغلاق القائمة", search: "بحث سريع", changeLang: "تغيير اللغة"
     }
   };
@@ -783,24 +783,25 @@ function ensureMobileMenuDrawer() {
       title: txt.catCore,
       items: [
         { href: getLangUrl(curLangCode), label: txt.home, badge: `${n(LIVE.goals)}`, icon: `<svg viewBox="0 0 24 24"><path d="M3 11.5 12 3l9 8.5"></path><path d="M5.5 10.5V21h5v-6h3v6h5V10.5"></path></svg>` },
-        { href: `/${L}/dashboard`, label: txt.dashboard, badge: "Hub", icon: `<svg viewBox="0 0 24 24"><path d="M3.5 20.5h17"></path><path d="M6.5 20v-7M12 20V5M17.5 20v-10"></path></svg>` },
-        { href: `/${L}/goalsbyyear`, label: txt.goalsByYear, badge: "69 in 2013", icon: `<svg viewBox="0 0 24 24"><rect height="15.5" rx="2.5" width="17" x="3.5" y="5"></rect><path d="M3.5 10h17M8 2.8V6.5M16 2.8V6.5"></path></svg>` },
-        { href: `/${L}/goalsbyseason`, label: txt.goalsBySeason, badge: "25 Yrs", icon: `<svg viewBox="0 0 24 24"><rect height="7.5" rx="1.5" width="7.5" x="3.5" y="3.5"></rect><rect height="7.5" rx="1.5" width="7.5" x="13" y="3.5"></rect><rect height="7.5" rx="1.5" width="7.5" x="3.5" y="13"></rect><rect height="7.5" rx="1.5" width="7.5" x="13" y="13"></rect></svg>` }
+        { href: `/en/birthday`, label: txt.birthday, badge: "366D", icon: `<svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"></rect><path d="M3.5 10h17M8 2.8V6.5M16 2.8V6.5M9.5 15l1.8 1.8 3.5-3.6"></path></svg>` },
+        { href: `/${L}/dashboard`, label: txt.dashboard, badge: "Lab", icon: `<svg viewBox="0 0 24 24"><path d="M3.5 20.5h17"></path><path d="M6.5 20v-7M12 20V5M17.5 20v-10"></path></svg>` },
+        { href: `/${L}/goalsbyyear`, label: txt.goalsByYear, badge: "69G Peak", icon: `<svg viewBox="0 0 24 24"><rect height="15.5" rx="2.5" width="17" x="3.5" y="5"></rect><path d="M3.5 10h17M8 2.8V6.5M16 2.8V6.5"></path></svg>` },
+        { href: `/${L}/goalsbyseason`, label: txt.goalsBySeason, badge: "27 Yrs", icon: `<svg viewBox="0 0 24 24"><rect height="7.5" rx="1.5" width="7.5" x="3.5" y="3.5"></rect><rect height="7.5" rx="1.5" width="7.5" x="13" y="3.5"></rect><rect height="7.5" rx="1.5" width="7.5" x="3.5" y="13"></rect><rect height="7.5" rx="1.5" width="7.5" x="13" y="13"></rect></svg>` }
       ]
     },
     {
       title: txt.catMatch,
       items: [
-        { href: `/${L}/ronaldo-vs-messi`, label: txt.vsMessi, badge: "GOAT", icon: `<svg viewBox="0 0 24 24"><path d="M16 16v1a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h11a2 2 0 0 1 2 2v1"></path><path d="M18 8l4 4-4 4"></path></svg>` },
-        { href: `/${L}/real-madrid`, label: txt.realMadrid, badge: "450 Goals", icon: `<svg viewBox="0 0 24 24"><path d="M14.5 17.5 3 6V3h3l11.5 11.5"></path><path d="m13 19 6-6"></path><path d="m16 16 4 4"></path><path d="m19 21 2-2"></path></svg>` },
-        { href: `/${L}/champions-league`, label: txt.championsLeague, badge: "140 Goals", icon: `<svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>` }
+        { href: `/${L}/ronaldo-vs-messi`, label: txt.vsMessi, badge: "H2H", icon: `<svg viewBox="0 0 24 24"><path d="M16 16v1a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h11a2 2 0 0 1 2 2v1"></path><path d="M18 8l4 4-4 4"></path></svg>` },
+        { href: `/${L}/real-madrid`, label: txt.realMadrid, badge: "450G", icon: `<svg viewBox="0 0 24 24"><path d="M14.5 17.5 3 6V3h3l11.5 11.5"></path><path d="m13 19 6-6"></path><path d="m16 16 4 4"></path><path d="m19 21 2-2"></path></svg>` },
+        { href: `/${L}/champions-league`, label: txt.championsLeague, badge: "140G", icon: `<svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>` }
       ]
     },
     {
       title: txt.catHistory,
       items: [
-        { href: `/${L}/timeline`, label: txt.timeline, badge: "2002–26", icon: `<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 7.5V12l3 2"></path></svg>` },
-        { href: `/${L}/trophies`, label: txt.trophies, badge: "35", icon: `<svg viewBox="0 0 24 24"><path d="M8 3.5h8V9a4 4 0 0 1-8 0V3.5Z"></path><path d="M8 5H4.5A1.5 1.5 0 0 0 6 10H8M16 5h3.5A1.5 1.5 0 0 1 18 10h-2M12 13v3.5M8.5 20.5h7M10 16.5h4V20h-4z"></path></svg>` },
+        { href: `/${L}/timeline`, label: txt.timeline, badge: "02–26", icon: `<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 7.5V12l3 2"></path></svg>` },
+        { href: `/${L}/trophies`, label: txt.trophies, badge: `${LIVE.trophies}`, icon: `<svg viewBox="0 0 24 24"><path d="M8 3.5h8V9a4 4 0 0 1-8 0V3.5Z"></path><path d="M8 5H4.5A1.5 1.5 0 0 0 6 10H8M16 5h3.5A1.5 1.5 0 0 1 18 10h-2M12 13v3.5M8.5 20.5h7M10 16.5h4V20h-4z"></path></svg>` },
         { href: `/${L}/gear`, label: txt.gear, badge: "CR7", icon: `<svg viewBox="0 0 24 24"><path d="M14.5 17.5 3 6V3h3l11.5 11.5"></path><path d="m13 19 6-6"></path><path d="m16 16 4 4"></path><path d="m19 21 2-2"></path></svg>` }
       ]
     }
@@ -860,9 +861,8 @@ function ensureMobileMenuDrawer() {
           </button>
         </div>
         <div class="mobile-drawer-social">
-          <a href="https://x.com/messistat1" target="_blank" rel="noopener noreferrer" class="mobile-drawer-x-btn" aria-label="Follow RonaldoStats on X">
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 24.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-            <span>Follow @messistat1 on X</span>
+          <a href="https://ronaldomessistats.substack.com" target="_blank" rel="noopener noreferrer" class="mobile-drawer-x-btn" aria-label="Follow RonaldoStats on Substack">
+            <span>Follow RonaldoStats on Substack →</span>
           </a>
         </div>
       </div>
