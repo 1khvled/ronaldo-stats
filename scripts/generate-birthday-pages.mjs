@@ -204,17 +204,17 @@ const BDAY_CSS = `<style>
 .bd-top-card:hover{border-color:var(--ink);transform:translateY(-1px)}
 .bd-top-date{font-family:var(--font-head);font-weight:800;font-size:.94rem}
 .bd-top-sub{font-size:.76rem;color:var(--muted)}
-.bd-top-num{font-family:var(--font-head);font-size:1.25rem;font-weight:800;color:var(--brand);font-variant-numeric:tabular-nums}
+.bd-top-num{font-family:var(--font-display,var(--font-head));font-size:1.5rem;font-weight:800;color:var(--gold,#f2ce6b);font-variant-numeric:tabular-nums}
 
 .bd-related{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 
-[data-theme="dark"] .bd-t0{background:#1a1e24;color:#626a75}
-[data-theme="dark"] .bd-t1{background:#1d3547;color:#a8d4f0}
-[data-theme="dark"] .bd-t2{background:#234c6e;color:#e6f4ff}
-[data-theme="dark"] .bd-t3{background:#28488a;color:#fff}
-[data-theme="dark"] .bd-t4{background:#c81d25;color:#fff}
-[data-theme="dark"] .bd-goal-pill{background:rgba(14,122,79,.22);color:#6ef2bb}
-[data-theme="dark"] .bd-goal-pill.is-hat{background:rgba(242,206,107,.16);color:#f2ce6b}
+[data-theme="dark"] .bd-t0{background:#121217;color:#585863}
+[data-theme="dark"] .bd-t1{background:#241e11;color:#d6b96d}
+[data-theme="dark"] .bd-t2{background:#4f3e17;color:#fae5a2}
+[data-theme="dark"] .bd-t3{background:#9c7a24;color:#ffffff}
+[data-theme="dark"] .bd-t4{background:#f2ce6b;color:#09090b}
+[data-theme="dark"] .bd-goal-pill{background:rgba(242,206,107,.14);color:#f2ce6b}
+[data-theme="dark"] .bd-goal-pill.is-hat{background:#f2ce6b;color:#09090b}
 
 @media (max-width:960px){
   .bd-months{grid-template-columns:repeat(2,minmax(0,1fr))}

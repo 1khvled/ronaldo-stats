@@ -18574,3 +18574,80 @@ main h1,
     transition: none !important;
   }
 }
+
+/* --- 13.8 Final Legacy Accent Cleanup (100% Cohesive Obsidian + Gold) --- */
+[data-theme="dark"] .rail-nav a.on,
+[data-theme="dark"] .rail-nav a[aria-current="page"] {
+  background: rgba(242, 206, 107, 0.11) !important;
+  color: #ffffff !important;
+  border-color: rgba(242, 206, 107, 0.3) !important;
+  box-shadow: inset 2.5px 0 0 #f2ce6b !important;
+}
+[data-theme="dark"] .rail-nav a.on::before,
+[data-theme="dark"] .rail-nav a[aria-current="page"]::before {
+  background: #f2ce6b !important;
+}
+[data-theme="dark"] .rail-nav a.on svg,
+[data-theme="dark"] .rail-nav a[aria-current="page"] svg {
+  color: #f2ce6b !important;
+  stroke: #f2ce6b !important;
+}
+[data-theme="dark"] .rail-item-meta.is-live {
+  background: #f2ce6b !important;
+  color: #09090b !important;
+  font-weight: 800 !important;
+  border-color: transparent !important;
+}
+[data-theme="dark"] .rail-lang-tag {
+  background: rgba(242, 206, 107, 0.15) !important;
+  color: #f2ce6b !important;
+  border-radius: 6px !important;
+}
+[data-theme="dark"] .bento-profile-card::after {
+  display: none !important;
+}
+[data-theme="dark"] .identity-kicker {
+  white-space: nowrap !important;
+  font-size: 0.7rem !important;
+}
+[data-theme="dark"] .bento-era-filter {
+  background: #09090b !important;
+  border: 1px solid rgba(255, 255, 255, 0.095) !important;
+  border-radius: 999px !important;
+  padding: 5px !important;
+}
+[data-theme="dark"] .bento-era-filter button {
+  border-radius: 999px !important;
+  color: rgba(244, 244, 242, 0.7) !important;
+  background: transparent !important;
+  border: 1px solid transparent !important;
+  transition: background 150ms ease, color 150ms ease, transform 130ms var(--ease-out) !important;
+}
+[data-theme="dark"] .bento-era-filter button:hover {
+  color: #ffffff !important;
+  background: rgba(255, 255, 255, 0.07) !important;
+}
+[data-theme="dark"] .bento-era-filter button.is-active,
+[data-theme="dark"] .bento-era-filter button.active,
+[data-theme="dark"] .bento-era-filter button[aria-pressed="true"] {
+  background: #f2ce6b !important;
+  color: #09090b !important;
+  border-color: #f2ce6b !important;
+  font-weight: 800 !important;
+}
+[data-theme="dark"] .btn-support.kofi {
+  background: #f2ce6b !important;
+  color: #09090b !important;
+  border: 0 !important;
+  border-radius: 999px !important;
+  font-weight: 800 !important;
+  box-shadow: none !important;
+}
+[data-theme="dark"] .btn-support.kofi:hover {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+}
+[data-theme="dark"] .footer-sponsor-link {
+  border-color: rgba(242, 206, 107, 0.45) !important;
+  color: #f2ce6b !important;
+}
