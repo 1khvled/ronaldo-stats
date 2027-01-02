@@ -1124,7 +1124,7 @@ function ensureDesktopBrandHeader() {
       const eraForYear = (yr) => {
         if (yr <= 2002) return { name: "Sporting CP", crest: "/img/teams/sporting.png", rgb: "34, 197, 94", yt: "OBV57bqFvrw", start: 0, note: "17-year-old breakout in Lisbon — 5 senior goals." };
         if (yr <= 2008) return { name: "Manchester United", crest: "/img/teams/man-utd.png", rgb: "239, 68, 68", yt: "JC90NBGC_bA", start: yr >= 2007 ? 1093 : 158, note: yr === 2008 ? "First Ballon d'Or, UCL & Premier League double." : "Winger to ruthless Premier League finisher." };
-        if (yr <= 2017) return { name: "Real Madrid", crest: "/img/teams/real-madrid.png", rgb: "242, 206, 107", yt: "aeapZzsujqc", start: yr <= 2010 ? 24 : yr <= 2012 ? 1180 : yr <= 2014 ? 2527 : 3895, note: yr === 2013 ? "Peak calendar year: 69 official goals." : yr === 2016 ? "EURO 2016 captain + Champions League." : "Record-shattering Bernabéu prime — 450 in 438." };
+        if (yr <= 2017) return { name: "Real Madrid", crest: "/img/teams/real-madrid.png", rgb: "242, 206, 107", yt: "aeapZzsujqc", start: yr <= 2010 ? 24 : yr <= 2012 ? 1180 : yr <= 2014 ? 2527 : 3895, note: yr === 2013 ? "Peak calendar year: 69 official goals." : yr === 2016 ? "EURO 2016 captain + Champions League." : "Bernabéu prime — 450 goals in 438 games." };
         if (yr === 2018) return { name: "Real Madrid · Juventus", crest: "/img/teams/juventus.png", rgb: "226, 232, 240", yt: "LVDMiG_7EHA", start: 1328, note: "Third straight UCL & Turin bicycle kick." };
         if (yr <= 2020) return { name: "Juventus", crest: "/img/teams/juventus.png", rgb: "226, 232, 240", yt: "wHMvbG3Ox7w", start: yr === 2020 ? 520 : 120, note: yr === 2019 ? "Goal #700 vs Ukraine & Nations League title." : "Back-to-back Serie A titles in Italy." };
         if (yr <= 2022) return { name: "Man Utd · Al Nassr", crest: "/img/teams/man-utd.png", rgb: "239, 68, 68", yt: "JC90NBGC_bA", start: 2716, note: yr === 2021 ? "All-time men's international goal record." : "Old Trafford return before Saudi move." };
@@ -1274,10 +1274,13 @@ function ensureDesktopBrandHeader() {
         if (!clipHost.hidden) {
           clipHost.innerHTML = "";
           clipHost.hidden = true;
+          stage.classList.remove("has-clip");
           clipBtn.querySelector("span").textContent = "Watch Era Clip";
           return;
         }
         const sp = activeEra.start > 0 ? `&start=${activeEra.start}` : "";
+        stage.classList.add("has-clip");
+        stage.style.transform = "";
         clipHost.hidden = false;
         clipHost.innerHTML = `
           <div class="rs-inline-clip-bar">
@@ -1292,6 +1295,7 @@ function ensureDesktopBrandHeader() {
         clipHost.querySelector(".rs-inline-clip-close")?.addEventListener("click", () => {
           clipHost.innerHTML = "";
           clipHost.hidden = true;
+          stage.classList.remove("has-clip");
           clipBtn.querySelector("span").textContent = "Watch Era Clip";
         });
       });
@@ -3577,9 +3581,25 @@ function renderExplore(d, page) {
   // The dictionaries carry the route for one language; force the current
   // language's prefix so a card never links out of the locale.
   const localize = (href) => String(href || "").replace(/^\/(en|es|pt|fr)(?=\/|$)/, "/" + lang);
-  e.innerHTML = list.filter((x) => !skip.includes(x.page))
-    .slice(0, 9)
-    .map((x) => `<a class="link-card" href="${localize(x.href)}"><strong>${esc(x.t)}</strong><span>${esc(x.d(d))}</span></a>`)
+  const stripEmoji = (s) => String(s || "").replace(/^[\p{Extended_Pictographic}\uFE0F\s]+/gu, "").trim();
+  const items = list.filter((x) => !skip.includes(x.page)).slice(0, 9);
+  if (items.length === 5 && !skip.includes("birthday")) {
+    const bdayCard = {
+      en: ["Birthday Goal Finder", "Check all 366 calendar days and watch every official goal Ronaldo scored on your birthday."],
+      es: ["Goles en tu Cumpleaños", "Explora los 366 días del año para ver cada gol oficial de Ronaldo en tu cumpleaños."],
+      pt: ["Gols no Seu Aniversário", "Veja os 366 dias do ano e assista a cada gol oficial de Ronaldo no seu aniversário."],
+      fr: ["Buts le Jour de Votre Anniversaire", "Parcourez les 366 jours pour voir chaque but officiel marqué par Ronaldo ce jour-là."],
+      ro: ["Goluri de Ziua Ta", "Verifică toate cele 366 de zile pentru a vedea golurile marcate de Ronaldo de ziua ta."],
+      uz: ["Tug‘ilgan Kuningizdagi Gollar", "Yilning 366 kunida Ronaldu urgan har bir rasmiy golni tomosha qiling."],
+      ar: ["أهداف يوم ميلادك", "تصفح جميع أيام السنة الـ366 لمشاهدة كل هدف رسمي سجله رونالدو في يوم ميلادك."],
+    }[lang] || ["Birthday Goal Finder", "Check all 366 calendar days and watch every official goal Ronaldo scored on your birthday."];
+    items.push({ href: "/en/birthday", page: "birthday", t: bdayCard[0], d: () => bdayCard[1] });
+  }
+  e.innerHTML = items
+    .map((x) => {
+      const href = x.page === "birthday" ? "/en/birthday" : localize(x.href);
+      return `<a class="link-card" href="${href}"><strong>${esc(stripEmoji(x.t))}</strong><span>${esc(x.d(d))}</span></a>`;
+    })
     .join("");
 }
 function methodHTML(d, extra) {
@@ -6980,6 +7000,7 @@ function fixLocaleLinks() {
     // definition — rewriting them would send the visitor back where they
     // came from, which is exactly what broke the switcher.
     if (a.hasAttribute("data-code")) continue;
+    if (a.hasAttribute("hreflang") || a.closest(".footer-langs")) continue;
     if (a.closest("#lang-modal")) continue;
     if (a.id === "lang-suggest-switch") continue;
     if (a.classList.contains("lang-suggest-btn-primary")) continue;

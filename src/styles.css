@@ -17290,8 +17290,10 @@ h1, h2, h3 {
   border: 1px solid rgba(255, 255, 255, 0.12);
   padding: 26px 28px 24px;
   margin: 0 0 22px;
-  transform-style: preserve-3d;
   transition: transform 280ms var(--ease-out), border-color 300ms ease;
+}
+.rs-stage.has-clip {
+  transform: none !important;
 }
 .rs-stage::before {
   content: "";
@@ -17757,7 +17759,7 @@ h1, h2, h3 {
   position: relative;
   width: 100%;
   aspect-ratio: 16 / 9;
-  max-height: 460px;
+  max-height: 360px;
   border-radius: 12px;
   overflow: hidden;
   background: #000;
@@ -17779,9 +17781,13 @@ h1, h2, h3 {
 /* Fix hero portrait caption wrapping & balanced 3x2 Explore grid */
 .photo-credit {
   white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
   font-size: 0.72rem !important;
+}
+.bento-profile-card .photo-credit {
+  font-size: 0.68rem !important;
+  letter-spacing: -0.015em;
+  overflow: visible !important;
+  text-overflow: clip !important;
 }
 .explore {
   display: grid !important;
