@@ -23,7 +23,7 @@ const distLatestGoalPath = resolve(root, "dist", "data", "latest-goal.json");
 
 const ESPN_ATHLETE_OVERVIEW = "https://site.web.api.espn.com/apis/common/v3/sports/soccer/athletes/22774/overview";
 const ESPN_SAUDI_SCOREBOARD = `https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=${new Date().getFullYear()}&limit=1000`;
-const ESPN_FIFA_SCOREBOARD = "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=2026&limit=1000";
+const ESPN_FIFA_SCOREBOARD = `https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=${new Date().getFullYear()}&limit=1000`;
 const ESPN_SUMMARY_BASE = "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=";
 
 const isCheckOnly = process.argv.includes("--check");
@@ -80,7 +80,7 @@ export async function autoPullLatestGoal() {
   };
   const ronaldoData = existsSync(ronaldoDataJsonPath) ? JSON.parse(readFileSync(ronaldoDataJsonPath, "utf8")) : null;
 
-  const currentGoalNum = latestData.latestGoal?.goalNumber || 986;
+  const currentGoalNum = latestData.latestGoal?.goalNumber || ronaldoData?.totals?.combined?.goals || 992;
   console.log(`Current registered latest goal: Goal #${currentGoalNum} (${latestData.latestGoal?.opponent || "Unknown"})`);
 
   // Fetch overview from ESPN and MLS Scoreboard in parallel

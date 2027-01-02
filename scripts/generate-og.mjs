@@ -23,7 +23,7 @@ if (!existsSync(dataPath)) {
 }
 
 const data = JSON.parse(readFileSync(dataPath, "utf8"));
-const totalGoals = data.totals?.combined?.goals || 991;
+const totalGoals = data.totals?.combined?.goals || 992;
 const totalApps = data.totals?.combined?.appearances || 1348;
 const totalAssists = data.totals?.assists?.official || 261;
 const countryGoals = data.totals?.country?.goals || 146;

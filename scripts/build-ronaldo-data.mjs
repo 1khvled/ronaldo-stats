@@ -488,12 +488,12 @@ const data = {
   calendarYears,
   hatTricks: 67,
   splits: {
-    _note: "Rivalry comparison splits, verified 2026-12-16. Ronaldo: 991 goals, 1,348 appearances, 261 assists, 185 penalties (from 222), 66 direct free kicks, 67 hat-tricks, 35 senior team trophies, 5 Ballons d'Or, 140 Champions League goals (all-time record), 42 Champions League assists (all-time record), 146 goals in 234 caps for Portugal (both all-time records). Messi: 937 goals, 1,184 appearances, 409 assists, 110 penalties, 67 direct free kicks, 62 hat-tricks, 46 senior team trophies, 8 Ballons d'Or, 129 Champions League goals, 21 World Cup goals.",
+    _note: "Rivalry comparison splits reconciled dynamically from clubSeasons/countryYears/trophies/byFinish and public/data/messi.json.",
     ronaldo: {
       worldCup: { goals: 11, apps: 27, koGoals: 1, koAssists: 0 },
       finals: { goals: 24, apps: 41 },
       continental: { goals: 140, apps: 183, assists: 42 },
-      trophies: 35,
+      trophies: trophyCount,
       ballons: 5,
     },
     worldCup: {

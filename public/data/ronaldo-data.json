@@ -1,7 +1,7 @@
 {
   "meta": {
     "status": "CROSS_CHECKED",
-    "updated": "2027-01-01",
+    "updated": "2027-01-02",
     "methodology": "Senior first-team matches only. Club rows follow the Wikipedia career-achievements club season table (league / domestic cup / continental / other), cross-checked against RSSSF, worldfootball.net and Transfermarkt. Portugal rows are parsed directly from the RSSSF appearance list, which supplies both the per-year caps and the competitive-versus-friendly split. Every split in this file is computed from the rows, never typed by hand, so the checksum invariants cannot drift.",
     "verification": [
       "Club season splits: Wikipedia 'List of career achievements by Cristiano Ronaldo' club season table (cites Soccerway and worldfootball.net), fetched 2026-10-19. Rows reconciled to the published per-club totals: Sporting CP 31/5, Manchester United 346/145, Real Madrid 438/450, Juventus 134/101, Al Nassr 166/145.",
@@ -1806,7 +1806,7 @@
   ],
   "hatTricks": 67,
   "splits": {
-    "_note": "Rivalry comparison splits, verified 2026-12-16. Ronaldo: 991 goals, 1,348 appearances, 261 assists, 185 penalties (from 222), 66 direct free kicks, 67 hat-tricks, 35 senior team trophies, 5 Ballons d'Or, 140 Champions League goals (all-time record), 42 Champions League assists (all-time record), 146 goals in 234 caps for Portugal (both all-time records). Messi: 937 goals, 1,184 appearances, 409 assists, 110 penalties, 67 direct free kicks, 62 hat-tricks, 46 senior team trophies, 8 Ballons d'Or, 129 Champions League goals, 21 World Cup goals.",
+    "_note": "Rivalry comparison splits reconciled dynamically from clubSeasons/countryYears/trophies/byFinish and public/data/messi.json.",
     "ronaldo": {
       "worldCup": {
         "goals": 11,
@@ -1823,7 +1823,7 @@
         "apps": 183,
         "assists": 42
       },
-      "trophies": 35,
+      "trophies": 36,
       "ballons": 5
     },
     "worldCup": {

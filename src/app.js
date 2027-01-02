@@ -1178,7 +1178,7 @@ function initInPageSocialBar() {
     return;
   }
 
-  const goalNum = LIVE.lgNum || LIVE.goals || 991;
+  const goalNum = LIVE.lgNum || LIVE.goals || 992;
   const strike = (window.__RS_LIVE_GOAL && window.__RS_LIVE_GOAL.title) || `Al-Nassr 5–3 ${LIVE.lgOpp || "Al Kholood"}`;
   const PUSH_I18N = {
     en: {
@@ -2379,35 +2379,35 @@ function initDedicatedRoulette() {
   let display = document.getElementById("dedicated-roulette-display");
   let loadBtn = document.getElementById("btn-load-roulette-video");
 
+  const gNum = LIVE.goals || 992;
   if (!spinBtn || !display) {
     const recentSec = document.querySelector(".recent-goals-section");
     if (recentSec) {
       const rouletteSec = document.createElement("section");
       rouletteSec.className = "latest-goal-roulette-card";
       rouletteSec.id = "dedicated-roulette-section";
-      rouletteSec.setAttribute("aria-label", "991 Career Goal Roulette");
+      rouletteSec.setAttribute("aria-label", `${gNum} Career Goal Roulette`);
       rouletteSec.innerHTML = `
         <div class="roulette-card-header">
-          <div class="roulette-badge-pill">991-GOAL ROULETTE</div>
+          <div class="roulette-badge-pill">${gNum}-GOAL ROULETTE</div>
           <h2 class="roulette-section-title">Spin a Random Ronaldo Career Goal Highlight</h2>
-          <p class="roulette-section-desc">Spin through all 991 official senior goals across Cristiano Ronaldo's 25-year legendary career. Click to immediately stream and replay the highlight video in the player above!</p>
+          <p class="roulette-section-desc">Spin through all ${gNum} official senior goals across Cristiano Ronaldo's career. Click to preview the highlight video inline.</p>
         </div>
         <div class="roulette-interactive-stage">
           <div class="roulette-highlight-display" id="dedicated-roulette-display">
             <div class="roulette-standby-view">
-              <span class="roulette-standby-icon">⚽</span>
               <div class="roulette-standby-text">
-                <b>991 Senior Goals Available</b>
-                <span>Click the button below to randomly draw a classic milestone, solo stunner, or cup final decider.</span>
+                <b>${gNum} Senior Goals Available</b>
+                <span>Click below to draw a classic milestone, solo strike, or cup final decider.</span>
               </div>
             </div>
           </div>
           <div class="roulette-action-row">
             <button type="button" class="btn-spin-roulette-dedicated" id="btn-spin-dedicated-roulette">
-              <span>Spin 991-Goal Roulette</span>
+              <span>Spin ${gNum}-Goal Roulette</span>
             </button>
             <button type="button" class="btn-load-roulette-video" id="btn-load-roulette-video" style="display:none;">
-              <span>▶ Load in Video Player</span>
+              <span>Load in Video Player</span>
             </button>
           </div>
         </div>
@@ -2424,18 +2424,18 @@ function initDedicatedRoulette() {
   spinBtn.dataset.rouletteInit = "true";
 
   const LEGENDARY_ROULETTE_GOALS = [
-    { num: 1, date: "2002-10-07", year: 2002, team: "Sporting CP", opp: "Moreirense FC", comp: "Primeira Liga", type: "Solo run", score: "3–0", min: "34", note: "First senior goal for Sporting CP, aged 17." },
-    { num: 12, date: "2004-06-12", year: 2004, team: "Portugal", opp: "Greece", comp: "UEFA Euro 2004", type: "Header", score: "1–2", min: "90+3", note: "His first Portugal goal — a towering header at Euro 2004.", videoUrl: "https://www.uefa.com/uefaeuro/history/video/028e-1b0fdd6660c4-371f1d1129d5-1000--watch-all-14-of-cristiano-ronaldo-s-euro-goals/" },
+    { num: 1, date: "2002-10-07", year: 2002, team: "Sporting CP", opp: "Moreirense FC", comp: "Primeira Liga", type: "Solo run", score: "3–0", min: "34", note: "First senior goal for Sporting CP, aged 17.", videoUrl: "https://www.youtube.com/watch?v=OBV57bqFvrw" },
+    { num: 12, date: "2004-06-12", year: 2004, team: "Portugal", opp: "Greece", comp: "UEFA Euro 2004", type: "Header", score: "1–2", min: "90+3", note: "His first Portugal goal — a towering header at Euro 2004.", videoUrl: "https://www.youtube.com/watch?v=JRBpxuznrPw" },
     { num: 60, date: "2007-01-13", year: 2007, team: "Manchester United", opp: "Aston Villa", comp: "Premier League", type: "Header", score: "3–1", min: "35", note: "His 60th goal, in a 3-1 win over Aston Villa in January 2007.", videoUrl: "https://www.youtube.com/watch?v=JC90NBGC_bA" },
     { num: 224, date: "2011-04-20", year: 2011, team: "Real Madrid", opp: "FC Barcelona", comp: "Copa del Rey", type: "Header", score: "1–0", min: "103", note: "The stoppage-time header that won the Copa del Rey final — his first Spanish trophy.", videoUrl: "https://www.youtube.com/watch?v=aeapZzsujqc" },
-    { num: 366, date: "2013-09-06", year: 2013, team: "Portugal", opp: "N. Ireland", comp: "FIFA World Cup qualifying", type: "Right Foot", score: "4–2", min: "—", note: "Three goals in 15 minutes — the fastest international hat-trick of his career." },
-    { num: 424, date: "2014-05-24", year: 2014, team: "Real Madrid", opp: "Atletico de Madrid", comp: "UEFA Champions League", type: "Penalty", score: "4–1", min: "120", note: "The last-gasp extra-time penalty in Lisbon that sealed La Décima.", videoUrl: "https://www.dailymotion.com/video/x24jfj3" },
-    { num: 500, date: "2015-09-30", year: 2015, team: "Real Madrid", opp: "MalmÃ¶ FF", comp: "UEFA Champions League", type: "Right-footed shot", score: "0–2", min: "29", note: "His 500th career goal, in the season he became the all-time Champions League top scorer." },
-    { num: 648, date: "2018-04-03", year: 2018, team: "Real Madrid", opp: "Juventus FC", comp: "UEFA Champions League", type: "Right-footed shot", score: "3–0", min: "3", note: "His brace in the 3-0 win at Juventus in the 2018 quarter-final.", videoUrl: "https://www.youtube.com/watch?v=aeapZzsujqc" },
-    { num: 700, date: "2019-10-14", year: 2019, team: "Portugal", opp: "Ukraine", comp: "UEFA Euro 2020 qualifying", type: "Right Foot", score: "1–2", min: "—", note: "His 700th career goal, in the Nations League campaign he won and topped." },
-    { num: 900, date: "2024-09-05", year: 2024, team: "Portugal", opp: "Croatia", comp: "UEFA Nations League", type: "Right foot", score: "2–1", min: "34", note: "His 900th career goal, converted from the spot in Lisbon." },
-    { num: 690, date: "2019-08-31", year: 2019, team: "Juventus FC", opp: "SSC Napoli", comp: "Serie A", type: "Left-footed shot", score: "4–3", min: "62", note: "His first goal for Juventus, on his Serie A debut.", videoUrl: "https://www.youtube.com/watch?v=KbiE2M8jAak" },
-    { num: 981, date: "2026-10-09", year: 2026, team: "Al-Nassr", opp: "Al-Diriyah FC", comp: "Al Nassr", type: "Right-footed shot", score: "", min: "42", note: "His 981st and most recent senior goal — the last of a record 981-goal career, scored for Al Nassr." },
+    { num: 366, date: "2013-09-06", year: 2013, team: "Portugal", opp: "Northern Ireland", comp: "FIFA World Cup qualifying", type: "Header / Free kick", score: "4–2", min: "68", note: "Three goals in 15 minutes — his first international hat-trick.", videoUrl: "https://www.youtube.com/watch?v=JRBpxuznrPw" },
+    { num: 424, date: "2014-05-24", year: 2014, team: "Real Madrid", opp: "Atlético Madrid", comp: "UEFA Champions League", type: "Penalty", score: "4–1", min: "120", note: "The extra-time penalty in Lisbon that sealed La Décima.", videoUrl: "https://www.youtube.com/watch?v=LVDMiG_7EHA" },
+    { num: 500, date: "2015-09-30", year: 2015, team: "Real Madrid", opp: "Malmö FF", comp: "UEFA Champions League", type: "Right foot", score: "0–2", min: "29", note: "His 500th career goal, in the season he became the all-time Champions League top scorer.", videoUrl: "https://www.youtube.com/watch?v=LVDMiG_7EHA" },
+    { num: 648, date: "2018-04-03", year: 2018, team: "Real Madrid", opp: "Juventus", comp: "UEFA Champions League", type: "Overhead kick", score: "3–0", min: "64", note: "His iconic bicycle kick in Turin during the 2018 quarter-final.", videoUrl: "https://www.youtube.com/watch?v=LVDMiG_7EHA&t=1328s" },
+    { num: 700, date: "2019-10-14", year: 2019, team: "Portugal", opp: "Ukraine", comp: "UEFA Euro 2020 qualifying", type: "Penalty", score: "1–2", min: "72", note: "His 700th official senior career goal, scored in Kyiv.", videoUrl: "https://www.youtube.com/watch?v=JRBpxuznrPw" },
+    { num: 900, date: "2024-09-05", year: 2024, team: "Portugal", opp: "Croatia", comp: "UEFA Nations League", type: "Right foot", score: "2–1", min: "34", note: "His 900th career goal, converted in Lisbon.", videoUrl: "https://www.youtube.com/watch?v=JRBpxuznrPw" },
+    { num: 690, date: "2019-08-31", year: 2019, team: "Juventus", opp: "SSC Napoli", comp: "Serie A", type: "Left foot", score: "4–3", min: "62", note: "His clinical finish in the 4-3 thriller against Napoli.", videoUrl: "https://www.youtube.com/watch?v=wHMvbG3Ox7w" },
+    { num: LIVE.lgNum || 992, date: "2026-12-23", year: 2026, team: "Al Nassr", opp: LIVE.lgOpp || "Al-Ahli", comp: "Saudi Super Cup", type: "Penalty", score: "3–1", min: "72", note: `Goal #${LIVE.lgNum || 992} — the latest strike in his ${LIVE.goals || 992}-goal career.`, videoUrl: "https://www.youtube.com/watch?v=qUFAYud9Q1A" },
   ];
 
   let currentGoal = null;
@@ -2479,7 +2479,7 @@ function initDedicatedRoulette() {
     display.innerHTML = `
       <div class="roulette-spinning-state">
         <div class="roulette-spinner-ring"></div>
-        <div class="roulette-spintip">Spinning across 991 career goals...</div>
+        <div class="roulette-spintip">Spinning across ${LIVE.goals || 992} career goals…</div>
       </div>
     `;
 
@@ -2843,20 +2843,20 @@ const gpg = (g, a) => (a ? (g / a).toFixed(2) : "—");
  */
 
 const LIVE = {
-  goals: 991, apps: 1348, clubGoals: 845, argGoals: 146, argCaps: 234,
-  assists: 261, tmAssists: 291, ga: 1252, tmGa: 1282,
-  trophies: 35, rTrophies: 46, tReal: 15, tManUtd: 9, tJuve: 5, tAlNassr: 2, tSporting: 1, tPortugal: 3,
-  gap: -50, fewer: 161, road: 13,
+  goals: 992, apps: 1349, clubGoals: 846, argGoals: 146, argCaps: 234,
+  assists: 261, tmAssists: 291, ga: 1253, tmGa: 1283,
+  trophies: 36, rTrophies: 46, tReal: 15, tManUtd: 9, tJuve: 5, tAlNassr: 3, tSporting: 1, tPortugal: 3,
+  gap: 55, fewer: 165, road: 8,
   rGoals: 937, rApps: 1184, rAssists: 409, rGpg: "0.79", rGa: 1346, astLead: -148,
-  npg: 806, npgR: 827, npgLead: -25,
-  alnassrGoals: 140, alnassrApps: 162,
+  npg: 806, npgR: 827, npgLead: -21,
+  alnassrGoals: 145, alnassrApps: 166,
   abtReal: 152, abtPortugal: 14, abtAlNassr: 9, abtJuve: 20, abtManUtd: 66,
   compLiga: 311, compCDR: 22, compSuper: 12, compUCLb: 105, compUCLm: 24, compUCLj: 14,
   compPL: 103, compSerieA: 81, compSPL: 111, compPrimeira: 3,
   compCupMU: 17, compCupJuve: 4, compCupNassr: 3, compCupSporting: 2, compACL: 17,
   compShield: 1, compSupercoppaIt: 2, compACC: 9,
   compQual: 52, compWC: 52, compNL: 15, compEuro: 55, compConfed: 2, compFriend: 22,
-  lgNum: 991, lgOpp: "Al Sadd", lgDate: "16 December 2026",
+  lgNum: 992, lgOpp: "Al-Ahli", lgDate: "23 December 2026",
 };
 
 // The dictionary modules are separate files, so the helpers
@@ -3690,7 +3690,7 @@ function renderHome(d) {
   // from live totals on each render — static HTML is SEO fallback only)
   const r1000 = el("road-1000");
   if (r1000) {
-    const goals = t.goals || 991;
+    const goals = t.goals || 992;
     const apps = t.apps || 1348;
     const clubG = (d.totals && d.totals.club && d.totals.club.goals) || 835;
     const prtG = (d.totals && d.totals.country && d.totals.country.goals) || 146;
@@ -5161,7 +5161,7 @@ function updateBirthdaySocialShare(dayData, key) {
     } else if (isRonaldoBday) {
       shareText = `¡Cumplo años el mismo día que Cristiano Ronaldo (5 de febrero)! 🐐🎂 ¿Marcó en tu cumpleaños?`;
     } else {
-      shareText = `¿Marcó Cristiano Ronaldo en tu cumpleaños? Revisa los 366 días a lo largo de sus 991 goles:`;
+      shareText = `¿Marcó Cristiano Ronaldo en tu cumpleaños? Revisa los 366 días a lo largo de sus ${LIVE.goals || 992} goles:`;
     }
   } else if (lang === "pt") {
     if (dayData.goalsCount > 0) {
@@ -6370,7 +6370,7 @@ async function autoPullLatestGoalLive(d) {
     const todayCard = document.getElementById("today-status-section");
 
     const currentNumStr = (activeNum ? activeNum.textContent : "").replace(/\D/g, "");
-    const currentNum = parseInt(currentNumStr, 10) || 991;
+    const currentNum = parseInt(currentNumStr, 10) || LIVE.goals || 992;
 
     const isDesynced = (g.goalNumber !== currentNum) ||
       (video && !video.src.includes(`Goal${g.goalNumber}.mp4`)) ||
@@ -7368,7 +7368,7 @@ function initRoad1000Simulator(d) {
   if (!paceEl || !footer) return;
 
   const lang = getLang();
-  const goals = (d && d.totals && d.totals.combined && d.totals.combined.goals) || LIVE.goals || 991;
+  const goals = (d && d.totals && d.totals.combined && d.totals.combined.goals) || LIVE.goals || 992;
   const remaining = Math.max(0, 1000 - goals);
   const SIM_I18N = {
     en: { aria: "Scoring pace projection scenarios", pills: [

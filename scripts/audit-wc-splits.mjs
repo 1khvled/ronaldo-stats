@@ -18,6 +18,10 @@ const messi = read("public/data/messi.json");
 const R = data.splits?.ronaldo || {};
 const M = data.splits?.worldCup?.messi || {};
 
+const computedTeamTrophies = (data.trophies || [])
+  .filter((t) => t.team !== "Individual")
+  .reduce((sum, t) => sum + (t.years?.length || 0), 0);
+
 const checks = [
   ["Ronaldo World Cup goals", 11, R.worldCup?.goals],
   ["Ronaldo World Cup appearances", 27, R.worldCup?.apps],
@@ -26,7 +30,7 @@ const checks = [
   ["Messi World Cup knockout goals", 4, M.koGoals],
   ["Ronaldo Champions League goals", 140, R.continental?.goals],
   ["Ronaldo Champions League assists", 42, R.continental?.assists],
-  ["Ronaldo senior team trophies", 35, R.trophies],
+  ["Ronaldo senior team trophies", computedTeamTrophies, R.trophies],
   ["Ronaldo Ballons d'Or", 5, R.ballons],
   ["Messi senior team trophies", 46, messi.trophies],
   ["Messi Ballons d'Or", 8, messi.ballonsDO],

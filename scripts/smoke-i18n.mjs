@@ -22,7 +22,7 @@ globalThis.n = (v) => Number(v).toLocaleString("en-US");
 globalThis.esc = (s) =>
   String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 globalThis.LIVE = {
-  goals: 991, apps: 1348, clubGoals: 845, argGoals: 146, argCaps: 234,
+  goals: 992, apps: 1349, clubGoals: 846, argGoals: 146, argCaps: 234,
   assists: 261, tmAssists: 291, ga: 1252, tmGa: 1282,
   trophies: 35, rTrophies: 46, tBarca: 15, tArg: 3, tPsg: 2, tMiami: 1,
   gap: -54, fewer: 164, road: 9, rGoals: 937, rApps: 1184, rAssists: 409,

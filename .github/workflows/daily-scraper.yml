@@ -2,11 +2,9 @@ name: Daily Ronaldo Stats Sync & Auto-Deploy
 
 on:
   schedule:
-    # Every half hour: a goal can be scored at any moment and the site should
-    # know within the half hour. A run that finds nothing new writes nothing,
-    # so it costs no deployment.
+    # Poll every 30 minutes; only rebuilds, commits, and deploys when a real change lands.
     - cron: '*/30 * * * *'
-  workflow_dispatch: # one-click manual run from the Actions tab
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -25,7 +23,7 @@ jobs:
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Set up Node.js 20
+      - name: Set up Node.js 22
         uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -34,14 +32,7 @@ jobs:
       - name: Install Dependencies
         run: npm ci
 
-      - name: Run Scrapers & Auto-Sync
-        # every one of these reads a public feed; a feed that is down must not
-        # fail the run, it must only mean that nothing was learnt
-        # NOTE: daily-date-sync is deliberately NOT here. It stamps today's
-        # date across every file, and that stamp alone would be a commit and
-        # a Vercel deployment every single day. It now runs in the rebuild
-        # step, only on days that found a real change, so the date rides
-        # along with the change instead of manufacturing one.
+      - name: Run Live Match & Goal Scrapers
         run: |
           node scripts/sync-dated-copy.mjs || true
           node scripts/auto-sync-matches.mjs || true
@@ -50,38 +41,33 @@ jobs:
           node scripts/auto-sync-ronaldo.mjs --check || true
           node scripts/fill-calendar-gaps.mjs || true
 
-      - name: Refresh the goal video catalogue
-        run: npm run fetch:seasons || true
-
-      - name: Refresh the gear store
-        # the product photographs, prices and ratings come from the listings
-        # themselves, so they are read again on every run
+      - name: Refresh Gear Store
         run: npm run fetch:gear || true
 
-      - name: Skip the day when nothing changed
-        # a day with no new goals, gear or videos must not cost a rebuild,
-        # a commit or a Vercel deployment: the run stops here and the next
-        # one half an hour later tries again. Date stamps, watcher logs and
-        # non-production files never count as a change.
+      - name: Detect Meaningful Changes
         id: changed
         run: |
           if node scripts/has-meaningful-change.mjs --worktree; then
             echo "changed=true" >> "$GITHUB_OUTPUT"
-            echo "Meaningful changes found - rebuilding, committing and deploying."
+            echo "Meaningful changes detected — running full dynamic rebuild."
           else
             echo "changed=false" >> "$GITHUB_OUTPUT"
-            echo "No meaningful change today - skipping the rebuild, the commit and the Vercel deployment."
+            echo "No meaningful change — skipping rebuild and deploy."
           fi
 
-      - name: Rebuild the dataset and the pages
+      - name: Full Dynamic Data, Video, Extra Hubs & i18n Rebuild
         if: steps.changed.outputs.changed == 'true'
         run: |
           node scripts/daily-date-sync.mjs
           npm run build:data
           npm run build:calendar
+          node scripts/build-goal-video-map.mjs || true
+          node scripts/merge-goal-video-map.mjs
+          node scripts/clean-goal-calendar.mjs
+          node scripts/build-extra-pages.mjs
           npm run build:i18n
 
-      - name: Build & Run Verification Audits
+      - name: Production Build & All Verification Gates
         if: steps.changed.outputs.changed == 'true'
         run: |
           npm run build
@@ -89,39 +75,33 @@ jobs:
           npm run audit:tag
           npm run guard:ads
 
-      - name: Commit & Push New Match Stats
+      - name: Commit & Push Updated Stats
         if: steps.changed.outputs.changed == 'true'
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
           git add -A
-          # the watcher logs and the staged-review file are ephemeral: they must
-          # never be committed on their own
           git reset -q -- public/data/source-watch.json public/data/last-check.json public/data/pending.json
           git checkout -- public/data/source-watch.json public/data/last-check.json public/data/pending.json 2>/dev/null || true
           if git diff --cached --quiet; then
-            echo "Nothing changed. No commit, no deployment."
+            echo "Nothing changed after filtering ephemeral files."
             exit 0
           fi
-          git commit -m "chore(stats): refresh the Ronaldo stats, the goal videos and the gear store [skip ci]"
-          # The branch can move while the run is working - a person pushing a
-          # fix, or an earlier run that committed the same refreshed data. A
-          # plain push is then rejected and the run fails with a push error:
-          # a failure email for a run that did its job. The remote changes
-          # are taken in first, so the push is a fast-forward, and the push
-          # is retried a few times before the run gives up quietly - the
-          # next run half an hour later carries the same refresh.
+          git commit -m "chore(stats): dynamic sync of goals, verified videos, hubs & SEO [skip ci]"
+          PUSHED=0
           for attempt in 1 2 3; do
             if git pull --rebase --autostash origin ${{ github.ref_name }}; then
               if git push origin HEAD:${{ github.ref }}; then
-                echo "Synced and pushed."
-                exit 0
+                echo "Synced and pushed cleanly."
+                PUSHED=1
+                break
               fi
             else
               git rebase --abort || true
             fi
-            echo "The branch moved (attempt $attempt); taking the remote changes in and trying again."
+            echo "Branch moved (attempt $attempt); retrying..."
             sleep 5
           done
-          echo "The branch kept moving; the refresh is left for the next run."
-          exit 0
+          if [ "$PUSHED" -eq 1 ]; then
+            npm run indexnow || true
+          fi
