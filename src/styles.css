@@ -18651,3 +18651,23 @@ main h1,
   border-color: rgba(242, 206, 107, 0.45) !important;
   color: #f2ce6b !important;
 }
+
+/* Light-mode rail active refinement (matching obsidian + gold brand identity) */
+html:not([data-theme="dark"]) .rail-nav a.on,
+html:not([data-theme="dark"]) .rail-nav a[aria-current="page"] {
+  background: #09090b !important;
+  color: #ffffff !important;
+  border-color: #09090b !important;
+  box-shadow: inset 3px 0 0 #f2ce6b !important;
+}
+html:not([data-theme="dark"]) .rail-nav a.on svg,
+html:not([data-theme="dark"]) .rail-nav a[aria-current="page"] svg {
+  color: #f2ce6b !important;
+  stroke: #f2ce6b !important;
+}
+html:not([data-theme="dark"]) .rail-nav a.on .rail-item-meta,
+html:not([data-theme="dark"]) .rail-nav a[aria-current="page"] .rail-item-meta {
+  background: #f2ce6b !important;
+  color: #09090b !important;
+  font-weight: 800 !important;
+}

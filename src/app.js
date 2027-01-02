@@ -7066,6 +7066,7 @@ function fixLocaleLinks() {
     if (a.id === "lang-suggest-switch") continue;
     if (a.classList.contains("lang-suggest-btn-primary")) continue;
     const href = a.getAttribute("href") || "";
+    if (/^\/en\/(?:birthday(?:\/|$)|about|methodology|privacy|contact|hat-tricks|al-nassr|manchester-united|portugal|road-to-1000|tactical-evolution|free-kicks-penalties|ucl-knockout-dominance|longevity-after-30)(?:$|[?#])/.test(href)) continue;
     if (!re.test(href)) continue;
     a.setAttribute("href", href.replace(re, "/" + lang));
   }

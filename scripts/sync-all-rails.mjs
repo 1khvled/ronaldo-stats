@@ -36,8 +36,9 @@ const NAV_LABELS = {
     grpRivals: "Rivalries & Cups",
     grpArchive: "Career Archive",
     home: "Home",
+    birthday: "Birthday Goals",
     ronaldo: "vs Messi",
-    madrid: "vs Real Madrid",
+    madrid: "Real Madrid",
     ucl: "UCL Hub",
     byyear: "Goals by Year",
     byseason: "Goals by Season",
@@ -62,8 +63,9 @@ const NAV_LABELS = {
     grpRivals: "Rivales y copas",
     grpArchive: "Archivo de carrera",
     home: "Inicio",
+    birthday: "Goles Cumpleaños",
     ronaldo: "vs Messi",
-    madrid: "vs Real Madrid",
+    madrid: "Real Madrid",
     ucl: "Champions League",
     byyear: "Goles por Año",
     byseason: "Temporadas",
@@ -88,8 +90,9 @@ const NAV_LABELS = {
     grpRivals: "Rivais e copas",
     grpArchive: "Arquivo da carreira",
     home: "Início",
+    birthday: "Gols Aniversário",
     ronaldo: "vs Messi",
-    madrid: "vs Real Madrid",
+    madrid: "Real Madrid",
     ucl: "Champions League",
     byyear: "Gols por Ano",
     byseason: "Temporadas",
@@ -114,8 +117,9 @@ const NAV_LABELS = {
     grpRivals: "Rivaux et coupes",
     grpArchive: "Archives de carrière",
     home: "Accueil",
+    birthday: "Buts Anniversaire",
     ronaldo: "vs Messi",
-    madrid: "vs Real Madrid",
+    madrid: "Real Madrid",
     ucl: "Ligue des Champions",
     byyear: "Buts par Année",
     byseason: "Saisons",
@@ -140,8 +144,9 @@ const NAV_LABELS = {
     grpRivals: "Rivalități și cupe",
     grpArchive: "Arhiva carierei",
     home: "Acasă",
+    birthday: "Goluri Ziua Ta",
     ronaldo: "vs Messi",
-    madrid: "vs Real Madrid",
+    madrid: "Real Madrid",
     ucl: "Champions League",
     byyear: "Goluri pe An",
     byseason: "Sezoane",
@@ -166,8 +171,9 @@ const NAV_LABELS = {
     grpRivals: "Raqobat va kuboklar",
     grpArchive: "Martaba arxivi",
     home: "Bosh sahifa",
+    birthday: "Tugʻilgan kun gollari",
     ronaldo: "Messiga qarshi",
-    madrid: "Real Madridga qarshi",
+    madrid: "Real Madrid",
     ucl: "Champions League",
     byyear: "Yillar boʻyi",
     byseason: "Mavsum boʻyi",
@@ -192,8 +198,9 @@ const NAV_LABELS = {
     grpRivals: "المنافسات والكؤوس",
     grpArchive: "أرشيف المسيرة",
     home: "الرئيسية",
+    birthday: "أهداف يوم ميلادك",
     ronaldo: "ضد ميسي",
-    madrid: "ضد ريال مدريد",
+    madrid: "ريال مدريد",
     ucl: "دوري أبطال أوروبا",
     byyear: "الأهداف سنوياً",
     byseason: "الأهداف بالموسم",
@@ -224,6 +231,7 @@ function generateRailHtml(lang, activeSlug) {
 <nav aria-label="Primary">
 <span class="rail-nav-group-label" aria-hidden="true">${L.grpLive}</span>
 <a${onAria("home")} href="/${lang}" aria-label="${L.home}"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3 11.5 12 3l9 8.5"></path><path d="M5.5 10.5V21h5v-6h3v6h5V10.5"></path></svg><span class="rail-link-text">${L.home}</span><span class="rail-item-meta is-live">${TOTAL_GOALS}</span></a>
+<a${onAria("birthday")} href="/en/birthday" aria-label="${L.birthday}"><svg aria-hidden="true" viewbox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"></rect><path d="M3.5 10h17M8 2.8V6.5M16 2.8V6.5M9.5 15l1.8 1.8 3.5-3.6"></path></svg><span class="rail-link-text">${L.birthday}</span><span class="rail-item-meta tnum">366</span></a>
 <span class="rail-nav-group-label" aria-hidden="true">${L.grpRivals}</span>
 <a${onAria("ronaldo-vs-messi")} href="/${lang}/ronaldo-vs-messi" aria-label="${L.ronaldo}"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M16 16v1a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h11a2 2 0 0 1 2 2v1"></path><path d="M18 8l4 4-4 4"></path></svg><span class="rail-link-text">${L.ronaldo}</span><span class="rail-item-meta">H2H</span></a>
 <a${onAria("real-madrid")} href="/${lang}/real-madrid" aria-label="${L.madrid}"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M14.5 17.5 3 6V3h3l11.5 11.5"></path><path d="m13 19 6-6"></path><path d="m16 16 4 4"></path><path d="m19 21 2-2"></path></svg><span class="rail-link-text">${L.madrid}</span><span class="rail-item-meta tnum">${RM_GOALS}G</span></a>
@@ -286,7 +294,20 @@ const PAGES_MAP = {
   "ronaldo-vs-messi.html": "ronaldo-vs-messi",
   "real-madrid.html": "real-madrid",
   "champions-league.html": "champions-league",
-  "gear.html": "gear"
+  "gear.html": "gear",
+  "about.html": "about",
+  "methodology.html": "methodology",
+  "privacy.html": "privacy",
+  "contact.html": "contact",
+  "hat-tricks.html": "hat-tricks",
+  "al-nassr.html": "al-nassr",
+  "manchester-united.html": "manchester-united",
+  "portugal.html": "portugal",
+  "road-to-1000.html": "road-to-1000",
+  "tactical-evolution.html": "tactical-evolution",
+  "free-kicks-penalties.html": "free-kicks-penalties",
+  "ucl-knockout-dominance.html": "ucl-knockout-dominance",
+  "longevity-after-30.html": "longevity-after-30"
 };
 
 for (const [file, slug] of Object.entries(PAGES_MAP)) {

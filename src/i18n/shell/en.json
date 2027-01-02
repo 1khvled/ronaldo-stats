@@ -3181,6 +3181,22 @@
   ],
   "ctx": "Road to 1,000 Goals  [Birthday Goal Finder (366 Days)] All 67 Career Hat-Tricks"
  },
+ "Birthday Goals": {
+  "count": 20,
+  "pages": [
+   "champions-league",
+   "dashboard",
+   "gear",
+   "goalsbyseason",
+   "goalsbyyear",
+   "index",
+   "real-madrid",
+   "ronaldo-vs-messi",
+   "timeline",
+   "trophies"
+  ],
+  "ctx": "[attr aria-label]"
+ },
  "Boots &amp; Shoes (1)": {
   "count": 1,
   "pages": [
@@ -7652,7 +7668,7 @@
    "timeline",
    "trophies"
   ],
-  "ctx": "992  [Rivalries & Cups] vs Messi"
+  "ctx": "366  [Rivalries & Cups] vs Messi"
  },
  "Road to 1,000 Career Goals": {
   "count": 1,
