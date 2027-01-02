@@ -17026,3 +17026,204 @@ h1, h2, h3 {
     white-space: nowrap;
   }
 }
+
+/* ============================================================================
+   10. Kinetic 2027 Motion Layer (GPU-only, zero slop, full reduced-motion)
+   ============================================================================ */
+:root {
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+}
+
+/* Smooth cross-page navigation transitions (native View Transitions API) */
+@view-transition {
+  navigation: auto;
+}
+::view-transition-old(root) {
+  animation: rs-vt-out 140ms var(--ease-out) both;
+}
+::view-transition-new(root) {
+  animation: rs-vt-in 220ms var(--ease-out) both;
+}
+@keyframes rs-vt-out {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+@keyframes rs-vt-in {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Pure CSS scroll-linked reading progress hairline (compositor-only) */
+@supports (animation-timeline: scroll()) {
+  body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: var(--brand);
+    transform-origin: 0 50%;
+    transform: scaleX(0);
+    z-index: 9999;
+    pointer-events: none;
+    animation: rs-scroll-progress linear both;
+    animation-timeline: scroll(root);
+  }
+  @keyframes rs-scroll-progress {
+    from { transform: scaleX(0); }
+    to { transform: scaleX(1); }
+  }
+}
+
+/* Scroll-triggered editorial card reveals (never stuck at opacity: 0) */
+@supports (animation-timeline: view()) {
+  .kpi,
+  .bento-split-item,
+  .bd-match,
+  .bd-month,
+  .bd-top-card,
+  .tl-card,
+  .cab-card,
+  .link-card,
+  .recent-goal-card {
+    animation: rs-reveal linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 28%;
+  }
+  @keyframes rs-reveal {
+    from {
+      opacity: 0.72;
+      transform: translateY(14px) scale(0.985);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+  }
+}
+
+/* Road to 1,000 bar fill using GPU scaleX */
+.r1000-bar-fill,
+.progress-fill,
+.bar-fill {
+  transform-origin: 0 50%;
+  animation: rs-bar-grow 760ms var(--ease-out) both;
+}
+@keyframes rs-bar-grow {
+  from { transform: scaleX(0.08); }
+  to { transform: scaleX(1); }
+}
+
+/* First-paint hero choreography (subtle 40ms stagger, compositor-only) */
+.desktop-brand-header,
+.bento-profile-card,
+.bd-header,
+.bd-ledger {
+  animation: rs-enter 380ms var(--ease-out) both;
+}
+.bd-ledger,
+.bento-right-stack {
+  animation-delay: 60ms;
+}
+@keyframes rs-enter {
+  from {
+    opacity: 0.85;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Tactile press feedback on every interactive control */
+.btn,
+.btn-primary,
+.btn-support,
+.masthead-search-trigger,
+.masthead-goal-link,
+.dash-team-btn,
+.bd-btn,
+.bd-btn-sec,
+.bd-facade,
+.bd-top-card,
+.bd-nav-cell,
+.link-card {
+  transition: transform 140ms var(--ease-out), border-color 150ms ease, background-color 150ms ease, color 150ms ease;
+}
+.btn:active,
+.btn-primary:active,
+.btn-support:active,
+.masthead-search-trigger:active,
+.masthead-goal-link:active,
+.dash-team-btn:active,
+.bd-btn:active,
+.bd-btn-sec:active,
+.bd-facade:active,
+.bd-top-card:active,
+.bd-nav-cell:active,
+.link-card:active {
+  transform: scale(0.975);
+}
+
+/* Pointer-gated subtle lift on interactive cards (never fires false hovers on touch) */
+@media (hover: hover) and (pointer: fine) {
+  .bd-top-card:hover,
+  .bd-nav-cell:hover,
+  .link-card:hover,
+  .recent-goal-card:hover,
+  .cab-card:hover {
+    transform: translateY(-2px);
+  }
+  .masthead-goal-link:hover svg {
+    transform: translateX(2px);
+  }
+  .masthead-goal-link svg {
+    transition: transform 160ms var(--ease-out);
+  }
+}
+
+/* Tabular numerals for smooth jitter-free count-up animations */
+.kpi-num,
+.kpi-value,
+.r1000-num,
+.bd-big-num,
+.bd-ledger dd,
+.bd-top-num {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Respect prefers-reduced-motion: drop movement, keep instant/gentle opacity */
+@media (prefers-reduced-motion: reduce) {
+  @view-transition { navigation: none; }
+  body::before { display: none !important; }
+  .kpi,
+  .bento-split-item,
+  .bd-match,
+  .bd-month,
+  .bd-top-card,
+  .tl-card,
+  .cab-card,
+  .link-card,
+  .recent-goal-card,
+  .desktop-brand-header,
+  .bento-profile-card,
+  .bd-header,
+  .bd-ledger,
+  .r1000-bar-fill,
+  .progress-fill,
+  .bar-fill {
+    animation: none !important;
+    transform: none !important;
+  }
+  .btn:active,
+  .btn-primary:active,
+  .masthead-search-trigger:active,
+  .masthead-goal-link:active,
+  .bd-btn:active,
+  .bd-facade:active {
+    transform: none !important;
+  }
+}

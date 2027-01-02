@@ -977,8 +977,80 @@ function ensureDesktopBrandHeader() {
     ${actionsHtml}
   `;
   wrap.prepend(brandHeader);
+  // Keep the masthead number live once hydrated
   hydrateLiveGoalNum();
 }
+
+/* ============ KINETIC COUNT-UP NUMBERS (2027 MOTION, REDUCED-MOTION SAFE) ============ */
+(function initKineticNumbers() {
+  try {
+    if (typeof window === "undefined" || typeof document === "undefined") return;
+    if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (typeof IntersectionObserver === "undefined") return;
+
+    const easeOutExpo = (t) => (t >= 1 ? 1 : 1 - Math.pow(2, -10 * t));
+
+    const parseTarget = (el) => {
+      const raw = (el.textContent || "").trim();
+      const m = raw.match(/^([^\d]*)([\d,]+(?:\.\d+)?)(.*)$/);
+      if (!m) return null;
+      const prefix = m[1];
+      const numStr = m[2];
+      const suffix = m[3];
+      const hasComma = numStr.includes(",");
+      const decimals = (numStr.split(".")[1] || "").length;
+      const val = parseFloat(numStr.replace(/,/g, ""));
+      if (!Number.isFinite(val) || val <= 0 || val > 50000) return null;
+      return { prefix, suffix, hasComma, decimals, val, raw };
+    };
+
+    const formatVal = (n, spec) => {
+      const fixed = spec.decimals > 0 ? n.toFixed(spec.decimals) : String(Math.round(n));
+      if (!spec.hasComma) return spec.prefix + fixed + spec.suffix;
+      const [intP, decP] = fixed.split(".");
+      const grouped = intP.replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+      return spec.prefix + grouped + (decP ? "." + decP : "") + spec.suffix;
+    };
+
+    const animateEl = (el) => {
+      if (el.dataset.rsCounted === "1") return;
+      const spec = parseTarget(el);
+      if (!spec) return;
+      el.dataset.rsCounted = "1";
+      const start = performance.now();
+      const dur = 680;
+      const tick = (now) => {
+        const p = Math.min(1, (now - start) / dur);
+        const cur = spec.val * easeOutExpo(p);
+        el.textContent = p >= 1 ? spec.raw : formatVal(cur, spec);
+        if (p < 1) requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
+    };
+
+    const run = () => {
+      const targets = document.querySelectorAll(
+        ".kpi-num, .kpi-value, .r1000-num, .bd-big-num, .bd-ledger dd"
+      );
+      if (!targets.length) return;
+      const io = new IntersectionObserver((entries) => {
+        for (const e of entries) {
+          if (e.isIntersecting) {
+            io.unobserve(e.target);
+            animateEl(e.target);
+          }
+        }
+      }, { threshold: 0.25 });
+      targets.forEach((el) => io.observe(el));
+    };
+
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", run, { once: true });
+    } else {
+      setTimeout(run, 80);
+    }
+  } catch (_) {}
+})();
 
 /* Keyboard users land here first: one Tab press reveals a jump-to-content link. */
 function ensureSkipLink() {
