@@ -5780,6 +5780,9 @@ function setupEmbedModal() {
 /* ================= 366-DAY BIRTHDAY GOALS EXPLORER ================= */
 
 async function renderBirthday(d) {
+  // Static broadcast SSR birthday hub & 366 day pages handle their own UI & URL state;
+  // never let legacy client router call history.replaceState("/en/birthday/02-05") on them.
+  if (typeof document !== "undefined" && document.querySelector(".bd-hero-stage")) return;
   let bdayData;
   try {
     let res;
