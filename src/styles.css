@@ -17559,3 +17559,329 @@ h1, h2, h3 {
     transition: none !important;
   }
 }
+
+/* ============================================================================
+   12. Broadcast Display Typography, Balanced Full-Width Layout & Visual Bug Fixes
+   ============================================================================ */
+@font-face {
+  font-family: "Barlow Condensed";
+  src: url("/fonts/barlow-condensed-700.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Barlow Condensed";
+  src: url("/fonts/barlow-condensed-800.woff2") format("woff2");
+  font-weight: 800;
+  font-display: swap;
+}
+:root {
+  --font-display: "Barlow Condensed", "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+/* Monumental sports-editorial display voice on hero headlines, big stats & section heads */
+.rs-stage-num,
+.rs-stage-wm,
+.kpi-num,
+.r1000-num,
+.bd-big-num,
+.bd-title,
+.hero-editorial-head h1,
+.identity-name {
+  font-family: var(--font-display) !important;
+  letter-spacing: -0.01em;
+}
+.hero-editorial-head h1 {
+  font-size: clamp(2.15rem, 4.2vw, 3.35rem) !important;
+  line-height: 1.02 !important;
+  text-transform: uppercase;
+}
+.rs-stage-num {
+  font-size: clamp(4.6rem, 9.5vw, 7.2rem) !important;
+  line-height: 0.86 !important;
+}
+.rs-stage-num span {
+  font-family: var(--font-head) !important;
+  font-size: 0.82rem !important;
+  letter-spacing: 0.12em !important;
+}
+.kpi-num {
+  font-size: clamp(2.1rem, 3vw, 2.75rem) !important;
+  line-height: 0.98 !important;
+}
+
+/* Fix lopsided 207px right void on 1440px desktop — center workspace cleanly */
+@media (min-width: 901px) {
+  .page {
+    margin-left: var(--rail-w) !important;
+    width: calc(100% - var(--rail-w)) !important;
+    max-width: none !important;
+    overflow-x: clip !important;
+  }
+  html[dir="rtl"] .page {
+    margin-left: 0 !important;
+    margin-right: var(--rail-w) !important;
+  }
+  .wrap {
+    max-width: 1220px !important;
+    width: 100% !important;
+    margin-inline: auto !important;
+    padding: 28px 36px 64px !important;
+    overflow-x: clip !important;
+  }
+}
+
+/* Canvas backdrop, portrait bar, bar tooltips & inline era video player inside #rs-kinetic-stage */
+.rs-stage-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+.rs-stage-portrait-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+.rs-stage-portrait {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.rs-stage-portrait img {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: 50% 18%;
+  border: 2px solid rgb(var(--era-rgb));
+}
+.rs-stage-portrait strong {
+  display: block;
+  font-family: var(--font-head);
+  font-size: 0.92rem;
+  color: #fff;
+}
+.rs-stage-portrait span {
+  display: block;
+  font-size: 0.76rem;
+  color: rgba(244, 244, 242, 0.62);
+}
+.rs-stage-peak {
+  font-size: 0.78rem;
+  color: rgba(244, 244, 242, 0.72);
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  white-space: nowrap;
+}
+.rs-stage-peak b {
+  color: #f2ce6b;
+}
+.rs-bar-tip {
+  position: absolute;
+  bottom: calc(100% + 6px);
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 3px 7px;
+  border-radius: 5px;
+  background: #ffffff;
+  color: #09090b;
+  font-family: var(--font-head);
+  font-size: 0.68rem;
+  font-weight: 800;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 140ms ease;
+  z-index: 4;
+}
+.rs-bar:hover .rs-bar-tip,
+.rs-bar:focus-visible .rs-bar-tip {
+  opacity: 1;
+}
+.rs-clip-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 10px 16px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  font-family: var(--font-head);
+  font-size: 0.84rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 150ms ease, border-color 150ms ease, transform 140ms var(--ease-out);
+}
+.rs-clip-btn:hover {
+  background: rgba(255, 255, 255, 0.16);
+  border-color: #fff;
+}
+.rs-clip-btn:active {
+  transform: scale(0.96);
+}
+.rs-inline-clip {
+  position: relative;
+  z-index: 2;
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+.rs-inline-clip-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  font-size: 0.84rem;
+  color: rgba(244, 244, 242, 0.82);
+}
+.rs-inline-clip-close {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #fff;
+  border-radius: 999px;
+  padding: 5px 12px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.rs-inline-clip-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  max-height: 460px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #000;
+}
+.rs-inline-clip-frame iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* Strip sidebar Ctrl K keycap slop */
+.rail-search-kbd,
+.rail-search-btn kbd {
+  display: none !important;
+}
+
+/* Fix hero portrait caption wrapping & balanced 3x2 Explore grid */
+.photo-credit {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 0.72rem !important;
+}
+.explore {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 14px !important;
+}
+@media (max-width: 860px) {
+  .explore {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+@media (max-width: 560px) {
+  .explore {
+    grid-template-columns: 1fr !important;
+  }
+}
+.shead {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  gap: 6px !important;
+}
+.shead h2 {
+  font-family: var(--font-display) !important;
+  font-size: clamp(1.5rem, 2.5vw, 2rem) !important;
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+}
+
+/* Fix Career in Pictures gallery hover zoom & crisp captions */
+.career-photo-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px !important;
+  border: 1px solid var(--line) !important;
+}
+.career-photo-card img {
+  transition: transform 420ms var(--ease-out);
+}
+@media (hover: hover) and (pointer: fine) {
+  .career-photo-card:hover img {
+    transform: scale(1.06);
+  }
+}
+
+/* Fix Support card icon circle & dark-mode Copy button contrast */
+.support-icon {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 44px !important;
+  height: 44px !important;
+  border-radius: 12px !important;
+  background: var(--brand-soft) !important;
+  color: var(--brand) !important;
+  flex-shrink: 0;
+}
+[data-theme="dark"] .btn-copy,
+[data-theme="dark"] #copy-stats,
+[data-theme="dark"] .road-1000-footer button {
+  background: var(--surface-solid) !important;
+  color: var(--ink) !important;
+  border: 1px solid var(--line) !important;
+}
+[data-theme="dark"] .btn-copy:hover,
+[data-theme="dark"] #copy-stats:hover {
+  border-color: var(--brand) !important;
+  color: #fff !important;
+}
+
+/* Fix footer links mashing onto one line without separators */
+.footer-links:not(.footer-langs) {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  gap: 8px !important;
+}
+.footer-links:not(.footer-langs) a {
+  display: block !important;
+  line-height: 1.35 !important;
+}
+
+/* Strict AdSense container containment: NEVER overflow <main> or overlap FAQ/footer */
+.google-auto-placed,
+ins.adsbygoogle {
+  max-width: 100% !important;
+  overflow: hidden !important;
+  contain: layout style !important;
+  position: relative !important;
+  z-index: 1 !important;
+  margin-block: 18px !important;
+  border-radius: 10px !important;
+}
+.faq-item {
+  position: relative;
+  z-index: 2;
+  background: var(--card);
+}
+.site-footer {
+  position: relative;
+  z-index: 2;
+  clear: both;
+}

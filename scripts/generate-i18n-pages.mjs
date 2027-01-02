@@ -144,7 +144,8 @@ function localizeHtml(html, lang, slug, dict) {
   // Rewriting them to /es/birthday/MM-DD produced thousands of links to
   // pages the build never writes - every one of them a 404.
   const isDatePage = /^\/(?:birthday(?:\/\d{1,2}-\d{1,2})?|about|methodology|privacy|contact|hat-tricks|al-nassr|manchester-united|portugal|road-to-1000|tactical-evolution|free-kicks-penalties|ucl-knockout-dominance|longevity-after-30)$/;
-  out = out.replace(/href="\/(?:en|es|pt|fr|ro|uz|ar)(\/[^"]*)?"/g, (m, rest) => {
+  out = out.replace(/href="\/(?:en|es|pt|fr|ro|uz|ar)(\/[^"]*)?"(\s+hreflang="[^"]*")?/g, (m, rest, hasHreflang) => {
+    if (hasHreflang) return m;
     if (rest && isDatePage.test(rest)) return m;
     return `href="/${lang}${rest || ""}"`;
   });

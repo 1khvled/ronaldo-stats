@@ -12,6 +12,41 @@ import { MONETIZE_CONFIG } from "./monetize-config.js";
 inject(); // page-view counting; no-ops off Vercel (script 404s silently in local preview)
 injectSpeedInsights(); // Core Web Vitals; same deal — production only, silent locally
 let DICT = getDict("en");
+
+/* Core helpers & LIVE stat registry hoisted to module top (zero TDZ crashes) */
+const el = (id) => document.getElementById(id);
+const esc = (s) => {
+  if (s == null) return "";
+  return String(s).replace(/[&<>"']/g, (c) => ({
+    "&": "&amp;",
+    "<": "&lt;",
+    ">": "&gt;",
+    '"': "&quot;",
+    "'": "&#39;"
+  }[c]));
+};
+const n = (v) => Number(v).toLocaleString("en-US");
+const gpg = (g, a) => (a ? (g / a).toFixed(2) : "—");
+
+const LIVE = {
+  goals: 992, apps: 1349, clubGoals: 846, argGoals: 146, argCaps: 234,
+  assists: 261, tmAssists: 291, ga: 1253, tmGa: 1283,
+  trophies: 36, rTrophies: 46, tReal: 15, tManUtd: 9, tJuve: 5, tAlNassr: 3, tSporting: 1, tPortugal: 3,
+  gap: 55, fewer: 165, road: 8,
+  rGoals: 937, rApps: 1184, rAssists: 409, rGpg: "0.79", rGa: 1346, astLead: -148,
+  npg: 806, npgR: 827, npgLead: -21,
+  alnassrGoals: 145, alnassrApps: 166,
+  abtReal: 152, abtPortugal: 14, abtAlNassr: 9, abtJuve: 20, abtManUtd: 66,
+  compLiga: 311, compCDR: 22, compSuper: 12, compUCLb: 105, compUCLm: 24, compUCLj: 14,
+  compPL: 103, compSerieA: 81, compSPL: 111, compPrimeira: 3,
+  compCupMU: 17, compCupJuve: 4, compCupNassr: 3, compCupSporting: 2, compACL: 17,
+  compShield: 1, compSupercoppaIt: 2, compACC: 9,
+  compQual: 52, compWC: 52, compNL: 15, compEuro: 55, compConfed: 2, compFriend: 22,
+  lgNum: 992, lgOpp: "Al-Ahli", lgDate: "23 December 2026",
+};
+globalThis.n = n;
+globalThis.esc = esc;
+globalThis.LIVE = LIVE;
 /* Theme manager (Dark / Light mode) synced with <meta name="color-scheme"> & OS preference */
 function syncColorSchemeMeta(mode) {
   if (typeof document === "undefined") return;
@@ -1087,13 +1122,13 @@ function ensureDesktopBrandHeader() {
       const maxYearGoals = Math.max(...years.map((y) => y.goals || 0), 1);
 
       const eraForYear = (yr) => {
-        if (yr <= 2002) return { name: "Sporting CP", crest: "/img/teams/sporting.png", rgb: "34, 197, 94", note: "17-year-old breakout in Lisbon." };
-        if (yr <= 2008) return { name: "Manchester United", crest: "/img/teams/man-utd.png", rgb: "239, 68, 68", note: yr === 2008 ? "First Ballon d'Or, UCL & Premier League double." : "Winger to ruthless Premier League finisher." };
-        if (yr <= 2017) return { name: "Real Madrid", crest: "/img/teams/real-madrid.png", rgb: "242, 206, 107", note: yr === 2013 ? "Peak calendar year: 69 official goals." : yr === 2016 ? "EURO 2016 captain + Champions League." : "Record-shattering Bernabéu prime." };
-        if (yr === 2018) return { name: "Real Madrid · Juventus", crest: "/img/teams/juventus.png", rgb: "226, 232, 240", note: "Third straight UCL & bicycle kick, then Turin." };
-        if (yr <= 2020) return { name: "Juventus", crest: "/img/teams/juventus.png", rgb: "226, 232, 240", note: yr === 2019 ? "Goal #700 vs Ukraine & Nations League title." : "Back-to-back Serie A titles in Italy." };
-        if (yr <= 2022) return { name: "Man Utd · Al Nassr", crest: "/img/teams/man-utd.png", rgb: "239, 68, 68", note: yr === 2021 ? "All-time men's international goal record." : "Old Trafford return before Saudi move." };
-        return { name: "Al Nassr · Portugal", crest: "/img/teams/al-nassr.png", rgb: "250, 204, 21", note: yr === 2023 ? "54 goals in 2023 — world's top scorer." : yr === 2026 ? `${1000 - totalGoals} away from 1,000 official senior goals.` : "Chasing 1,000 official career goals." };
+        if (yr <= 2002) return { name: "Sporting CP", crest: "/img/teams/sporting.png", rgb: "34, 197, 94", yt: "OBV57bqFvrw", start: 0, note: "17-year-old breakout in Lisbon — 5 senior goals." };
+        if (yr <= 2008) return { name: "Manchester United", crest: "/img/teams/man-utd.png", rgb: "239, 68, 68", yt: "JC90NBGC_bA", start: yr >= 2007 ? 1093 : 158, note: yr === 2008 ? "First Ballon d'Or, UCL & Premier League double." : "Winger to ruthless Premier League finisher." };
+        if (yr <= 2017) return { name: "Real Madrid", crest: "/img/teams/real-madrid.png", rgb: "242, 206, 107", yt: "aeapZzsujqc", start: yr <= 2010 ? 24 : yr <= 2012 ? 1180 : yr <= 2014 ? 2527 : 3895, note: yr === 2013 ? "Peak calendar year: 69 official goals." : yr === 2016 ? "EURO 2016 captain + Champions League." : "Record-shattering Bernabéu prime — 450 in 438." };
+        if (yr === 2018) return { name: "Real Madrid · Juventus", crest: "/img/teams/juventus.png", rgb: "226, 232, 240", yt: "LVDMiG_7EHA", start: 1328, note: "Third straight UCL & Turin bicycle kick." };
+        if (yr <= 2020) return { name: "Juventus", crest: "/img/teams/juventus.png", rgb: "226, 232, 240", yt: "wHMvbG3Ox7w", start: yr === 2020 ? 520 : 120, note: yr === 2019 ? "Goal #700 vs Ukraine & Nations League title." : "Back-to-back Serie A titles in Italy." };
+        if (yr <= 2022) return { name: "Man Utd · Al Nassr", crest: "/img/teams/man-utd.png", rgb: "239, 68, 68", yt: "JC90NBGC_bA", start: 2716, note: yr === 2021 ? "All-time men's international goal record." : "Old Trafford return before Saudi move." };
+        return { name: "Al Nassr · Portugal", crest: "/img/teams/al-nassr.png", rgb: "250, 204, 21", yt: yr >= 2025 ? "qUFAYud9Q1A" : "62Qj7l4U1fk", start: 0, note: yr === 2023 ? "54 goals in 2023 — world's top scorer." : yr === 2026 ? `${Math.max(0, 1000 - totalGoals)} away from 1,000 official senior goals.` : "Chasing 1,000 official career goals." };
       };
 
       // 1. Marquee Ribbon
@@ -1116,7 +1151,7 @@ function ensureDesktopBrandHeader() {
       marquee.setAttribute("aria-label", "Career headline figures");
       marquee.innerHTML = `<div class="rs-marquee-track">${oneLoop}${oneLoop}</div>`;
 
-      // 2. Interactive 2002->2026 Career Goals Scrubber Stage
+      // 2. Awwwards-Grade Kinetic Career Scrubber Stage (Canvas 2D stadium dust + portrait + inline video)
       const stage = document.createElement("section");
       stage.id = "rs-kinetic-stage";
       stage.className = "rs-stage";
@@ -1125,12 +1160,13 @@ function ensureDesktopBrandHeader() {
       const barsHtml = years
         .map((y, idx) => {
           const pct = Math.max(8, Math.round(((y.goals || 0) / maxYearGoals) * 100));
-          return `<button type="button" class="rs-bar" data-idx="${idx}" aria-label="${y.year}: ${y.goals} goals, ${y.careerTotal} total"><span class="rs-bar-fill" style="height:${pct}%"></span></button>`;
+          return `<button type="button" class="rs-bar" data-idx="${idx}" aria-label="${y.year}: ${y.goals} goals, ${y.careerTotal} total"><span class="rs-bar-fill" style="height:${pct}%"></span><span class="rs-bar-tip">${y.year} · ${y.goals}G</span></button>`;
         })
         .join("");
 
       const lastIdx = years.length - 1;
       stage.innerHTML = `
+        <canvas class="rs-stage-canvas" aria-hidden="true"></canvas>
         <div class="rs-stage-wm" aria-hidden="true">${years[lastIdx].year}</div>
         <div class="rs-stage-grid">
           <div class="rs-stage-left">
@@ -1138,11 +1174,12 @@ function ensureDesktopBrandHeader() {
               <img src="/img/teams/al-nassr.png" alt="" width="22" height="22"/>
               <span class="rs-era-name">Al Nassr · Portugal</span>
             </div>
-            <div class="rs-stage-num"><b class="rs-total-val">${totalGoals}</b><span>goals</span></div>
+            <div class="rs-stage-num"><b class="rs-total-val">${totalGoals}</b><span>CAREER GOALS</span></div>
             <div class="rs-stage-meta">
-              <span>Year: <b class="rs-yr-val">${years[lastIdx].year}</b></span>
-              <span>Scored: <b class="rs-yg-val">${years[lastIdx].goals}</b></span>
-              <span>Age: <b class="rs-age-val">${years[lastIdx].year - 1985}</b></span>
+              <span>Year <b class="rs-yr-val">${years[lastIdx].year}</b></span>
+              <span>Scored <b class="rs-yg-val">${years[lastIdx].goals}</b></span>
+              <span>Age <b class="rs-age-val">${years[lastIdx].year - 1985}</b></span>
+              <span>To 1,000 <b class="rs-rem-val">${Math.max(0, 1000 - totalGoals)}</b></span>
             </div>
             <p class="rs-stage-note"></p>
             <div class="rs-stage-actions">
@@ -1150,13 +1187,27 @@ function ensureDesktopBrandHeader() {
                 <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg>
                 <span class="rs-play-lbl">Play ${years[0].year} → ${years[lastIdx].year}</span>
               </button>
+              <button type="button" class="rs-clip-btn" aria-label="Watch era highlight inline">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><polygon points="10 9 15 12 10 15 10 9" fill="currentColor"/></svg>
+                <span>Watch Era Clip</span>
+              </button>
               <a class="rs-watch-btn" href="/en/birthday">
-                <span>Watch Goals</span>
+                <span>All 366 Days</span>
                 <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
               </a>
             </div>
           </div>
           <div class="rs-bars-wrap">
+            <div class="rs-stage-portrait-bar">
+              <div class="rs-stage-portrait">
+                <img src="/img/ronaldo-450.webp" alt="Cristiano Ronaldo" width="64" height="64" decoding="async"/>
+                <div>
+                  <strong>Cristiano Ronaldo</strong>
+                  <span>Hover or drag any year from 2002 to ${years[lastIdx].year}</span>
+                </div>
+              </div>
+              <span class="rs-stage-peak">Peak: <b>69G</b> (2013)</span>
+            </div>
             <div class="rs-bars" role="group" aria-label="Goals per calendar year">${barsHtml}</div>
             <div class="rs-scrub-row">
               <span class="rs-scrub-year">${years[0].year}</span>
@@ -1165,10 +1216,11 @@ function ensureDesktopBrandHeader() {
             </div>
           </div>
         </div>
+        <div class="rs-inline-clip" hidden></div>
       `;
 
-      anchor.insertAdjacentElement("afterend", stage);
       anchor.insertAdjacentElement("afterend", marquee);
+      anchor.insertAdjacentElement("afterend", stage);
 
       const wm = stage.querySelector(".rs-stage-wm");
       const eraImg = stage.querySelector(".rs-stage-era img");
@@ -1177,24 +1229,34 @@ function ensureDesktopBrandHeader() {
       const yrEl = stage.querySelector(".rs-yr-val");
       const ygEl = stage.querySelector(".rs-yg-val");
       const ageEl = stage.querySelector(".rs-age-val");
+      const remEl = stage.querySelector(".rs-rem-val");
       const noteEl = stage.querySelector(".rs-stage-note");
       const scrub = stage.querySelector(".rs-scrub");
       const playBtn = stage.querySelector(".rs-play-btn");
       const playLbl = stage.querySelector(".rs-play-lbl");
+      const clipBtn = stage.querySelector(".rs-clip-btn");
+      const clipHost = stage.querySelector(".rs-inline-clip");
       const barBtns = [...stage.querySelectorAll(".rs-bar")];
+
+      let activeEra = eraForYear(years[lastIdx].year);
+      let activeRgb = activeEra.rgb;
 
       const setYear = (idx) => {
         const y = years[idx];
         if (!y) return;
         const era = eraForYear(y.year);
+        activeEra = era;
+        activeRgb = era.rgb;
         stage.style.setProperty("--era-rgb", era.rgb);
         wm.textContent = String(y.year);
         eraImg.src = era.crest;
         eraName.textContent = era.name;
-        totalEl.textContent = String(y.careerTotal ?? y.goals);
+        const cum = y.careerTotal ?? y.goals;
+        totalEl.textContent = String(cum);
         yrEl.textContent = String(y.year);
         ygEl.textContent = String(y.goals);
         ageEl.textContent = String(y.year - 1985);
+        if (remEl) remEl.textContent = String(Math.max(0, 1000 - cum));
         noteEl.textContent = era.note;
         scrub.value = String(idx);
         barBtns.forEach((b, i) => {
@@ -1205,6 +1267,34 @@ function ensureDesktopBrandHeader() {
       };
 
       setYear(lastIdx);
+
+      // Inline Era Video Preview right inside the hero stage
+      clipBtn?.addEventListener("click", () => {
+        if (!clipHost) return;
+        if (!clipHost.hidden) {
+          clipHost.innerHTML = "";
+          clipHost.hidden = true;
+          clipBtn.querySelector("span").textContent = "Watch Era Clip";
+          return;
+        }
+        const sp = activeEra.start > 0 ? `&start=${activeEra.start}` : "";
+        clipHost.hidden = false;
+        clipHost.innerHTML = `
+          <div class="rs-inline-clip-bar">
+            <span>Playing <strong>${esc(activeEra.name)}</strong> (${esc(yrEl.textContent)})</span>
+            <button type="button" class="rs-inline-clip-close" aria-label="Close video">Close ✕</button>
+          </div>
+          <div class="rs-inline-clip-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/${activeEra.yt}?rel=0&modestbranding=1&autoplay=1${sp}" title="Cristiano Ronaldo ${esc(activeEra.name)} highlights" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          </div>
+        `;
+        clipBtn.querySelector("span").textContent = "Close Clip";
+        clipHost.querySelector(".rs-inline-clip-close")?.addEventListener("click", () => {
+          clipHost.innerHTML = "";
+          clipHost.hidden = true;
+          clipBtn.querySelector("span").textContent = "Watch Era Clip";
+        });
+      });
 
       let playTimer = null;
       const stopPlay = () => {
@@ -1242,9 +1332,59 @@ function ensureDesktopBrandHeader() {
         }, 160);
       });
 
+      // Ambient 60fps Canvas 2D Stadium Dust & Sweep Arc (auto-pauses offscreen & respects reduced-motion)
+      const reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      const canvas = stage.querySelector(".rs-stage-canvas");
+      if (canvas && !reduced) {
+        const ctx = canvas.getContext("2d");
+        if (ctx) {
+          let w = 0, h = 0, raf = 0, visible = true;
+          const pts = Array.from({ length: 28 }, () => ({
+            x: Math.random(), y: Math.random(),
+            vx: (Math.random() - 0.5) * 0.00035,
+            vy: -0.0002 - Math.random() * 0.0004,
+            r: 1 + Math.random() * 1.8,
+            a: 0.16 + Math.random() * 0.34,
+          }));
+          const resize = () => {
+            const rect = stage.getBoundingClientRect();
+            const dpr = Math.min(window.devicePixelRatio || 1, 2);
+            w = Math.max(1, Math.floor(rect.width));
+            h = Math.max(1, Math.floor(rect.height));
+            canvas.width = w * dpr;
+            canvas.height = h * dpr;
+            ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+          };
+          resize();
+          window.addEventListener("resize", resize, { passive: true });
+          const draw = () => {
+            if (!visible) { raf = 0; return; }
+            ctx.clearRect(0, 0, w, h);
+            for (const p of pts) {
+              p.x += p.vx; p.y += p.vy;
+              if (p.y < -0.05) { p.y = 1.05; p.x = Math.random(); }
+              if (p.x < -0.05) p.x = 1.05;
+              if (p.x > 1.05) p.x = -0.05;
+              ctx.beginPath();
+              ctx.arc(p.x * w, p.y * h, p.r, 0, Math.PI * 2);
+              ctx.fillStyle = `rgba(${activeRgb}, ${p.a})`;
+              ctx.fill();
+            }
+            raf = requestAnimationFrame(draw);
+          };
+          if (typeof IntersectionObserver !== "undefined") {
+            const io = new IntersectionObserver((entries) => {
+              visible = !!entries[0]?.isIntersecting;
+              if (visible && !raf) raf = requestAnimationFrame(draw);
+            }, { threshold: 0.05 });
+            io.observe(stage);
+          }
+          raf = requestAnimationFrame(draw);
+        }
+      }
+
       // Subtle pointer-tracked spotlight & magnetic tilt (desktop fine pointer only)
       const finePointer = window.matchMedia && window.matchMedia("(hover: hover) and (pointer: fine)").matches;
-      const reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
       if (finePointer && !reduced) {
         stage.addEventListener("pointermove", (e) => {
           const r = stage.getBoundingClientRect();
@@ -1252,10 +1392,10 @@ function ensureDesktopBrandHeader() {
           const py = ((e.clientY - r.top) / r.height) * 100;
           stage.style.setProperty("--spot-x", `${px.toFixed(1)}%`);
           stage.style.setProperty("--spot-y", `${py.toFixed(1)}%`);
-          const rx = ((py - 50) / 50) * -1.8;
-          const ry = ((px - 50) / 50) * 2.2;
-          stage.style.transform = `perspective(1100px) rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg)`;
-          wm.style.transform = `translate3d(${((px - 50) * -0.18).toFixed(1)}px, ${((py - 50) * -0.12).toFixed(1)}px, 0)`;
+          const rx = ((py - 50) / 50) * -1.4;
+          const ry = ((px - 50) / 50) * 1.8;
+          stage.style.transform = `perspective(1200px) rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg)`;
+          wm.style.transform = `translate3d(${((px - 50) * -0.22).toFixed(1)}px, ${((py - 50) * -0.14).toFixed(1)}px, 0)`;
         });
         stage.addEventListener("pointerleave", () => {
           stage.style.transform = "";
@@ -3110,54 +3250,7 @@ async function load() {
   d.latest = lg;
   return d;
 }
-const el = (id) => document.getElementById(id);
-const esc = (s) => {
-  if (s == null) return "";
-  return String(s).replace(/[&<>"']/g, (c) => ({
-    "&": "&amp;",
-    "<": "&lt;",
-    ">": "&gt;",
-    '"': "&quot;",
-    "'": "&#39;"
-  }[c]));
-};
-const n = (v) => Number(v).toLocaleString("en-US");
-const gpg = (g, a) => (a ? (g / a).toFixed(2) : "—");
-
-/* ================= LIVE STAT REGISTRY (runtime variables) =================
- * Every number templates display lives here — same names and derivation as
- * scripts/stats.mjs (build time). normalize() refreshes LIVE from the JSON
- * database on every load, so editing a variable means editing JSON, never
- * hunting literals. Fallbacks are the verified 2026-10-11 truth, so pages
- * still render correctly if a fetch fails. Frozen history (past match facts,
- * trophy ordinals of won events, per-team NPG/FK/HT splits absent from the
- * JSON) intentionally stays literal — see CONTEXT.md.
- */
-
-const LIVE = {
-  goals: 992, apps: 1349, clubGoals: 846, argGoals: 146, argCaps: 234,
-  assists: 261, tmAssists: 291, ga: 1253, tmGa: 1283,
-  trophies: 36, rTrophies: 46, tReal: 15, tManUtd: 9, tJuve: 5, tAlNassr: 3, tSporting: 1, tPortugal: 3,
-  gap: 55, fewer: 165, road: 8,
-  rGoals: 937, rApps: 1184, rAssists: 409, rGpg: "0.79", rGa: 1346, astLead: -148,
-  npg: 806, npgR: 827, npgLead: -21,
-  alnassrGoals: 145, alnassrApps: 166,
-  abtReal: 152, abtPortugal: 14, abtAlNassr: 9, abtJuve: 20, abtManUtd: 66,
-  compLiga: 311, compCDR: 22, compSuper: 12, compUCLb: 105, compUCLm: 24, compUCLj: 14,
-  compPL: 103, compSerieA: 81, compSPL: 111, compPrimeira: 3,
-  compCupMU: 17, compCupJuve: 4, compCupNassr: 3, compCupSporting: 2, compACL: 17,
-  compShield: 1, compSupercoppaIt: 2, compACC: 9,
-  compQual: 52, compWC: 52, compNL: 15, compEuro: 55, compConfed: 2, compFriend: 22,
-  lgNum: 992, lgOpp: "Al-Ahli", lgDate: "23 December 2026",
-};
-
-// The dictionary modules are separate files, so the helpers
-// they call have to be reachable from their scope. Publishing them on the
-// global object keeps the dictionaries self-contained: they format numbers
-// with n(), escape with esc() and read the live registry with LIVE.
-globalThis.n = n;
-globalThis.esc = esc;
-globalThis.LIVE = LIVE;
+/* el, esc, n, gpg, and LIVE are hoisted to the top of this module to prevent TDZ errors. */
 
 /* Click a column header to sort. Rows with class "total" stay pinned at the bottom. */
 function sortable(table) {

@@ -483,13 +483,6 @@
   ],
   "ctx": "1,349  [1,115 club · 234 Portugal] Team Trophies"
  },
- "1,252 G+A (0.93 / match)": {
-  "count": 1,
-  "pages": [
-   "index"
-  ],
-  "ctx": "Goal Contributions:  [1,252 G+A (0.93 / match)] 39588380363901637996"
- },
  "1,252 Official Goal Contributions (G+A)": {
   "count": 1,
   "pages": [
@@ -503,6 +496,13 @@
    "index"
   ],
   "ctx": "Across his senior career, Cristiano Ronaldo has accumulated  [1,252 official goal contributions] ("
+ },
+ "1,253 G+A (0.93 / match)": {
+  "count": 1,
+  "pages": [
+   "index"
+  ],
+  "ctx": "Goal Contributions:  [1,253 G+A (0.93 / match)] Hat-Tricks:"
  },
  "1,253 goal contributions (G+A), 0.93 per match": {
   "count": 1,
@@ -743,7 +743,7 @@
   "pages": [
    "index"
   ],
-  "ctx": "⭐ Champions League Record  [140 UEFA Champions League goals, 183 appearances, 42 assists and 5 titles.] Ronaldo stats dashboard"
+  "ctx": "Champions League Record  [140 UEFA Champions League goals, 183 appearances, 42 assists and 5 titles.] Ronaldo stats dashboard"
  },
  "140 UEFA Champions League goals, 42 assists, and 5 European titles.": {
   "count": 5,
@@ -877,13 +877,6 @@
   ],
   "ctx": "500 Goals  [18 Apr 2017] Fifth Ballon d'Or and a 100th Champions League goal"
  },
- "185 from 222 (83.3%)": {
-  "count": 1,
-  "pages": [
-   "index"
-  ],
-  "ctx": "Penalties:  [185 from 222 (83.3%)] 39289377553775037745"
- },
  "185 penalty goals": {
   "count": 2,
   "pages": [
@@ -897,6 +890,13 @@
    "ronaldo-vs-messi"
   ],
   "ctx": "), penalties (  [185 vs 110] ), hat-tricks ("
+ },
+ "186 from 222 (83.8%)": {
+  "count": 1,
+  "pages": [
+   "index"
+  ],
+  "ctx": "Penalties:  [186 from 222 (83.8%)] Direct Free Kicks:"
  },
  "19y 128d": {
   "count": 1,
@@ -1201,7 +1201,7 @@
   "pages": [
    "index"
   ],
-  "ctx": "Career Assists:  [261 Official · 291 TM] 39481379353792037905"
+  "ctx": "Career Assists:  [261 Official · 291 TM] Goal Contributions:"
  },
  "261 assists": {
   "count": 1,
@@ -1317,19 +1317,19 @@
   ],
   "ctx": "14 Oct 2019  [34y 251d] —"
  },
- "35 (32 club · 3 Portugal)": {
-  "count": 1,
-  "pages": [
-   "index"
-  ],
-  "ctx": "Senior Trophies:  [35 (32 club · 3 Portugal)] 39786392223819238162"
- },
  "35y 17d": {
   "count": 1,
   "pages": [
    "dashboard"
   ],
   "ctx": "22 Feb 2020  [35y 17d] 1,000"
+ },
+ "36 (33 club · 3 Portugal)": {
+  "count": 1,
+  "pages": [
+   "index"
+  ],
+  "ctx": "Senior Trophies:  [36 (33 club · 3 Portugal)] Ballons d'Or:"
  },
  "36 DIRECT HEAD-TO-HEAD MATCHES · 13 BALLONS D'OR BETWEEN THEM": {
   "count": 1,
@@ -1479,6 +1479,13 @@
    "index"
   ],
   "ctx": "in 346 games for Manchester United,  [450 goals] in 438 games for Real Madrid,"
+ },
+ "450 goals in 438 appearances, 311 in La Liga, 18 in El Clásico and four European crowns.": {
+  "count": 1,
+  "pages": [
+   "index"
+  ],
+  "ctx": "Ronaldo at Real Madrid  [450 goals in 438 appearances, 311 in La Liga, 18 in El Clásico and four European crowns.] Champions League Record"
  },
  "450G": {
   "count": 11,
@@ -2966,7 +2973,7 @@
   "pages": [
    "index"
   ],
-  "ctx": "39786392223819238162  [Ballons d'Or:] 5"
+  "ctx": "36 (33 club · 3 Portugal)  [Ballons d'Or:] 5"
  },
  "Balls &amp; Equipment": {
   "count": 1,
@@ -3037,6 +3044,13 @@
    "goalsbyyear"
   ],
   "ctx": "After 2026 (season in progress).  [Best year] 2013 · 69"
+ },
+ "Birthday Goal Finder": {
+  "count": 1,
+  "pages": [
+   "index"
+  ],
+  "ctx": "Every career milestone, dated and in order, from his 2002 debut to today.  [Birthday Goal Finder] Check all 366 calendar days to watch every official goal Ronaldo scored on your birthday."
  },
  "Boots &amp; Shoes (1)": {
   "count": 1,
@@ -3122,7 +3136,7 @@
   "pages": [
    "index"
   ],
-  "ctx": "39390378503784137830  [Career Assists:] 261 Official · 291 TM"
+  "ctx": "66  [Career Assists:] 261 Official · 291 TM"
  },
  "Career Goals &amp; Efficiency": {
   "count": 1,
@@ -3280,6 +3294,13 @@
   ],
   "ctx": "Ronaldo (+141 club appearances)  [Champions League Goals] 140"
  },
+ "Champions League Record": {
+  "count": 1,
+  "pages": [
+   "index"
+  ],
+  "ctx": "450 goals in 438 appearances, 311 in La Liga, 18 in El Clásico and four European crowns.  [Champions League Record] 140 UEFA Champions League goals, 183 appearances, 42 assists and 5 titles."
+ },
  "Champions League Titles": {
   "count": 2,
   "pages": [
@@ -3343,6 +3364,13 @@
    "trophies"
   ],
   "ctx": "Five Ballons d'Or  [Champions League — 5] 140 goals, the competition record, in 183 appearances."
+ },
+ "Check all 366 calendar days to watch every official goal Ronaldo scored on your birthday.": {
+  "count": 1,
+  "pages": [
+   "index"
+  ],
+  "ctx": "Birthday Goal Finder  [Check all 366 calendar days to watch every official goal Ronaldo scored on your birthday.] Support RonaldoStats"
  },
  "Check on Amazon ↗": {
   "count": 8,
@@ -4393,7 +4421,7 @@
   "pages": [
    "index"
   ],
-  "ctx": "39289377553775037745  [Direct Free Kicks:] 66"
+  "ctx": "186 from 222 (83.8%)  [Direct Free Kicks:] 66"
  },
  "Direct Free-Kick Goals": {
   "count": 1,
@@ -4644,14 +4672,7 @@
   "pages": [
    "index"
   ],
-  "ctx": "Ronaldo through the years  [Every career milestone, dated and in order, from his 2002 debut to today.] Support RonaldoStats"
- },
- "Every meeting with Real Madrid, the goal log and video clips.": {
-  "count": 1,
-  "pages": [
-   "index"
-  ],
-  "ctx": "Ronaldo at Real Madrid  [Every meeting with Real Madrid, the goal log and video clips.] ⭐ Champions League Record"
+  "ctx": "Ronaldo through the years  [Every career milestone, dated and in order, from his 2002 debut to today.] Birthday Goal Finder"
  },
  "Every one for Real Madrid": {
   "count": 1,
@@ -4693,7 +4714,7 @@
   "pages": [
    "index"
   ],
-  "ctx": "39898383283829338258  [Explore Dedicated Cristiano Ronaldo Statistics] Choose a category to explore deep statistics, match video replays and career milestones — from 27 club seasons to a best calendar year of 69 goals in 2013:"
+  "ctx": "5  [Explore Dedicated Cristiano Ronaldo Statistics] Choose a category to explore deep statistics, match video replays and career milestones — from 27 club seasons to a best calendar year of 69 goals in 2013:"
  },
  "Explore More Cristiano Ronaldo Statistics": {
   "count": 7,
@@ -5389,7 +5410,7 @@
   "pages": [
    "index"
   ],
-  "ctx": "39481379353792037905  [Goal Contributions:] 1,252 G+A (0.93 / match)"
+  "ctx": "261 Official · 291 TM  [Goal Contributions:] 1,253 G+A (0.93 / match)"
  },
  "Goal Involvements": {
   "count": 1,
@@ -5462,7 +5483,7 @@
    "gear",
    "index"
   ],
-  "ctx": "⭐ UEFA Champions League  [Goals by Year (69 in 2013)] Goals by Season"
+  "ctx": "UEFA Champions League  [Goals by Year (69 in 2013)] Goals by Season"
  },
  "Goals by competition and club. Champions League rows are the club-level continental splits; the official competition total is 140 goals.": {
   "count": 1,
@@ -5628,7 +5649,7 @@
   "pages": [
    "index"
   ],
-  "ctx": "39588380363901637996  [Hat-Tricks:] 67"
+  "ctx": "1,253 G+A (0.93 / match)  [Hat-Tricks:] 67"
  },
  "Hat-trick in 15 minutes": {
   "count": 1,
@@ -5667,16 +5688,22 @@
   "ctx": "Ronaldo &amp; Messi  [Head-to-Head &amp; Complete Career Comparison] Ronaldo vs Messi"
  },
  "Head-to-head career stats: 992 vs 937 goals, 35 vs 46 trophies, 5 vs 8 Ballons d'Or.": {
-  "count": 6,
+  "count": 5,
   "pages": [
    "dashboard",
    "goalsbyseason",
    "goalsbyyear",
-   "index",
    "timeline",
    "trophies"
   ],
   "ctx": "Ronaldo vs Messi All-Time  [Head-to-head career stats: 992 vs 937 goals, 35 vs 46 trophies, 5 vs 8 Ballons d'Or.] Ronaldo at Real Madrid"
+ },
+ "Head-to-head career stats: 992 vs 937 goals, 36 vs 46 trophies, 5 vs 8 Ballons d'Or.": {
+  "count": 1,
+  "pages": [
+   "index"
+  ],
+  "ctx": "Ronaldo vs Messi All-Time  [Head-to-head career stats: 992 vs 937 goals, 36 vs 46 trophies, 5 vs 8 Ballons d'Or.] Ronaldo at Real Madrid"
  },
  "His": {
   "count": 1,
@@ -6458,7 +6485,7 @@
   "pages": [
    "index"
   ],
-  "ctx": "Al Nassr (145 Goals)  [Man United (145 Goals)] 🇵🇹 Portugal (146 Goals)"
+  "ctx": "Al Nassr (145 Goals)  [Man United (145 Goals)] Portugal (146 Goals)"
  },
  "Man United Return": {
   "count": 1,
@@ -6655,7 +6682,7 @@
    "timeline",
    "trophies"
   ],
-  "ctx": "🇵🇹 Portugal (146 Goals)  [MessiStat — Lionel Messi Stats] Ronaldo Fan Shop &amp; Support"
+  "ctx": "Portugal (146 Goals)  [MessiStat — Lionel Messi Stats] Ronaldo Fan Shop &amp; Support"
  },
  "Milestone": {
   "count": 1,
@@ -6746,7 +6773,7 @@
   "pages": [
    "index"
   ],
-  "ctx": "845  [Non-Penalty Goals:] 806"
+  "ctx": "846  [Non-Penalty Goals:] 806"
  },
  "Note": {
   "count": 1,
@@ -6938,7 +6965,7 @@
   "pages": [
    "index"
   ],
-  "ctx": "39197376693766937669  [Penalties:] 185 from 222 (83.3%)"
+  "ctx": "806  [Penalties:] 186 from 222 (83.8%)"
  },
  "Penalty Conversion Rate": {
   "count": 1,
@@ -6998,6 +7025,13 @@
    "trophies"
   ],
   "ctx": "Four FIFA Club World Cups  [Portugal &amp; the FIFA World Cup] Six World Cups (2006–2026) and 146 goals in 234 caps for Portugal."
+ },
+ "Portugal (146 Goals)": {
+  "count": 1,
+  "pages": [
+   "index"
+  ],
+  "ctx": "Man United (145 Goals)  [Portugal (146 Goals)] MessiStat — Lionel Messi Stats"
  },
  "Portugal (2003–present)": {
   "count": 2,
@@ -7655,7 +7689,7 @@
    "timeline",
    "trophies"
   ],
-  "ctx": "Head-to-head career stats: 992 vs 937 goals, 35 vs 46 trophies, 5 vs 8 Ballons d'Or.  [Ronaldo at Real Madrid] Every meeting with Real Madrid, the goal log and video clips."
+  "ctx": "Head-to-head career stats: 992 vs 937 goals, 36 vs 46 trophies, 5 vs 8 Ballons d'Or.  [Ronaldo at Real Madrid] 450 goals in 438 appearances, 311 in La Liga, 18 in El Clásico and four European crowns."
  },
  "Ronaldo at Real Madrid (2009–2018): 450 Goals, 311 in La Liga, 18 Clásico Goals": {
   "count": 3,
@@ -7787,7 +7821,7 @@
    "timeline",
    "trophies"
   ],
-  "ctx": "Choose a category to explore deep statistics, match video replays and career milestones — from 27 club seasons to a best calendar year of 69 goals in 2013:  [Ronaldo vs Messi All-Time] Head-to-head career stats: 992 vs 937 goals, 35 vs 46 trophies, 5 vs 8 Ballons d'Or."
+  "ctx": "Choose a category to explore deep statistics, match video replays and career milestones — from 27 club seasons to a best calendar year of 69 goals in 2013:  [Ronaldo vs Messi All-Time] Head-to-head career stats: 992 vs 937 goals, 36 vs 46 trophies, 5 vs 8 Ballons d'Or."
  },
  "Ronaldo vs Messi Stats: 992 vs 937 Goals &amp; H2H (2026)": {
   "count": 3,
@@ -8199,14 +8233,14 @@
   "pages": [
    "index"
   ],
-  "ctx": "39702381443811938094  [Senior Trophies:] 35 (32 club · 3 Portugal)"
+  "ctx": "67  [Senior Trophies:] 36 (33 club · 3 Portugal)"
  },
  "Senior club career total": {
   "count": 1,
   "pages": [
    "index"
   ],
-  "ctx": "11  [Senior club career total] 27 seasons"
+  "ctx": "16  [Senior club career total] 27 seasons"
  },
  "Senior debut for": {
   "count": 1,
@@ -9031,7 +9065,7 @@
   "ctx": "2008, 2011, 2014, 2015.  [UCL top-scorer seasons] 7"
  },
  "UEFA Champions League": {
-  "count": 10,
+  "count": 11,
   "pages": [
    "dashboard",
    "gear",
@@ -10432,16 +10466,15 @@
   "ctx": "Trophies (2)  [⭐ Ballons d'Or (2)] Landmark Goals (5)"
  },
  "⭐ Champions League Record": {
-  "count": 6,
+  "count": 5,
   "pages": [
    "dashboard",
    "goalsbyseason",
    "goalsbyyear",
-   "index",
    "timeline",
    "trophies"
   ],
-  "ctx": "Every meeting with Real Madrid, the goal log and video clips.  [⭐ Champions League Record] 140 UEFA Champions League goals, 183 appearances, 42 assists and 5 titles."
+  "ctx": "His nine years at Real Madrid: 450 goals, 311 in La Liga, four Champions League titles and 18 in the Clásico.  [⭐ Champions League Record] 140 UEFA Champions League goals, 42 assists, and 5 European titles."
  },
  "⭐ UCL Hub": {
   "count": 1,
@@ -10451,21 +10484,13 @@
   "ctx": "Ronaldo at Real Madrid  [⭐ UCL Hub] Goals by Year"
  },
  "⭐ UEFA Champions League": {
-  "count": 4,
+  "count": 3,
   "pages": [
    "champions-league",
    "gear",
-   "index",
    "real-madrid"
   ],
-  "ctx": "Ronaldo at Real Madrid  [⭐ UEFA Champions League] Goals by Year (69 in 2013)"
- },
- "🇵🇹 Portugal (146 Goals)": {
-  "count": 1,
-  "pages": [
-   "index"
-  ],
-  "ctx": "Man United (145 Goals)  [🇵🇹 Portugal (146 Goals)] MessiStat — Lionel Messi Stats"
+  "ctx": "Ronaldo at Real Madrid  [⭐ UEFA Champions League] Deep Stats &amp; Analytics Hub"
  },
  "🇵🇹 Portugal (5)": {
   "count": 1,
