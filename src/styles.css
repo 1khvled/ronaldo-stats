@@ -17227,3 +17227,335 @@ h1, h2, h3 {
     transform: none !important;
   }
 }
+
+/* ============================================================================
+   11. Awwwards-Grade Kinetic Career Showcase (Marquee + Interactive 2002->2026 Scrubber)
+   ============================================================================ */
+.rs-marquee {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #09090b;
+  color: #f4f4f2;
+  margin: 0 0 18px;
+  padding: 11px 0;
+  mask-image: linear-gradient(90deg, transparent 0%, #000 6%, #000 94%, transparent 100%);
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 6%, #000 94%, transparent 100%);
+}
+.rs-marquee-track {
+  display: flex;
+  width: max-content;
+  gap: 32px;
+  padding-inline: 16px;
+  animation: rs-marquee-scroll 34s linear infinite;
+  will-change: transform;
+}
+.rs-marquee:hover .rs-marquee-track {
+  animation-play-state: paused;
+}
+.rs-marquee-item {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 8px;
+  white-space: nowrap;
+  font-family: var(--font-head);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: rgba(244, 244, 242, 0.74);
+}
+.rs-marquee-item strong {
+  color: #f2ce6b;
+  font-size: 0.92rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+.rs-marquee-sep {
+  color: rgba(244, 244, 242, 0.28);
+  font-weight: 400;
+}
+@keyframes rs-marquee-scroll {
+  from { transform: translate3d(0, 0, 0); }
+  to { transform: translate3d(-50%, 0, 0); }
+}
+
+.rs-stage {
+  --era-rgb: 212, 175, 55;
+  position: relative;
+  overflow: hidden;
+  border-radius: 16px;
+  background: #09090b;
+  color: #f5f5f4;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 26px 28px 24px;
+  margin: 0 0 22px;
+  transform-style: preserve-3d;
+  transition: transform 280ms var(--ease-out), border-color 300ms ease;
+}
+.rs-stage::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(560px circle at var(--spot-x, 78%) var(--spot-y, 22%), rgba(var(--era-rgb), 0.22), transparent 62%),
+    radial-gradient(420px circle at 8% 92%, rgba(var(--era-rgb), 0.1), transparent 70%);
+  transition: background 420ms ease;
+}
+.rs-stage-wm {
+  position: absolute;
+  right: 18px;
+  top: -18px;
+  font-family: var(--font-head);
+  font-size: clamp(6rem, 16vw, 12.5rem);
+  font-weight: 800;
+  line-height: 0.9;
+  letter-spacing: -0.05em;
+  color: rgba(255, 255, 255, 0.045);
+  pointer-events: none;
+  user-select: none;
+  font-variant-numeric: tabular-nums;
+  transition: transform 360ms var(--ease-out), opacity 240ms ease;
+}
+.rs-stage-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(220px, 310px) 1fr;
+  gap: 28px;
+  align-items: end;
+}
+.rs-stage-left {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.rs-stage-era {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  width: fit-content;
+  padding: 5px 12px 5px 6px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  font-family: var(--font-head);
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #fff;
+}
+.rs-stage-era img {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+  border-radius: 50%;
+  background: #fff;
+  padding: 2px;
+}
+.rs-stage-num {
+  font-family: var(--font-head);
+  font-size: clamp(3.6rem, 8vw, 5.6rem);
+  font-weight: 800;
+  line-height: 0.92;
+  letter-spacing: -0.04em;
+  color: #ffffff;
+  font-variant-numeric: tabular-nums;
+  margin: 4px 0 0;
+}
+.rs-stage-num span {
+  font-size: 0.3em;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.62);
+  margin-left: 8px;
+  vertical-align: middle;
+}
+.rs-stage-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  font-size: 0.86rem;
+  color: rgba(244, 244, 242, 0.78);
+  font-variant-numeric: tabular-nums;
+}
+.rs-stage-meta b {
+  color: rgb(var(--era-rgb));
+  font-weight: 800;
+}
+.rs-stage-note {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.45;
+  color: rgba(244, 244, 242, 0.64);
+  min-height: 2.6em;
+  max-width: 36ch;
+}
+.rs-stage-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 6px;
+}
+.rs-play-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  border: 0;
+  background: rgb(var(--era-rgb));
+  color: #09090b;
+  font-family: var(--font-head);
+  font-size: 0.86rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: transform 140ms var(--ease-out), filter 160ms ease;
+}
+.rs-play-btn:hover {
+  filter: brightness(1.08);
+}
+.rs-play-btn:active {
+  transform: scale(0.96);
+}
+.rs-watch-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 10px 16px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: transparent;
+  color: #fff;
+  font-family: var(--font-head);
+  font-size: 0.84rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: border-color 150ms ease, background 150ms ease;
+}
+.rs-watch-btn:hover {
+  border-color: #fff;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.rs-bars-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.rs-bars {
+  display: grid;
+  grid-template-columns: repeat(25, minmax(0, 1fr));
+  gap: 4px;
+  align-items: end;
+  height: 170px;
+  padding-top: 12px;
+}
+.rs-bar {
+  position: relative;
+  height: 100%;
+  display: flex;
+  align-items: flex-end;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+.rs-bar-fill {
+  width: 100%;
+  border-radius: 3px 3px 1px 1px;
+  background: rgba(255, 255, 255, 0.16);
+  transform-origin: bottom;
+  transition: height 280ms var(--ease-out), background-color 220ms ease, transform 180ms var(--ease-out), opacity 180ms ease;
+}
+.rs-bar.is-past .rs-bar-fill {
+  background: rgba(var(--era-rgb), 0.56);
+}
+.rs-bar.is-active .rs-bar-fill {
+  background: rgb(var(--era-rgb));
+  transform: scaleX(1.12);
+}
+.rs-bar.is-future .rs-bar-fill {
+  opacity: 0.35;
+}
+.rs-bar:hover .rs-bar-fill {
+  background: #fff;
+  opacity: 1;
+}
+.rs-bar:focus-visible {
+  outline: 2px solid rgb(var(--era-rgb));
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+
+.rs-scrub-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.rs-scrub-year {
+  font-family: var(--font-head);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.56);
+  font-variant-numeric: tabular-nums;
+}
+.rs-scrub {
+  flex: 1 1 auto;
+  appearance: none;
+  -webkit-appearance: none;
+  height: 4px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.18);
+  outline: none;
+  cursor: pointer;
+}
+.rs-scrub::-webkit-slider-thumb {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: rgb(var(--era-rgb));
+  border: 2px solid #09090b;
+  cursor: grab;
+  transition: transform 140ms var(--ease-out);
+}
+.rs-scrub::-webkit-slider-thumb:active {
+  cursor: grabbing;
+  transform: scale(1.22);
+}
+.rs-scrub::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: rgb(var(--era-rgb));
+  border: 2px solid #09090b;
+  cursor: grab;
+}
+
+@media (max-width: 860px) {
+  .rs-stage {
+    padding: 20px 18px 18px;
+  }
+  .rs-stage-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .rs-bars {
+    height: 128px;
+    gap: 3px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rs-marquee-track {
+    animation: none !important;
+  }
+  .rs-stage,
+  .rs-stage-wm,
+  .rs-bar-fill {
+    transition: none !important;
+  }
+}

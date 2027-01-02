@@ -414,7 +414,7 @@
   "pages": [
    "index"
   ],
-  "ctx": "1,252  [0.93 G+A per match] Senior Apps"
+  "ctx": "1,253  [0.93 G+A per match] Senior Apps"
  },
  "0.93 direct goal involvements per match": {
   "count": 1,
@@ -856,12 +856,12 @@
   ],
   "ctx": "on  [16 December 2026] — his 144th for the club, an 82' left-foot finish completing a brace (#990 and #992) in a 4–2 Saudi Pro League win against Al Fayha."
  },
- "165 apps": {
+ "166 apps": {
   "count": 1,
   "pages": [
    "index"
   ],
-  "ctx": "144  [165 apps] Total Goals"
+  "ctx": "145  [166 apps] Total Goals"
  },
  "17y 190d": {
   "count": 1,
@@ -1787,6 +1787,13 @@
   ],
   "ctx": "across senior club and international football (0.93 direct goal involvements per match).  [798 Non-Penalty Goals (NPG)] (0.59 non-penalty goals per match) — open play and free kicks together."
  },
+ "8 goals to go": {
+  "count": 1,
+  "pages": [
+   "index"
+  ],
+  "ctx": "·  [8 goals to go] · 1,000 is a target, not a schedule"
+ },
  "800 Club Goals": {
   "count": 1,
   "pages": [
@@ -1871,13 +1878,6 @@
    "goalsbyseason"
   ],
   "ctx": "8  [9 apps, 8 goals &middot; 0 apps, 0 goals] 2024"
- },
- "9 goals to go": {
-  "count": 1,
-  "pages": [
-   "index"
-  ],
-  "ctx": "·  [9 goals to go] · 1,000 is a target, not a schedule"
  },
  "9 short": {
   "count": 1,
@@ -2601,7 +2601,7 @@
    "index",
    "timeline"
   ],
-  "ctx": "346 apps  [Al Nassr] 144"
+  "ctx": "346 apps  [Al Nassr] 145"
  },
  "Al Nassr (145 Goals)": {
   "count": 1,
@@ -3519,7 +3519,7 @@
   "pages": [
    "index"
   ],
-  "ctx": "99.1%  [Complete] 992"
+  "ctx": "99.2%  [Complete] 992"
  },
  "Complete Cristiano Ronaldo trophy list: all 36 senior team titles (33 club, 3 Portugal), finals records, 5 Ballons d'Or &amp; career honours.": {
   "count": 3,
@@ -5396,7 +5396,7 @@
   "pages": [
    "index"
   ],
-  "ctx": "291 Transfermarkt criteria  [Goal Involvements] 1,252"
+  "ctx": "291 Transfermarkt criteria  [Goal Involvements] 1,253"
  },
  "Goals": {
   "count": 11,
@@ -5539,7 +5539,7 @@
   "pages": [
    "index"
   ],
-  "ctx": "9  [Goals to 1,000] Remaining for History"
+  "ctx": "8  [Goals to 1,000] Remaining for History"
  },
  "Goals, running career total and age for every calendar year since Ronaldo's 2002 debut.": {
   "count": 2,
@@ -6802,7 +6802,7 @@
   "pages": [
    "index"
   ],
-  "ctx": "Goals Scored  [Official Senior Career] 9"
+  "ctx": "Goals Scored  [Official Senior Career] 8"
  },
  "Official Verification &amp; Data Sources": {
   "count": 2,
@@ -6980,7 +6980,7 @@
   "pages": [
    "index"
   ],
-  "ctx": "35  [Plus 5 Ballons d'Or ·] Full honours"
+  "ctx": "36  [Plus 5 Ballons d'Or ·] Full honours"
  },
  "Portugal": {
   "count": 11,
@@ -8562,7 +8562,7 @@
   "pages": [
    "index"
   ],
-  "ctx": "1,115 club · 234 Portugal  [Team Trophies] 35"
+  "ctx": "1,115 club · 234 Portugal  [Team Trophies] 36"
  },
  "Team trophies": {
   "count": 1,
@@ -8940,7 +8940,7 @@
    "dashboard",
    "index"
   ],
-  "ctx": "165 apps  [Total Goals] 992"
+  "ctx": "166 apps  [Total Goals] 992"
  },
  "Total for Real Madrid": {
   "count": 1,
@@ -10152,7 +10152,7 @@
   "pages": [
    "index"
   ],
-  "ctx": "9 goals to go  [· 1,000 is a target, not a schedule] Full Analytics Dashboard &rarr;"
+  "ctx": "8 goals to go  [· 1,000 is a target, not a schedule] Full Analytics Dashboard &rarr;"
  },
  "— 0.74 goals per game and 1,253 goal contributions (0.93 per match). He has scored": {
   "count": 1,
