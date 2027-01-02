@@ -1477,6 +1477,595 @@ function ensureDesktopBrandHeader() {
   } catch (_) {}
 })();
 
+/* ============ BESPOKE INTERACTIVE KINETIC STAGES FOR ALL HUB PAGES ============ */
+(function initSubpageKineticStages() {
+  try {
+    if (typeof window === "undefined" || typeof document === "undefined") return;
+    const page = document.body?.dataset?.page || "";
+    const SUPPORTED = new Set([
+      "champions-league", "real-madrid", "vs-ronaldo",
+      "achievements", "byyear", "byseason", "dashboard", "timeline"
+    ]);
+    if (!SUPPORTED.has(page)) return;
+
+    const mountDust = (stage, getRgb) => {
+      const reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      const canvas = stage.querySelector(".rs-stage-canvas");
+      if (!canvas || reduced) return;
+      const ctx = canvas.getContext("2d");
+      if (!ctx) return;
+      let w = 0, h = 0, raf = 0, visible = true;
+      const pts = Array.from({ length: 24 }, () => ({
+        x: Math.random(), y: Math.random(),
+        vx: (Math.random() - 0.5) * 0.00032,
+        vy: -0.00018 - Math.random() * 0.00036,
+        r: 1 + Math.random() * 1.7,
+        a: 0.14 + Math.random() * 0.3,
+      }));
+      const resize = () => {
+        const rect = stage.getBoundingClientRect();
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        w = Math.max(1, Math.floor(rect.width));
+        h = Math.max(1, Math.floor(rect.height));
+        canvas.width = w * dpr;
+        canvas.height = h * dpr;
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      };
+      resize();
+      window.addEventListener("resize", resize, { passive: true });
+      const draw = () => {
+        if (!visible) { raf = 0; return; }
+        ctx.clearRect(0, 0, w, h);
+        const rgb = getRgb();
+        for (const p of pts) {
+          p.x += p.vx; p.y += p.vy;
+          if (p.y < -0.05) { p.y = 1.05; p.x = Math.random(); }
+          if (p.x < -0.05) p.x = 1.05;
+          if (p.x > 1.05) p.x = -0.05;
+          ctx.beginPath();
+          ctx.arc(p.x * w, p.y * h, p.r, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(${rgb}, ${p.a})`;
+          ctx.fill();
+        }
+        raf = requestAnimationFrame(draw);
+      };
+      if (typeof IntersectionObserver !== "undefined") {
+        const io = new IntersectionObserver((entries) => {
+          visible = !!entries[0]?.isIntersecting;
+          if (visible && !raf) raf = requestAnimationFrame(draw);
+        }, { threshold: 0.05 });
+        io.observe(stage);
+      }
+      raf = requestAnimationFrame(draw);
+    };
+
+    const bindClipToggle = (stage, getClip) => {
+      const btn = stage.querySelector(".rs-clip-btn");
+      const host = stage.querySelector(".rs-inline-clip");
+      if (!btn || !host) return;
+      btn.addEventListener("click", () => {
+        if (!host.hidden) {
+          host.innerHTML = "";
+          host.hidden = true;
+          stage.classList.remove("has-clip");
+          btn.querySelector("span").textContent = btn.dataset.idle || "Watch Highlights";
+          return;
+        }
+        const clip = getClip();
+        const sp = clip.start > 0 ? `&start=${clip.start}` : "";
+        stage.classList.add("has-clip");
+        host.hidden = false;
+        host.innerHTML = `
+          <div class="rs-inline-clip-bar">
+            <span>Playing <strong>${esc(clip.label)}</strong></span>
+            <button type="button" class="rs-inline-clip-close" aria-label="Close video">Close ✕</button>
+          </div>
+          <div class="rs-inline-clip-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/${clip.yt}?rel=0&modestbranding=1&autoplay=1${sp}" title="${esc(clip.label)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          </div>
+        `;
+        btn.querySelector("span").textContent = "Close Clip";
+        host.querySelector(".rs-inline-clip-close")?.addEventListener("click", () => {
+          host.innerHTML = "";
+          host.hidden = true;
+          stage.classList.remove("has-clip");
+          btn.querySelector("span").textContent = btn.dataset.idle || "Watch Highlights";
+        });
+      });
+    };
+
+    const mount = async () => {
+      if (document.getElementById("rs-hub-stage")) return;
+      const main = document.getElementById("main") || document.querySelector("main.wrap");
+      if (!main) return;
+      const anchor = main.querySelector(".desktop-brand-header");
+
+      const insertStage = (stage) => {
+        if (anchor) anchor.insertAdjacentElement("afterend", stage);
+        else main.prepend(stage);
+      };
+
+      const stage = document.createElement("section");
+      stage.id = "rs-hub-stage";
+      stage.className = "rs-stage rs-hub-stage";
+
+      /* 1. UEFA CHAMPIONS LEAGUE — 19-Campaign Interactive Bar Scrubber */
+      if (page === "champions-league") {
+        const uclSeasons = [
+          { s: "03/04", full: "2003/04", club: "Manchester United", crest: "/img/teams/man-utd.png", rgb: "239, 68, 68", g: 0, a: 5, won: false, yt: "JC90NBGC_bA", start: 0, note: "Teenage UCL debut under Sir Alex Ferguson." },
+          { s: "04/05", full: "2004/05", club: "Manchester United", crest: "/img/teams/man-utd.png", rgb: "239, 68, 68", g: 0, a: 7, won: false, yt: "JC90NBGC_bA", start: 90, note: "Round of 16 knockout battles against AC Milan." },
+          { s: "05/06", full: "2005/06", club: "Manchester United", crest: "/img/teams/man-utd.png", rgb: "239, 68, 68", g: 0, a: 6, won: false, yt: "JC90NBGC_bA", start: 180, note: "Group-stage exit — laying foundations for the breakout." },
+          { s: "06/07", full: "2006/07", club: "Manchester United", crest: "/img/teams/man-utd.png", rgb: "239, 68, 68", g: 3, a: 11, won: false, yt: "JC90NBGC_bA", start: 540, note: "First UCL goals — brace in 7–1 quarter-final vs Roma." },
+          { s: "07/08", full: "2007/08", club: "Manchester United", crest: "/img/teams/man-utd.png", rgb: "242, 206, 107", g: 8, a: 11, won: true, yt: "JC90NBGC_bA", start: 1093, note: "CHAMPION · Top scorer (8G) + towering Moscow final header." },
+          { s: "08/09", full: "2008/09", club: "Manchester United", crest: "/img/teams/man-utd.png", rgb: "239, 68, 68", g: 4, a: 12, won: false, yt: "JC90NBGC_bA", start: 1820, note: "Puskás Award 40-yard thunderbolt at Porto & Rome final." },
+          { s: "09/10", full: "2009/10", club: "Real Madrid", crest: "/img/teams/real-madrid.png", rgb: "242, 206, 107", g: 7, a: 6, won: false, yt: "aeapZzsujqc", start: 24, note: "7 goals in 6 UCL games in his debut Bernabéu season." },
+          { s: "10/11", full: "2010/11", club: "Real Madrid", crest: "/img/teams/real-madrid.png", rgb: "242, 206, 107", g: 6, a: 12, won: false, yt: "aeapZzsujqc", start: 520, note: "Returned Madrid to the UCL semi-finals." },
+          { s: "11/12", full: "2011/12", club: "Real Madrid", crest: "/img/teams/real-madrid.png", rgb: "242, 206, 107", g: 10, a: 10, won: false, yt: "aeapZzsujqc", start: 1180, note: "First double-digit UCL campaign (10G in 10 games)." },
+          { s: "12/13", full: "2012/13", club: "Real Madrid", crest: "/img/teams/real-madrid.png", rgb: "242, 206, 107", g: 12, a: 12, won: false, yt: "aeapZzsujqc", start: 1960, note: "UCL Top Scorer (12G) — decisive strikes at Old Trafford." },
+          { s: "13/14", full: "2013/14", club: "Real Madrid", crest: "/img/teams/real-madrid.png", rgb: "242, 206, 107", g: 17, a: 11, won: true, yt: "aeapZzsujqc", start: 2527, note: "CHAMPION · ALL-TIME RECORD 17 UCL GOALS in La Décima." },
+          { s: "14/15", full: "2014/15", club: "Real Madrid", crest: "/img/teams/real-madrid.png", rgb: "242, 206, 107", g: 10, a: 12, won: false, yt: "aeapZzsujqc", start: 3250, note: "Joint UCL Top Scorer (10G) across knockout rounds." },
+          { s: "15/16", full: "2015/16", club: "Real Madrid", crest: "/img/teams/real-madrid.png", rgb: "242, 206, 107", g: 16, a: 12, won: true, yt: "aeapZzsujqc", start: 3895, note: "CHAMPION · 16G, Wolfsburg comeback hat-trick & winning pen." },
+          { s: "16/17", full: "2016/17", club: "Real Madrid", crest: "/img/teams/real-madrid.png", rgb: "242, 206, 107", g: 12, a: 13, won: true, yt: "aeapZzsujqc", start: 4610, note: "CHAMPION · 10 knockout goals (Bayern, Atlético, Cardiff brace)." },
+          { s: "17/18", full: "2017/18", club: "Real Madrid", crest: "/img/teams/real-madrid.png", rgb: "242, 206, 107", g: 15, a: 13, won: true, yt: "LVDMiG_7EHA", start: 1328, note: "CHAMPION · 5th UCL title, Turin overhead kick, 15G top scorer." },
+          { s: "18/19", full: "2018/19", club: "Juventus", crest: "/img/teams/juventus.png", rgb: "226, 232, 240", g: 6, a: 9, won: false, yt: "wHMvbG3Ox7w", start: 120, note: "Iconic Round of 16 comeback hat-trick vs Atlético Madrid." },
+          { s: "19/20", full: "2019/20", club: "Juventus", crest: "/img/teams/juventus.png", rgb: "226, 232, 240", g: 4, a: 8, won: false, yt: "wHMvbG3Ox7w", start: 520, note: "Brace against Lyon in Turin to reach 130 UCL goals." },
+          { s: "20/21", full: "2020/21", club: "Juventus", crest: "/img/teams/juventus.png", rgb: "226, 232, 240", g: 4, a: 6, won: false, yt: "wHMvbG3Ox7w", start: 820, note: "Brace at Camp Nou in 3–0 victory over Barcelona." },
+          { s: "21/22", full: "2021/22", club: "Manchester United", crest: "/img/teams/man-utd.png", rgb: "239, 68, 68", g: 6, a: 7, won: false, yt: "JC90NBGC_bA", start: 2716, note: "6 goals in 7 UCL matches to seal his 140-goal all-time record." },
+        ];
+        let running = 0;
+        uclSeasons.forEach((x) => { running += x.g; x.cum = running; });
+        const maxG = 17;
+        let curRgb = "242, 206, 107";
+        let curIdx = 10; // default highlight: 2013/14 17-goal record season!
+
+        const barsHtml = uclSeasons.map((x, idx) => {
+          const pct = Math.max(8, Math.round((x.g / maxG) * 100));
+          return `<button type="button" class="rs-bar${x.won ? " is-trophy" : ""}" data-idx="${idx}" aria-label="${x.full}: ${x.g} UCL goals"><span class="rs-bar-fill" style="height:${pct}%"></span><span class="rs-bar-tip">${x.s} · ${x.g}G${x.won ? " ★" : ""}</span></button>`;
+        }).join("");
+
+        stage.innerHTML = `
+          <canvas class="rs-stage-canvas" aria-hidden="true"></canvas>
+          <div class="rs-stage-wm" aria-hidden="true">140</div>
+          <div class="rs-stage-grid">
+            <div class="rs-stage-left">
+              <div class="rs-stage-era">
+                <img src="/img/teams/real-madrid.png" alt="" width="22" height="22"/>
+                <span class="rs-era-name">Real Madrid</span>
+                <span class="rs-ucl-crown" hidden>CHAMPION</span>
+              </div>
+              <div class="rs-stage-num"><b class="rs-total-val">140</b><span>UCL GOALS</span></div>
+              <div class="rs-stage-meta">
+                <span>Season <b class="rs-yr-val">2013/14</b></span>
+                <span>Scored <b class="rs-yg-val">17</b></span>
+                <span>Apps <b class="rs-age-val">11</b></span>
+                <span>All-Time <b class="rs-rem-val">67 KO</b></span>
+              </div>
+              <p class="rs-stage-note"></p>
+              <div class="rs-stage-actions">
+                <button type="button" class="rs-play-btn"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg><span class="rs-play-lbl">Play 19 Seasons</span></button>
+                <button type="button" class="rs-clip-btn" data-idle="Watch UCL Clip"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2" y="5" width="20" height="14" rx="2"/><polygon points="10 9 15 12 10 15 10 9" fill="currentColor"/></svg><span>Watch UCL Clip</span></button>
+                <a class="rs-watch-btn" href="/en/ucl-knockout-dominance"><span>67 Knockout Goals</span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              </div>
+            </div>
+            <div class="rs-bars-wrap">
+              <div class="rs-stage-portrait-bar">
+                <div class="rs-stage-portrait">
+                  <img src="/img/ronaldo-450.webp" alt="Cristiano Ronaldo" width="64" height="64" decoding="async"/>
+                  <div><strong>Mr. Champions League</strong><span>Hover any season · Gold tips = 5 UCL titles</span></div>
+                </div>
+                <span class="rs-stage-peak">Record: <b>17G</b> (13/14)</span>
+              </div>
+              <div class="rs-bars rs-bars-19" role="group" aria-label="UCL goals per season">${barsHtml}</div>
+              <div class="rs-hub-splits">
+                <div><span>Group Stage</span><b>73</b></div>
+                <div><span>Round of 16</span><b>25</b></div>
+                <div><span>Quarter-Finals</span><b>25</b></div>
+                <div><span>Semi-Finals</span><b>13</b></div>
+                <div><span>Finals</span><b>4</b></div>
+              </div>
+            </div>
+          </div>
+          <div class="rs-inline-clip" hidden></div>
+        `;
+        insertStage(stage);
+
+        const wm = stage.querySelector(".rs-stage-wm");
+        const img = stage.querySelector(".rs-stage-era img");
+        const eName = stage.querySelector(".rs-era-name");
+        const crown = stage.querySelector(".rs-ucl-crown");
+        const tot = stage.querySelector(".rs-total-val");
+        const yr = stage.querySelector(".rs-yr-val");
+        const yg = stage.querySelector(".rs-yg-val");
+        const ap = stage.querySelector(".rs-age-val");
+        const nt = stage.querySelector(".rs-stage-note");
+        const pBtn = stage.querySelector(".rs-play-btn");
+        const pLbl = stage.querySelector(".rs-play-lbl");
+        const btns = [...stage.querySelectorAll(".rs-bar")];
+
+        const setS = (idx) => {
+          curIdx = idx;
+          const x = uclSeasons[idx];
+          curRgb = x.rgb;
+          stage.style.setProperty("--era-rgb", x.rgb);
+          wm.textContent = x.s;
+          img.src = x.crest;
+          eName.textContent = x.club;
+          crown.hidden = !x.won;
+          tot.textContent = String(x.cum);
+          yr.textContent = x.full;
+          yg.textContent = String(x.g);
+          ap.textContent = String(x.a);
+          nt.textContent = x.note;
+          btns.forEach((b, i) => {
+            b.classList.toggle("is-active", i === idx);
+            b.classList.toggle("is-past", i < idx);
+            b.classList.toggle("is-future", i > idx);
+          });
+        };
+        setS(18); // start at 140 full total
+
+        let timer = null;
+        const stop = () => { if (timer) { clearInterval(timer); timer = null; } pLbl.textContent = "Play 19 Seasons"; };
+        btns.forEach((b, i) => {
+          b.addEventListener("click", () => { stop(); setS(i); });
+          b.addEventListener("pointerenter", (e) => { if (e.pointerType === "mouse" && !timer) setS(i); });
+        });
+        pBtn.addEventListener("click", () => {
+          if (timer) { stop(); return; }
+          let i = 0; setS(0); pLbl.textContent = "Pause";
+          timer = setInterval(() => { i++; if (i >= uclSeasons.length) { stop(); return; } setS(i); }, 210);
+        });
+        bindClipToggle(stage, () => ({ yt: uclSeasons[curIdx].yt, start: uclSeasons[curIdx].start, label: `${uclSeasons[curIdx].club} UCL (${uclSeasons[curIdx].full})` }));
+        mountDust(stage, () => curRgb);
+        return;
+      }
+
+      /* 2. REAL MADRID — 9-Season Bernabéu 450 Stage */
+      if (page === "real-madrid") {
+        const rmSeasons = [
+          { s: "09/10", full: "2009/10", g: 33, a: 35, start: 24, note: "Debut season in #9 — 33 goals in 35 games." },
+          { s: "10/11", full: "2010/11", g: 53, a: 54, start: 520, note: "Copa del Rey final header vs Barcelona & European Golden Shoe." },
+          { s: "11/12", full: "2011/12", g: 60, a: 55, start: 1180, note: "100-point La Liga title — 46 league goals, 60 in all comps." },
+          { s: "12/13", full: "2012/13", g: 55, a: 55, start: 1960, note: "55 in 55, Supercopa winner & UCL top scorer (12G)." },
+          { s: "13/14", full: "2013/14", g: 51, a: 47, start: 2527, note: "La Décima UCL crown (17G record), Copa del Rey & Ballon d'Or." },
+          { s: "14/15", full: "2014/15", g: 61, a: 54, start: 3250, note: "CAREER-BEST CLUB SEASON — 61 goals (48 La Liga, 4th Golden Shoe)." },
+          { s: "15/16", full: "2015/16", g: 51, a: 48, start: 3895, note: "La Undécima UCL title (16G) + all-time Real Madrid top scorer." },
+          { s: "16/17", full: "2016/17", g: 42, a: 46, start: 4610, note: "La Liga + Back-to-Back UCL double, Cardiff final brace & Ballon d'Or." },
+          { s: "17/18", full: "2017/18", g: 44, a: 44, start: 5180, note: "Three-peat Champions League crown & Turin overhead kick — 450 in 438." },
+        ];
+        let r = 0; rmSeasons.forEach((x) => { r += x.g; x.cum = r; });
+        let curIdx = 8;
+        const barsHtml = rmSeasons.map((x, i) => {
+          const pct = Math.max(16, Math.round((x.g / 61) * 100));
+          return `<button type="button" class="rs-bar" data-idx="${i}" aria-label="${x.full}: ${x.g} goals"><span class="rs-bar-fill" style="height:${pct}%"></span><span class="rs-bar-tip">${x.s} · ${x.g}G</span></button>`;
+        }).join("");
+
+        stage.style.setProperty("--era-rgb", "242, 206, 107");
+        stage.innerHTML = `
+          <canvas class="rs-stage-canvas" aria-hidden="true"></canvas>
+          <div class="rs-stage-wm" aria-hidden="true">450</div>
+          <div class="rs-stage-grid">
+            <div class="rs-stage-left">
+              <div class="rs-stage-era"><img src="/img/teams/real-madrid.png" alt="" width="22" height="22"/><span class="rs-era-name">Real Madrid · 2009–2018</span></div>
+              <div class="rs-stage-num"><b class="rs-total-val">450</b><span>BERNABÉU GOALS</span></div>
+              <div class="rs-stage-meta">
+                <span>Season <b class="rs-yr-val">2017/18</b></span>
+                <span>Scored <b class="rs-yg-val">44</b></span>
+                <span>Apps <b class="rs-age-val">44</b></span>
+                <span>Rate <b>1.03 / G</b></span>
+              </div>
+              <p class="rs-stage-note"></p>
+              <div class="rs-stage-actions">
+                <button type="button" class="rs-play-btn"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg><span class="rs-play-lbl">Play 9 Seasons</span></button>
+                <button type="button" class="rs-clip-btn" data-idle="Watch Season Goals"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2" y="5" width="20" height="14" rx="2"/><polygon points="10 9 15 12 10 15 10 9" fill="currentColor"/></svg><span>Watch Season Goals</span></button>
+              </div>
+            </div>
+            <div class="rs-bars-wrap">
+              <div class="rs-stage-portrait-bar">
+                <div class="rs-stage-portrait">
+                  <img src="/img/ronaldo-450.webp" alt="Cristiano Ronaldo" width="64" height="64" decoding="async"/>
+                  <div><strong>All-Time Real Madrid Top Scorer</strong><span>450 goals in 438 matches · 4 Champions Leagues</span></div>
+                </div>
+                <span class="rs-stage-peak">Peak: <b>61G</b> (14/15)</span>
+              </div>
+              <div class="rs-bars rs-bars-9" role="group" aria-label="Real Madrid goals by season">${barsHtml}</div>
+              <div class="rs-hub-splits">
+                <div><span>La Liga</span><b>311</b></div>
+                <div><span>UCL</span><b>105</b></div>
+                <div><span>Copa del Rey</span><b>22</b></div>
+                <div><span>El Clásico</span><b>18</b></div>
+                <div><span>Hat-Tricks</span><b>44</b></div>
+              </div>
+            </div>
+          </div>
+          <div class="rs-inline-clip" hidden></div>
+        `;
+        insertStage(stage);
+
+        const wm = stage.querySelector(".rs-stage-wm"), tot = stage.querySelector(".rs-total-val"),
+              yr = stage.querySelector(".rs-yr-val"), yg = stage.querySelector(".rs-yg-val"),
+              ap = stage.querySelector(".rs-age-val"), nt = stage.querySelector(".rs-stage-note"),
+              pBtn = stage.querySelector(".rs-play-btn"), pLbl = stage.querySelector(".rs-play-lbl"),
+              btns = [...stage.querySelectorAll(".rs-bar")];
+
+        const setS = (idx) => {
+          curIdx = idx; const x = rmSeasons[idx];
+          wm.textContent = x.s; tot.textContent = String(x.cum); yr.textContent = x.full;
+          yg.textContent = String(x.g); ap.textContent = String(x.a); nt.textContent = x.note;
+          btns.forEach((b, i) => { b.classList.toggle("is-active", i === idx); b.classList.toggle("is-past", i < idx); b.classList.toggle("is-future", i > idx); });
+        };
+        setS(8);
+        let timer = null;
+        const stop = () => { if (timer) { clearInterval(timer); timer = null; } pLbl.textContent = "Play 9 Seasons"; };
+        btns.forEach((b, i) => { b.addEventListener("click", () => { stop(); setS(i); }); b.addEventListener("pointerenter", (e) => { if (e.pointerType === "mouse" && !timer) setS(i); }); });
+        pBtn.addEventListener("click", () => {
+          if (timer) { stop(); return; }
+          let i = 0; setS(0); pLbl.textContent = "Pause";
+          timer = setInterval(() => { i++; if (i >= rmSeasons.length) { stop(); return; } setS(i); }, 280);
+        });
+        bindClipToggle(stage, () => ({ yt: "aeapZzsujqc", start: rmSeasons[curIdx].start, label: `Real Madrid ${rmSeasons[curIdx].full} (${rmSeasons[curIdx].g} Goals)` }));
+        mountDust(stage, () => "242, 206, 107");
+        return;
+      }
+
+      /* 3. RONALDO VS MESSI — Interactive Head-to-Head Arena */
+      if (page === "vs-ronaldo") {
+        const metrics = [
+          { k: "All-Time Goals", cr: LIVE.goals || 992, lm: LIVE.rGoals || 937, note: "Ronaldo leads football's official all-time senior goalscoring chart." },
+          { k: "Champions League", cr: 140, lm: 129, note: "Ronaldo leads UCL goals (140 vs 129), assists (42 vs 40) & titles (5 vs 4)." },
+          { k: "Hat-Tricks", cr: 67, lm: 62, note: "Ronaldo leads career senior hat-tricks across club & international play." },
+          { k: "International Goals", cr: LIVE.argGoals || 146, lm: 115, note: "Ronaldo holds the all-time men's international goalscoring world record." },
+          { k: "Penalties", cr: 186, lm: 110, note: "83.8% career conversion for Ronaldo (186/222) vs 73.3% for Messi." },
+          { k: "Official Assists", cr: 261, lm: 409, note: "Messi holds the all-time career assists lead across club & country." },
+          { k: "Senior Trophies", cr: LIVE.trophies || 36, lm: LIVE.rTrophies || 46, note: "Messi leads total team honours (46 vs 36) and Ballons d'Or (8 vs 5)." },
+        ];
+        stage.style.setProperty("--era-rgb", "242, 206, 107");
+        stage.innerHTML = `
+          <canvas class="rs-stage-canvas" aria-hidden="true"></canvas>
+          <div class="rs-stage-wm" aria-hidden="true">VS</div>
+          <div class="rs-vs-arena">
+            <div class="rs-vs-head">
+              <span class="bd-hero-pill">ALL-TIME TALE OF THE TAPE · 2027</span>
+              <div class="rs-vs-pills">${metrics.map((m, i) => `<button type="button" class="rs-vs-pill${i === 0 ? " is-active" : ""}" data-idx="${i}">${esc(m.k)}</button>`).join("")}</div>
+            </div>
+            <div class="rs-vs-duel">
+              <div class="rs-vs-side is-cr7">
+                <span class="rs-vs-tag">CRISTIANO RONALDO</span>
+                <b class="rs-vs-num" id="rs-vs-cr">${metrics[0].cr}</b>
+              </div>
+              <div class="rs-vs-mid">
+                <span class="rs-vs-metric" id="rs-vs-lbl">${metrics[0].k}</span>
+                <span class="rs-vs-delta" id="rs-vs-delta">CR7 +${metrics[0].cr - metrics[0].lm}</span>
+              </div>
+              <div class="rs-vs-side is-lm10">
+                <span class="rs-vs-tag">LIONEL MESSI</span>
+                <b class="rs-vs-num" id="rs-vs-lm">${metrics[0].lm}</b>
+              </div>
+            </div>
+            <div class="rs-vs-meter">
+              <div class="rs-vs-bar-cr" id="rs-vs-bar-cr" style="width:51.4%"></div>
+              <div class="rs-vs-bar-lm" id="rs-vs-bar-lm" style="width:48.6%"></div>
+            </div>
+            <p class="rs-vs-note" id="rs-vs-note">${esc(metrics[0].note)}</p>
+          </div>
+        `;
+        insertStage(stage);
+        const crEl = stage.querySelector("#rs-vs-cr"), lmEl = stage.querySelector("#rs-vs-lm"),
+              lblEl = stage.querySelector("#rs-vs-lbl"), delEl = stage.querySelector("#rs-vs-delta"),
+              bCr = stage.querySelector("#rs-vs-bar-cr"), bLm = stage.querySelector("#rs-vs-bar-lm"),
+              noteEl = stage.querySelector("#rs-vs-note"), pills = [...stage.querySelectorAll(".rs-vs-pill")];
+
+        const setM = (idx) => {
+          const m = metrics[idx];
+          const sum = Math.max(1, m.cr + m.lm);
+          const pct = Math.max(18, Math.min(82, (m.cr / sum) * 100));
+          crEl.textContent = String(m.cr);
+          lmEl.textContent = String(m.lm);
+          lblEl.textContent = m.k;
+          const diff = m.cr - m.lm;
+          delEl.textContent = diff >= 0 ? `CR7 +${diff}` : `LM10 +${Math.abs(diff)}`;
+          delEl.classList.toggle("is-lm", diff < 0);
+          bCr.style.width = `${pct.toFixed(1)}%`;
+          bLm.style.width = `${(100 - pct).toFixed(1)}%`;
+          noteEl.textContent = m.note;
+          pills.forEach((p, i) => p.classList.toggle("is-active", i === idx));
+        };
+        pills.forEach((p, i) => p.addEventListener("click", () => setM(i)));
+        mountDust(stage, () => "242, 206, 107");
+        return;
+      }
+
+      /* 4. TROPHIES — 36-Trophy Interactive Vault Stage */
+      if (page === "achievements") {
+        const clubs = [
+          { k: "all", label: "All 36 Titles", n: 36, crest: "/img/logo-ronaldostats.svg", rgb: "242, 206, 107", note: "33 club trophies across 5 clubs + 3 international crowns with Portugal, plus 5 Ballons d'Or." },
+          { k: "real madrid", label: "Real Madrid", n: 15, crest: "/img/teams/real-madrid.png", rgb: "242, 206, 107", note: "4× UEFA Champions League, 3× Club World Cup, 2× La Liga, 2× Copa del Rey, 2× Supercopa, 2× UEFA Super Cup." },
+          { k: "manchester united", label: "Man United", n: 9, crest: "/img/teams/man-utd.png", rgb: "239, 68, 68", note: "3× Premier League, 1× Champions League (2008), 1× Club World Cup, 1× FA Cup, 2× League Cup, 1× Community Shield." },
+          { k: "juventus", label: "Juventus", n: 5, crest: "/img/teams/juventus.png", rgb: "226, 232, 240", note: "2× Serie A (2019, 2020), 2× Supercoppa Italiana, 1× Coppa Italia." },
+          { k: "al nassr", label: "Al Nassr", n: 3, crest: "/img/teams/al-nassr.png", rgb: "250, 204, 21", note: "2023 Arab Club Champions Cup, 2025/26 Saudi Pro League & 2026 Saudi Super Cup." },
+          { k: "portugal", label: "Portugal", n: 3, crest: "/img/teams/portugal.png", rgb: "34, 197, 94", note: "UEFA EURO 2016 + two UEFA Nations League titles (2019 & 2025)." },
+          { k: "sporting", label: "Sporting CP", n: 1, crest: "/img/teams/sporting.png", rgb: "34, 197, 94", note: "2002 Supertaça Cândido de Oliveira in his debut senior campaign." },
+        ];
+        let curRgb = "242, 206, 107";
+        stage.style.setProperty("--era-rgb", curRgb);
+        stage.innerHTML = `
+          <canvas class="rs-stage-canvas" aria-hidden="true"></canvas>
+          <div class="rs-stage-wm" aria-hidden="true">36</div>
+          <div class="rs-hub-compact">
+            <div class="rs-hub-row">
+              <div>
+                <div class="rs-stage-era"><img src="/img/logo-ronaldostats.svg" alt="" width="22" height="22"/><span class="rs-era-name">Complete Career Vault</span></div>
+                <div class="rs-stage-num"><b class="rs-total-val">36</b><span>SENIOR TROPHIES</span></div>
+                <p class="rs-stage-note">${esc(clubs[0].note)}</p>
+              </div>
+              <div class="rs-hub-splits rs-hub-splits-vert">
+                <div><span>Ballons d'Or</span><b>5×</b></div>
+                <div><span>Champions Leagues</span><b>5×</b></div>
+                <div><span>Golden Shoes</span><b>4×</b></div>
+                <div><span>League Titles</span><b>8×</b></div>
+              </div>
+            </div>
+            <div class="rs-vs-pills">${clubs.map((c, i) => `<button type="button" class="rs-vs-pill${i === 0 ? " is-active" : ""}" data-idx="${i}">${esc(c.label)} (${c.n})</button>`).join("")}</div>
+          </div>
+        `;
+        insertStage(stage);
+        const wm = stage.querySelector(".rs-stage-wm"), tot = stage.querySelector(".rs-total-val"),
+              img = stage.querySelector(".rs-stage-era img"), eName = stage.querySelector(".rs-era-name"),
+              nt = stage.querySelector(".rs-stage-note"), pills = [...stage.querySelectorAll(".rs-vs-pill")];
+        const setC = (idx) => {
+          const c = clubs[idx]; curRgb = c.rgb;
+          stage.style.setProperty("--era-rgb", c.rgb);
+          wm.textContent = String(c.n); tot.textContent = String(c.n);
+          img.src = c.crest; eName.textContent = c.label; nt.textContent = c.note;
+          pills.forEach((p, i) => p.classList.toggle("is-active", i === idx));
+          document.querySelectorAll(".trophy-group").forEach((g) => {
+            if (c.k === "all") { g.style.opacity = ""; return; }
+            const txt = (g.querySelector("h2")?.textContent || "").toLowerCase();
+            g.style.opacity = txt.includes(c.k) ? "1" : "0.28";
+          });
+        };
+        pills.forEach((p, i) => p.addEventListener("click", () => setC(i)));
+        mountDust(stage, () => curRgb);
+        return;
+      }
+
+      /* 5. TIMELINE — 6-Chapter Era Deck Stage */
+      if (page === "timeline") {
+        const chapters = [
+          { label: "Sporting CP", yrs: "2002–03", g: "5G", crest: "/img/teams/sporting.png", rgb: "34, 197, 94", note: "Lisbon debut at 17 — 31 apps, 5 goals, caught Sir Alex Ferguson's eye." },
+          { label: "Man United", yrs: "2003–09", g: "118G", crest: "/img/teams/man-utd.png", rgb: "239, 68, 68", note: "3 Premier Leagues, 2008 UCL, first Ballon d'Or & Golden Shoe." },
+          { label: "Real Madrid", yrs: "2009–18", g: "450G", crest: "/img/teams/real-madrid.png", rgb: "242, 206, 107", note: "450 goals in 438 games, 4 Champions Leagues, 4 Ballons d'Or." },
+          { label: "Juventus", yrs: "2018–21", g: "101G", crest: "/img/teams/juventus.png", rgb: "226, 232, 240", note: "Fastest player to 100 Juve goals, 2 Serie A titles & Capocannoniere." },
+          { label: "Man Utd II", yrs: "2021–22", g: "27G", crest: "/img/teams/man-utd.png", rgb: "239, 68, 68", note: "Passed 800 career goals & all-time men's international record." },
+          { label: "Al Nassr", yrs: "2023–27", g: `${LIVE.alnassrGoals || 145}G`, crest: "/img/teams/al-nassr.png", rgb: "250, 204, 21", note: `35-goal SPL record, 2025/26 title, chasing 1,000 (${LIVE.goals || 992} now).` },
+        ];
+        let curRgb = "242, 206, 107";
+        stage.style.setProperty("--era-rgb", curRgb);
+        stage.innerHTML = `
+          <canvas class="rs-stage-canvas" aria-hidden="true"></canvas>
+          <div class="rs-stage-wm" aria-hidden="true">02–26</div>
+          <div class="rs-hub-compact">
+            <div class="rs-hub-row">
+              <div>
+                <div class="rs-stage-era"><img src="/img/teams/real-madrid.png" alt="" width="22" height="22"/><span class="rs-era-name">Six Career Chapters · 2002–2027</span></div>
+                <div class="rs-stage-num"><b class="rs-total-val">${LIVE.goals || 992}</b><span>25 YEARS OF GOALS</span></div>
+                <p class="rs-stage-note">${esc(chapters[2].note)}</p>
+              </div>
+            </div>
+            <div class="rs-era-deck">
+              ${chapters.map((c, i) => `<button type="button" class="rs-era-card${i === 2 ? " is-active" : ""}" data-idx="${i}"><img src="${c.crest}" alt="" width="24" height="24"/><div><strong>${esc(c.label)}</strong><span>${c.yrs}</span></div><b>${c.g}</b></button>`).join("")}
+            </div>
+          </div>
+        `;
+        insertStage(stage);
+        const wm = stage.querySelector(".rs-stage-wm"), img = stage.querySelector(".rs-stage-era img"),
+              eName = stage.querySelector(".rs-era-name"), nt = stage.querySelector(".rs-stage-note"),
+              tot = stage.querySelector(".rs-total-val"), cards = [...stage.querySelectorAll(".rs-era-card")];
+        cards.forEach((btn, i) => btn.addEventListener("click", () => {
+          const c = chapters[i]; curRgb = c.rgb;
+          stage.style.setProperty("--era-rgb", c.rgb);
+          wm.textContent = c.yrs; img.src = c.crest; eName.textContent = `${c.label} · ${c.yrs}`;
+          tot.textContent = c.g; nt.textContent = c.note;
+          cards.forEach((x, j) => x.classList.toggle("is-active", j === i));
+        }));
+        mountDust(stage, () => curRgb);
+        return;
+      }
+
+      /* 6. DASHBOARD / BYYEAR / BYSEASON — Broadcast Telemetry Stage */
+      let data = null;
+      try { const res = await fetch("/data/ronaldo-data.json"); if (res.ok) data = await res.json(); } catch (_) {}
+      const totalG = data?.totals?.combined?.goals || LIVE.goals || 992;
+      const totalA = data?.totals?.combined?.appearances || LIVE.apps || 1349;
+
+      if (page === "dashboard") {
+        stage.style.setProperty("--era-rgb", "242, 206, 107");
+        const splits = [
+          { lbl: "Right Foot", val: 633, pct: 64 },
+          { lbl: "Left Foot", val: 183, pct: 18 },
+          { lbl: "Headers", val: 164, pct: 17 },
+          { lbl: "Penalties", val: 186, pct: 19 },
+          { lbl: "Free Kicks", val: 66, pct: 7 },
+        ];
+        stage.innerHTML = `
+          <canvas class="rs-stage-canvas" aria-hidden="true"></canvas>
+          <div class="rs-stage-wm" aria-hidden="true">${totalG}</div>
+          <div class="rs-hub-compact">
+            <div class="rs-hub-row">
+              <div>
+                <div class="rs-stage-era"><img src="/img/logo-ronaldostats.svg" alt="" width="22" height="22"/><span class="rs-era-name">Interactive Stat Lab · 2002–2027</span></div>
+                <div class="rs-stage-num"><b>${totalG}</b><span>GOALS IN ${totalA.toLocaleString("en-US")} GAMES</span></div>
+              </div>
+              <div class="rs-hub-splits rs-hub-splits-vert">
+                <div><span>Goals / Game</span><b>${(totalG / totalA).toFixed(2)}</b></div>
+                <div><span>Non-Penalty</span><b>806</b></div>
+                <div><span>G+A Total</span><b>1,253</b></div>
+                <div><span>To 1,000</span><b>${Math.max(0, 1000 - totalG)}</b></div>
+              </div>
+            </div>
+            <div class="rs-lab-bars">
+              ${splits.map((s) => `<div class="rs-lab-row"><span>${s.lbl}</span><div class="rs-lab-track"><i style="width:${s.pct}%"></i></div><b>${s.val}</b></div>`).join("")}
+            </div>
+          </div>
+        `;
+        insertStage(stage);
+        mountDust(stage, () => "242, 206, 107");
+        return;
+      }
+
+      if (page === "byyear" || page === "byseason") {
+        const years = Array.isArray(data?.calendarYears) ? data.calendarYears : [];
+        const seasons = Array.isArray(data?.clubSeasons) ? data.clubSeasons : [];
+        const items = page === "byyear"
+          ? years.map((y) => ({ k: String(y.year), g: y.goals || 0, sub: `Age ${y.year - 1985} · ${y.careerTotal || 0} total` }))
+          : seasons.map((s) => ({ k: s.season, g: s.goals || 0, sub: `${s.club} · ${s.apps} apps` }));
+        if (!items.length) return;
+        const peak = items.reduce((b, c) => (c.g > b.g ? c : b), items[0]);
+        stage.style.setProperty("--era-rgb", "242, 206, 107");
+        stage.innerHTML = `
+          <canvas class="rs-stage-canvas" aria-hidden="true"></canvas>
+          <div class="rs-stage-wm" aria-hidden="true">${peak.g}</div>
+          <div class="rs-stage-grid">
+            <div class="rs-stage-left">
+              <div class="rs-stage-era"><img src="/img/logo-ronaldostats.svg" alt="" width="22" height="22"/><span class="rs-era-name">${page === "byyear" ? "Annual Goal Telemetry" : "27 Club Campaigns"}</span></div>
+              <div class="rs-stage-num"><b class="rs-total-val">${peak.g}</b><span>${page === "byyear" ? "PEAK YEAR (" + peak.k + ")" : "PEAK SEASON (" + peak.k + ")"}</span></div>
+              <p class="rs-stage-note">${esc(peak.sub)} — Hover any bar to inspect all ${items.length} ${page === "byyear" ? "calendar years" : "club seasons"}.</p>
+            </div>
+            <div class="rs-bars-wrap">
+              <div class="rs-bars" style="grid-template-columns:repeat(${items.length},minmax(0,1fr));" role="group">
+                ${items.map((x, i) => `<button type="button" class="rs-bar${x.k === peak.k ? " is-active" : " is-past"}" data-idx="${i}" aria-label="${esc(x.k)}: ${x.g} goals"><span class="rs-bar-fill" style="height:${Math.max(8, Math.round((x.g / Math.max(1, peak.g)) * 100))}%"></span><span class="rs-bar-tip">${esc(x.k)} · ${x.g}G</span></button>`).join("")}
+              </div>
+            </div>
+          </div>
+        `;
+        insertStage(stage);
+        const tot = stage.querySelector(".rs-total-val"), sp = stage.querySelector(".rs-stage-num span"),
+              nt = stage.querySelector(".rs-stage-note"), wm = stage.querySelector(".rs-stage-wm"),
+              btns = [...stage.querySelectorAll(".rs-bar")];
+        const show = (i) => {
+          const x = items[i];
+          tot.textContent = String(x.g);
+          sp.textContent = `GOALS IN ${x.k}`;
+          nt.textContent = x.sub;
+          wm.textContent = x.k.slice(-5);
+          btns.forEach((b, j) => { b.classList.toggle("is-active", j === i); b.classList.toggle("is-past", j !== i); });
+        };
+        btns.forEach((b, i) => {
+          b.addEventListener("click", () => show(i));
+          b.addEventListener("pointerenter", (e) => { if (e.pointerType === "mouse") show(i); });
+        });
+        mountDust(stage, () => "242, 206, 107");
+      }
+    };
+
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", mount, { once: true });
+    } else {
+      setTimeout(mount, 40);
+    }
+  } catch (_) {}
+})();
+
 /* Keyboard users land here first: one Tab press reveals a jump-to-content link. */
 function ensureSkipLink() {
   if (typeof document === "undefined") return;
