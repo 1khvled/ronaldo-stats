@@ -17606,6 +17606,7 @@ h1, h2, h3 {
   font-family: var(--font-head) !important;
   font-size: 0.82rem !important;
   letter-spacing: 0.12em !important;
+  white-space: nowrap !important;
 }
 .kpi-num {
   font-size: clamp(2.1rem, 3vw, 2.75rem) !important;
@@ -19044,4 +19045,23 @@ html:not([data-theme="dark"]) .rail-nav a[aria-current="page"] .rail-item-meta {
   .rs-vs-side, .rs-vs-side.is-lm10 { align-items: center; text-align: center; }
   .rs-era-deck { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .rs-hub-splits { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* Unify hub CTA bar (.hub-monetize-bar / .hub-monetize-watch) into obsidian + gold */
+[data-theme="dark"] .hub-monetize-bar,
+[data-theme="dark"] .hub-cta-bar {
+  background: #09090b !important;
+  border: 1px solid rgba(255, 255, 255, 0.095) !important;
+  border-left: 1px solid rgba(255, 255, 255, 0.095) !important;
+  border-radius: 14px !important;
+}
+[data-theme="dark"] .hub-monetize-watch {
+  background: #f2ce6b !important;
+  color: #09090b !important;
+  border: 0 !important;
+  border-radius: 999px !important;
+  font-weight: 800 !important;
+}
+[data-theme="dark"] .hub-monetize-watch:hover {
+  filter: brightness(1.08);
 }

@@ -1747,7 +1747,7 @@ function ensureDesktopBrandHeader() {
           <div class="rs-stage-grid">
             <div class="rs-stage-left">
               <div class="rs-stage-era"><img src="/img/teams/real-madrid.png" alt="" width="22" height="22"/><span class="rs-era-name">Real Madrid · 2009–2018</span></div>
-              <div class="rs-stage-num"><b class="rs-total-val">450</b><span>BERNABÉU GOALS</span></div>
+              <div class="rs-stage-num"><b class="rs-total-val">450</b><span>CLUB GOALS</span></div>
               <div class="rs-stage-meta">
                 <span>Season <b class="rs-yr-val">2017/18</b></span>
                 <span>Scored <b class="rs-yg-val">44</b></span>
