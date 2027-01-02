@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated": "2027-01-01",
+    "updated": "2027-01-02",
     "source": "YouTube oEmbed-verified embeds ($0, no re-hosting)",
-    "totalMappedMatches": 313,
-    "matchSpecific": 90,
+    "totalMappedMatches": 317,
+    "matchSpecific": 94,
     "compilationFallbacks": 223,
     "deadIdsReplaced": [
       "BMzp4Ob2OK8",
@@ -49,10 +49,10 @@
       "kind": "compilation"
     },
     "Al Nassr 2025": {
-      "id": "7luPd6Grrmk",
-      "videoUrl": "https://www.youtube.com/watch?v=7luPd6Grrmk",
-      "title": "Cristiano Ronaldo 30 Crazy Goals with Al-Nassr FC",
-      "publisher": "rom7ooo",
+      "id": "FUrgSSx2JvQ",
+      "videoUrl": "https://www.youtube.com/watch?v=FUrgSSx2JvQ",
+      "title": "Cristiano Ronaldo All 30 Goals For Al Nassr 2025/26 Season 🏆",
+      "publisher": "MERCURIAL7i",
       "kind": "compilation"
     },
     "Al Nassr 2026": {
@@ -2588,6 +2588,38 @@
       "publisher": "rom7ooo",
       "kind": "compilation",
       "fallbackKey": "Al Nassr 2025"
+    },
+    "2009-09-15|fc zurich": {
+      "id": "5_QRwCL7hRw",
+      "videoUrl": "https://www.youtube.com/watch?v=5_QRwCL7hRw",
+      "title": "Cristiano Ronaldo’s First Champions League Goal for Real Madrid | 2009 vs Zürich",
+      "publisher": "Aramprofootball",
+      "kind": "clip",
+      "score": 107
+    },
+    "2009-08-29|deportivo de la coruna": {
+      "id": "Er1X6MJjbf8",
+      "videoUrl": "https://www.youtube.com/watch?v=Er1X6MJjbf8",
+      "title": "Cristiano Ronaldo scores his 1st La Liga goal | Aug. 29, 2009 | Real Madrid vs. Deportivo La Coruña",
+      "publisher": "Milestone Highlights",
+      "kind": "clip",
+      "score": 142
+    },
+    "2009-09-12|rcd espanyol": {
+      "id": "xpdFSnwswg0",
+      "videoUrl": "https://www.youtube.com/watch?v=xpdFSnwswg0",
+      "title": "Golazo de Cristiano Ronaldo (4-0) Real Madrid - RCD Espanyol",
+      "publisher": "LALIGA EA SPORTS",
+      "kind": "clip",
+      "score": 97
+    },
+    "2010-06-21|north korea": {
+      "id": "baZUlkxbXrU",
+      "videoUrl": "https://www.youtube.com/watch?v=baZUlkxbXrU",
+      "title": "Cristiano Ronaldo First Goal Fifa World Cup 2010 Portugal vs. North Korea",
+      "publisher": "David Gambrell",
+      "kind": "clip",
+      "score": 142
     }
   }
 }

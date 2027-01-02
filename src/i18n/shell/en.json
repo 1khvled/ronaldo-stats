@@ -2805,7 +2805,7 @@
   "pages": [
    "gear"
   ],
-  "ctx": "The photograph is the listing's own image on Amazon  [Amazon prices and stock change, so the listing always shows the live price] $76.03"
+  "ctx": "The photograph is the listing's own image on Amazon  [Amazon prices and stock change, so the listing always shows the live price] $75.64"
  },
  "Annual Goal Totals &amp; Cumulative Career Trajectory": {
   "count": 1,
@@ -3092,14 +3092,14 @@
   "pages": [
    "gear"
   ],
-  "ctx": "Apparel &amp; Fan Wear  [CR7 Heavyweight Fleece Hoodie] ★★★★★"
+  "ctx": "Apparel &amp; Fan Wear  [CR7 Heavyweight Fleece Hoodie] The photograph is the listing's own image on Amazon"
  },
  "CR7 Match Football, Size 5": {
   "count": 1,
   "pages": [
    "gear"
   ],
-  "ctx": "Balls &amp; Equipment  [CR7 Match Football, Size 5] The photograph is the listing's own image on Amazon"
+  "ctx": "Balls &amp; Equipment  [CR7 Match Football, Size 5] ★★★★☆"
  },
  "CR7 Signature Match Boots": {
   "count": 1,
@@ -3380,7 +3380,7 @@
   "ctx": "Price checked on Amazon  [Check on Amazon ↗] Tournament Kit"
  },
  "Check the listing for the price": {
-  "count": 4,
+  "count": 2,
   "pages": [
    "gear"
   ],
@@ -7073,7 +7073,7 @@
   "pages": [
    "gear"
   ],
-  "ctx": "Official Matchwear  [Portugal National Team Shirt] The photograph is the listing's own image on Amazon"
+  "ctx": "Official Matchwear  [Portugal National Team Shirt] ★★★★★"
  },
  "Portugal crest": {
   "count": 2,
@@ -7180,11 +7180,11 @@
   "ctx": "3  [Premier League title; United reached the final] 2007/08"
  },
  "Price checked on Amazon": {
-  "count": 6,
+  "count": 8,
   "pages": [
    "gear"
   ],
-  "ctx": "$76.03  [Price checked on Amazon] Check on Amazon ↗"
+  "ctx": "$75.64  [Price checked on Amazon] Check on Amazon ↗"
  },
  "Primary": {
   "count": 10,
@@ -10021,11 +10021,11 @@
   "ctx": "Both the body-part split and the open-play figure are aggregators' numbers:  [provisional until a hand count] is finished."
  },
  "reviews": {
-  "count": 4,
+  "count": 5,
   "pages": [
    "gear"
   ],
-  "ctx": "20  [reviews] The photograph is the listing's own image on Amazon"
+  "ctx": "16  [reviews] The photograph is the listing's own image on Amazon"
  },
  "ronaldostats.site": {
   "count": 10,
