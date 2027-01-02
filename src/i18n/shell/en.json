@@ -106,7 +106,7 @@
   "pages": [
    "index"
   ],
-  "ctx": "806 Non-Penalty Goals (NPG)  [(0.60 non-penalty goals per match) — open play and free kicks together.] 185 penalty goals"
+  "ctx": "806 Non-Penalty Goals (NPG)  [(0.60 non-penalty goals per match) — open play and free kicks together.] 186 penalty goals"
  },
  "(0.74 goals per game), 36 trophies, and 5 Ballons d'Or across Sporting CP, Manchester United, Real Madrid, Juventus, Al Nassr and Portugal. Explore every": {
   "count": 1,
@@ -192,6 +192,13 @@
   ],
   "ctx": "900 Career Goals  [(5 September 2024): the first player to reach 900 in official senior football. Track the] year-by-year goals log"
  },
+ "(all-time UCL-era record): 2008 for Manchester United against Chelsea, 2014 for Real Madrid against Atlético Madrid, and a brace in 2017 against Juventus. He also scored the winning penalty in the 2016 shootout and won five European titles (2008, 2014, 2016, 2017, 2018).": {
+  "count": 1,
+  "pages": [
+   "champions-league"
+  ],
+  "ctx": "4 goals across three UEFA Champions League finals  [(all-time UCL-era record): 2008 for Manchester United against Chelsea, 2014 for Real Madrid against Atlético Madrid, and a brace in 2017 against Juventus. He also scored the winning penalty in the 2016 shootout and won five European titles (2008, 2"
+ },
  ") and Champions League goals (": {
   "count": 1,
   "pages": [
@@ -211,14 +218,14 @@
   "pages": [
    "ronaldo-vs-messi"
   ],
-  "ctx": "185 vs 110  [), hat-tricks (] 67 vs 62"
+  "ctx": "186 vs 110  [), hat-tricks (] 67 vs 62"
  },
  "), penalties (": {
   "count": 1,
   "pages": [
    "ronaldo-vs-messi"
   ],
-  "ctx": "1,349 vs 1,184  [), penalties (] 185 vs 110"
+  "ctx": "1,349 vs 1,184  [), penalties (] 186 vs 110"
  },
  "), the appearance count (": {
   "count": 1,
@@ -248,6 +255,13 @@
   ],
   "ctx": "992 goals  [, Ronaldo is] 8 short"
  },
+ ", Ronaldo scored": {
+  "count": 1,
+  "pages": [
+   "champions-league"
+  ],
+  "ctx": "8 December 2015  [, Ronaldo scored] 4 goals"
+ },
  ", a converted penalty against Croatia in the UEFA Nations League — the first player to reach 900 senior goals.": {
   "count": 1,
   "pages": [
@@ -268,6 +282,13 @@
    "trophies"
   ],
   "ctx": "30 Sep 2015  [, against Malmö, in the season he passed Messi to become the all-time Champions League top scorer.] When did Ronaldo score his 900th career goal?"
+ },
+ ", and holds the all-time assist record with 42.": {
+  "count": 1,
+  "pages": [
+   "champions-league"
+  ],
+  "ctx": "67 knockout-stage goals  [, and holds the all-time assist record with 42.] 5&times; European Champion:"
  },
  ", for Juventus against SPAL.": {
   "count": 1,
@@ -849,13 +870,6 @@
   ],
   "ctx": "1.03  [15 Team Trophies, 4 Champions Leagues, 3 Pichichis] Juventus (2018–2022)"
  },
- "16 December 2026": {
-  "count": 1,
-  "pages": [
-   "index"
-  ],
-  "ctx": "on  [16 December 2026] — his 144th for the club, an 82' left-foot finish completing a brace (#990 and #992) in a 4–2 Saudi Pro League win against Al Fayha."
- },
  "166 apps": {
   "count": 1,
   "pages": [
@@ -877,26 +891,26 @@
   ],
   "ctx": "500 Goals  [18 Apr 2017] Fifth Ballon d'Or and a 100th Champions League goal"
  },
- "185 penalty goals": {
-  "count": 2,
-  "pages": [
-   "index"
-  ],
-  "ctx": "Ronaldo has scored  [185 penalty goals] from 220 attempts across club and country (83.6% conversion)."
- },
- "185 vs 110": {
-  "count": 1,
-  "pages": [
-   "ronaldo-vs-messi"
-  ],
-  "ctx": "), penalties (  [185 vs 110] ), hat-tricks ("
- },
  "186 from 222 (83.8%)": {
   "count": 1,
   "pages": [
    "index"
   ],
   "ctx": "Penalties:  [186 from 222 (83.8%)] Direct Free Kicks:"
+ },
+ "186 penalty goals": {
+  "count": 2,
+  "pages": [
+   "index"
+  ],
+  "ctx": "Ronaldo has scored  [186 penalty goals] from 222 attempts across club and country (83.8% conversion)."
+ },
+ "186 vs 110": {
+  "count": 1,
+  "pages": [
+   "ronaldo-vs-messi"
+  ],
+  "ctx": "), penalties (  [186 vs 110] ), hat-tricks ("
  },
  "19y 128d": {
   "count": 1,
@@ -927,6 +941,27 @@
    "timeline"
   ],
   "ctx": "Ballon d'Or #1  [1st Ballon d'Or] Real Madrid"
+ },
+ "1× Saudi Pro League (2026), 1× Saudi Super Cup (2026), 1× Arab Club Champions Cup (2023)": {
+  "count": 1,
+  "pages": [
+   "trophies"
+  ],
+  "ctx": "3  [1× Saudi Pro League (2026), 1× Saudi Super Cup (2026), 1× Arab Club Champions Cup (2023)] Portugal"
+ },
+ "1× Supertaça Cândido de Oliveira (2002)": {
+  "count": 1,
+  "pages": [
+   "trophies"
+  ],
+  "ctx": "1  [1× Supertaça Cândido de Oliveira (2002)] Senior Career Total"
+ },
+ "1× UEFA EURO (2016), 2× UEFA Nations League (2019, 2025)": {
+  "count": 1,
+  "pages": [
+   "trophies"
+  ],
+  "ctx": "3  [1× UEFA EURO (2016), 2× UEFA Nations League (2019, 2025)] Sporting CP"
  },
  "2 Dec 2008": {
   "count": 1,
@@ -1160,6 +1195,13 @@
   ],
   "ctx": "—  [23 Aug 2025] 40y 199d"
  },
+ "23 December 2026": {
+  "count": 1,
+  "pages": [
+   "index"
+  ],
+  "ctx": "on  [23 December 2026] — his 145th for the club, a 72' right-foot penalty in a 3–1 Saudi Super Cup win against Al-Ahli."
+ },
  "234 apps": {
   "count": 1,
   "pages": [
@@ -1259,6 +1301,13 @@
   ],
   "ctx": "— Ronaldo returns to Old Trafford on a two-year deal, scoring twice on his debut against Newcastle and adding 24 goals in all competitions that season.  [2nd spell] Man United Return"
  },
+ "2× Serie A, 2× Supercoppa Italiana, 1× Coppa Italia": {
+  "count": 1,
+  "pages": [
+   "trophies"
+  ],
+  "ctx": "5  [2× Serie A, 2× Supercoppa Italiana, 1× Coppa Italia] Al Nassr"
+ },
  "3 Team Trophies — EURO 2016, Nations League 2019 &amp; 2025": {
   "count": 1,
   "pages": [
@@ -1302,6 +1351,13 @@
    "real-madrid"
   ],
   "ctx": "▾  [311 in La Liga, 105 in the Champions League, 22 in the Copa del Rey and 12 in the Supercopa de España, the UEFA Super Cup and the FIFA Club World Cup: 450 goals in 438 appearances.] How many hat-tricks did Ronaldo score?"
+ },
+ "33 Club Trophies + 3 International Trophies (plus 5 Ballons d'Or &amp; 4 European Golden Shoes)": {
+  "count": 1,
+  "pages": [
+   "trophies"
+  ],
+  "ctx": "36  [33 Club Trophies + 3 International Trophies (plus 5 Ballons d'Or &amp; 4 European Golden Shoes)] Every Trophy Won by Club &amp; Country"
  },
  "346 apps": {
   "count": 1,
@@ -1410,6 +1466,13 @@
   ],
   "ctx": "5 Sep 2024  [39y 213d] —"
  },
+ "3× Premier League, 2× League Cup, 1× UEFA Champions League, 1× FIFA Club World Cup, 1× FA Cup, 1× Community Shield": {
+  "count": 1,
+  "pages": [
+   "trophies"
+  ],
+  "ctx": "9  [3× Premier League, 2× League Cup, 1× UEFA Champions League, 1× FIFA Club World Cup, 1× FA Cup, 1× Community Shield] Juventus"
+ },
  "4 apps, 2 goals &middot; 2 apps, 1 goals": {
   "count": 1,
   "pages": [
@@ -1430,6 +1493,20 @@
    "goalsbyseason"
   ],
   "ctx": "6  [4 apps, 4 goals &middot; 3 apps, 2 goals] 2017"
+ },
+ "4 goals": {
+  "count": 1,
+  "pages": [
+   "champions-league"
+  ],
+  "ctx": ", Ronaldo scored  [4 goals] in a single Champions League match against Malmö FF in an 8–0 Real Madrid victory. He also recorded 8 Champions League hat-tricks, including iconic knockout trebles against Wolfsburg, Bayern Munich, and Atlético Madrid. Read our"
+ },
+ "4 goals across three UEFA Champions League finals": {
+  "count": 1,
+  "pages": [
+   "champions-league"
+  ],
+  "ctx": "Ronaldo scored  [4 goals across three UEFA Champions League finals] (all-time UCL-era record): 2008 for Manchester United against Chelsea, 2014 for Real Madrid against Atlético Madrid, and a brace in 2017 against Juventus. He also scored the winning penalty in the 2016 shootout and won five European"
  },
  "40y 110d": {
   "count": 1,
@@ -1502,6 +1579,13 @@
    "trophies"
   ],
   "ctx": "Real Madrid  [450G] UCL Hub"
+ },
+ "4× UEFA Champions League, 3× FIFA Club World Cup, 2× La Liga, 2× Copa del Rey, 2× Supercopa de España, 2× UEFA Super Cup": {
+  "count": 1,
+  "pages": [
+   "trophies"
+  ],
+  "ctx": "15  [4× UEFA Champions League, 3× FIFA Club World Cup, 2× La Liga, 2× Copa del Rey, 2× Supercopa de España, 2× UEFA Super Cup] Manchester United"
  },
  "5 Ballon d'Or Awards": {
   "count": 1,
@@ -1595,7 +1679,7 @@
   "pages": [
    "champions-league"
   ],
-  "ctx": "Cristiano Ronaldo scored 140 goals in 183 UEFA Champions League appearances across 19 campaigns for Manchester United, Real Madrid and Juventus, won the competition five times and holds the all-time assist record with 42.  [5&times; European Champion:] 2008, 2014, 2016, 2017 and 2018 &mdash; 140 Cha"
+  "ctx": ", and holds the all-time assist record with 42.  [5&times; European Champion:] 2008, 2014, 2016, 2017 and 2018 &mdash; 140 Champions League goals in 183 appearances."
  },
  "5-Time Winner": {
   "count": 1,
@@ -1716,12 +1800,33 @@
   ],
   "ctx": "— a widely published compiled tally, provisional until a match-by-match hand count is finished.  [67 Career Hat-Tricks] for club and country, including 10 for Portugal — a world record for an international player."
  },
+ "67 UCL Knockout Goals": {
+  "count": 1,
+  "pages": [
+   "champions-league"
+  ],
+  "ctx": "UEFA Champions League  [67 UCL Knockout Goals] Road to 1,000 Goals"
+ },
+ "67 UCL Knockout Goals breakdown": {
+  "count": 1,
+  "pages": [
+   "champions-league"
+  ],
+  "ctx": "in a single Champions League match against Malmö FF in an 8–0 Real Madrid victory. He also recorded 8 Champions League hat-tricks, including iconic knockout trebles against Wolfsburg, Bayern Munich, and Atlético Madrid. Read our  [67 UCL Knockout Goals breakdown] ."
+ },
  "67 career hat-tricks": {
   "count": 1,
   "pages": [
    "index"
   ],
   "ctx": "Ronaldo has scored  [67 career hat-tricks] for club and country, including"
+ },
+ "67 knockout-stage goals": {
+  "count": 1,
+  "pages": [
+   "champions-league"
+  ],
+  "ctx": "and Juventus (14), won the competition five times, scored a record  [67 knockout-stage goals] , and holds the all-time assist record with 42."
  },
  "67 vs 62": {
   "count": 1,
@@ -1786,6 +1891,13 @@
    "dashboard"
   ],
   "ctx": "Goal #700  [700th career goal] Ukraine"
+ },
+ "8 December 2015": {
+  "count": 1,
+  "pages": [
+   "champions-league"
+  ],
+  "ctx": "On  [8 December 2015] , Ronaldo scored"
  },
  "8 goals to go": {
   "count": 1,
@@ -2219,12 +2331,12 @@
   ],
   "ctx": "140 Champions League Goals  [: the all-time record in Europe's biggest club competition.] 36 Senior Trophies Won"
  },
- ": with 992 goals, Ronaldo is 13 short of 1,000 official senior goals.": {
+ ": with 992 goals, Ronaldo is 8 short of 1,000 official senior goals. Track pace on our": {
   "count": 1,
   "pages": [
    "index"
   ],
-  "ctx": "Road to 1,000 Career Goals  [: with 992 goals, Ronaldo is 13 short of 1,000 official senior goals.] Team / Competition"
+  "ctx": "Road to 1,000 Career Goals  [: with 992 goals, Ronaldo is 8 short of 1,000 official senior goals. Track pace on our] Road to 1,000 goals tracker"
  },
  ": with Manchester United in 2008 and with Real Madrid in 2014, 2016, 2017 and 2018. View the full data on our": {
   "count": 1,
@@ -2601,12 +2713,13 @@
   "ctx": "800th club goal  [Al Fateh] 26 May 2025"
  },
  "Al Nassr": {
-  "count": 26,
+  "count": 27,
   "pages": [
    "dashboard",
    "goalsbyseason",
    "index",
-   "timeline"
+   "timeline",
+   "trophies"
   ],
   "ctx": "346 apps  [Al Nassr] 145"
  },
@@ -2666,12 +2779,12 @@
   ],
   "ctx": "Active  [Al Nassr · Portugal] Real Madrid"
  },
- "Al Nassr — 2 trophies": {
+ "Al Nassr — 3 trophies": {
   "count": 1,
   "pages": [
    "trophies"
   ],
-  "ctx": "2018, 2020  [Al Nassr — 2 trophies] Arab Club Champions Cup"
+  "ctx": "2018, 2020  [Al Nassr — 3 trophies] Arab Club Champions Cup"
  },
  "Al Nassr: 140 goals": {
   "count": 1,
@@ -2701,6 +2814,14 @@
    "goalsbyseason"
   ],
   "ctx": "Bars: goals that year (peak 69, 2013).  [All 27 club seasons: Sporting CP 2002/03, Manchester United 2003/04&ndash;2008/09 and 2021/22&ndash;2022/23, Real Madrid 2009/10&ndash;2017/18, Juventus 2018/19&ndash;2021/22 and Al Nassr 2022/23&ndash;2026/27.] Season"
+ },
+ "All 67 Career Hat-Tricks": {
+  "count": 2,
+  "pages": [
+   "champions-league",
+   "trophies"
+  ],
+  "ctx": "Check all 366 calendar days and watch every official goal Ronaldo scored on your birthday.  [All 67 Career Hat-Tricks] Complete chronological list of every senior hat-trick with video clips."
  },
  "All Products (": {
   "count": 1,
@@ -2871,7 +2992,7 @@
   "pages": [
    "trophies"
   ],
-  "ctx": "Al Nassr — 2 trophies  [Arab Club Champions Cup] ×1"
+  "ctx": "Al Nassr — 3 trophies  [Arab Club Champions Cup] ×1"
  },
  "Arab Club Champions Cup / Saudi Super Cup": {
   "count": 1,
@@ -3017,12 +3138,12 @@
   ],
   "ctx": "Current career total: 992 goals  [Bars: goals that year (peak 69, 2013). Line: cumulative career climb to 992.] Goals, running career total and age for every calendar year since Ronaldo's 2002 debut."
  },
- "Because the two careers distribute their output differently. Ronaldo leads on total goals (992 to 937), penalties (185 to 110), hat-tricks (67 to 62) and Champions League goals (140 to 129). Messi leads on assists (409 to 261), senior team trophies (46 to 35), Ballons d'Or (8 to 5), goals per match (0.74 to 0.79) and free kicks (67 to 66). Every row of the tables above is a fact; the conclusion belongs to the reader.": {
+ "Because the two careers distribute their output differently. Ronaldo leads on total goals (992 to 937), penalties (186 to 110), hat-tricks (67 to 62) and Champions League goals (140 to 129). Messi leads on assists (409 to 261), senior team trophies (46 to 36), Ballons d'Or (8 to 5), goals per match (0.74 to 0.79) and free kicks (67 to 66). Every row of the tables above is a fact; the conclusion belongs to the reader.": {
   "count": 1,
   "pages": [
    "ronaldo-vs-messi"
   ],
-  "ctx": "▾  [Because the two careers distribute their output differently. Ronaldo leads on total goals (992 to 937), penalties (185 to 110), hat-tricks (67 to 62) and Champions League goals (140 to 129). Messi leads on assists (409 to 261), senior team trophies (46 to 35), Ballons d'Or (8 to 5), goals per ma"
+  "ctx": "▾  [Because the two careers distribute their output differently. Ronaldo leads on total goals (992 to 937), penalties (186 to 110), hat-tricks (67 to 62) and Champions League goals (140 to 129). Messi leads on assists (409 to 261), senior team trophies (46 to 36), Ballons d'Or (8 to 5), goals per ma"
  },
  "Behind it come 2011/12 (60) and 2012/13 (55), while nine Real Madrid seasons brought 450 goals and never fewer than 33 in a campaign. Decades later, 2023/24 with Al Nassr (50) included a record 35 goals in a single Saudi league season.": {
   "count": 1,
@@ -3046,11 +3167,19 @@
   "ctx": "After 2026 (season in progress).  [Best year] 2013 · 69"
  },
  "Birthday Goal Finder": {
-  "count": 1,
+  "count": 2,
   "pages": [
-   "index"
+   "index",
+   "trophies"
   ],
   "ctx": "Every career milestone, dated and in order, from his 2002 debut to today.  [Birthday Goal Finder] Check all 366 calendar days to watch every official goal Ronaldo scored on your birthday."
+ },
+ "Birthday Goal Finder (366 Days)": {
+  "count": 1,
+  "pages": [
+   "champions-league"
+  ],
+  "ctx": "Road to 1,000 Goals  [Birthday Goal Finder (366 Days)] All 67 Career Hat-Tricks"
  },
  "Boots &amp; Shoes (1)": {
   "count": 1,
@@ -3295,9 +3424,10 @@
   "ctx": "Ronaldo (+141 club appearances)  [Champions League Goals] 140"
  },
  "Champions League Record": {
-  "count": 1,
+  "count": 2,
   "pages": [
-   "index"
+   "index",
+   "trophies"
   ],
   "ctx": "450 goals in 438 appearances, 311 in La Liga, 18 in El Clásico and four European crowns.  [Champions League Record] 140 UEFA Champions League goals, 183 appearances, 42 assists and 5 titles."
  },
@@ -3364,6 +3494,13 @@
    "trophies"
   ],
   "ctx": "Five Ballons d'Or  [Champions League — 5] 140 goals, the competition record, in 183 appearances."
+ },
+ "Check all 366 calendar days and watch every official goal Ronaldo scored on your birthday.": {
+  "count": 1,
+  "pages": [
+   "trophies"
+  ],
+  "ctx": "Birthday Goal Finder  [Check all 366 calendar days and watch every official goal Ronaldo scored on your birthday.] All 67 Career Hat-Tricks"
  },
  "Check all 366 calendar days to watch every official goal Ronaldo scored on your birthday.": {
   "count": 1,
@@ -3535,6 +3672,13 @@
   ],
   "ctx": "Goals by competition and club. Champions League rows are the club-level continental splits; the official competition total is 140 goals.  [Competition] Goals"
  },
+ "Competitions Won": {
+  "count": 1,
+  "pages": [
+   "trophies"
+  ],
+  "ctx": "Titles  [Competitions Won] Real Madrid"
+ },
  "Competitive qualifiers and tournaments plus friendlies, newest first.": {
   "count": 1,
   "pages": [
@@ -3549,7 +3693,7 @@
   ],
   "ctx": "99.2%  [Complete] 992"
  },
- "Complete Cristiano Ronaldo trophy list: all 36 senior team titles (33 club, 3 Portugal), finals records, 5 Ballons d'Or &amp; career honours.": {
+ "Complete Cristiano Ronaldo trophies list (2027): all 36 senior team titles (33 club, 3 Portugal), 5 Champions Leagues, 5 Ballons d'Or &amp; honours table.": {
   "count": 3,
   "pages": [
    "trophies"
@@ -3562,6 +3706,13 @@
    "goalsbyyear"
   ],
   "ctx": "2020&ndash;2026, peak: 54 (2023).  [Complete Year-by-Year Career Log (2002–2026)] The same goals by season"
+ },
+ "Complete chronological list of every senior hat-trick with video clips.": {
+  "count": 1,
+  "pages": [
+   "trophies"
+  ],
+  "ctx": "All 67 Career Hat-Tricks  [Complete chronological list of every senior hat-trick with video clips.] How I put these numbers together — counted by hand and checked twice against named sources."
  },
  "Comprehensive verified statistical breakdown of Cristiano Ronaldo's professional football career: 992 senior goals, 261 official assists (291 TM), 36 trophies, and all-time records across Sporting CP, Manchester United, Real Madrid, Juventus, Al Nassr and Portugal (2002–2026).": {
   "count": 1,
@@ -3684,6 +3835,13 @@
   ],
   "ctx": "[attr content]"
  },
+ "Cristiano Ronaldo Champions League Stats: 140 Goals &amp; 5 Titles": {
+  "count": 1,
+  "pages": [
+   "champions-league"
+  ],
+  "ctx": "UEFA Champions League Record  [Cristiano Ronaldo Champions League Stats: 140 Goals &amp; 5 Titles] Cristiano Ronaldo scored 140 goals in 183 UEFA Champions League appearances across 19 campaigns for"
+ },
  "Cristiano Ronaldo Complete Senior Career Record by Team": {
   "count": 1,
   "pages": [
@@ -3733,17 +3891,17 @@
   ],
   "ctx": "22 October 2026  [Cristiano Ronaldo Stats &amp; Career Explorer] Unified interactive analytics of Cristiano Ronaldo's 992 career goals: filter by team, competition, body part, season-by-season breakdown, and calendar-year trajectory (69 in 2013)."
  },
+ "Cristiano Ronaldo Stats (2027): 992 Goals &amp; Live Tracker": {
+  "count": 3,
+  "pages": [
+   "index"
+  ],
+  "ctx": "[attr content]"
+ },
  "Cristiano Ronaldo Stats Dashboard | RonaldoStats": {
   "count": 3,
   "pages": [
    "dashboard"
-  ],
-  "ctx": "[attr content]"
- },
- "Cristiano Ronaldo Stats: 992 Goals &amp; Live Tracker | RonaldoStats": {
-  "count": 3,
-  "pages": [
-   "index"
   ],
   "ctx": "[attr content]"
  },
@@ -3765,6 +3923,34 @@
   "count": 1,
   "pages": [
    "index"
+  ],
+  "ctx": "[attr aria-label]"
+ },
+ "Cristiano Ronaldo Trophies List (2027): All 36 Titles": {
+  "count": 3,
+  "pages": [
+   "trophies"
+  ],
+  "ctx": "[attr content]"
+ },
+ "Cristiano Ronaldo Trophies Summary Table (36 Senior Titles)": {
+  "count": 1,
+  "pages": [
+   "trophies"
+  ],
+  "ctx": "Portugal's record goalscorer, at six World Cups  [Cristiano Ronaldo Trophies Summary Table (36 Senior Titles)] Team"
+ },
+ "Cristiano Ronaldo UEFA Champions League record: 140 goals (67 knockout), 42 assists in 183 games, 5 titles &amp; full season-by-season UCL table.": {
+  "count": 3,
+  "pages": [
+   "champions-league"
+  ],
+  "ctx": "[attr content]"
+ },
+ "Cristiano Ronaldo all 36 senior team trophies by club and country": {
+  "count": 1,
+  "pages": [
+   "trophies"
   ],
   "ctx": "[attr aria-label]"
  },
@@ -3962,12 +4148,12 @@
   ],
   "ctx": "▾  [Cristiano Ronaldo has scored] 66 direct free-kick goals"
  },
- "Cristiano Ronaldo has scored 185 penalties from 222 attempts, an 83.3% conversion rate. Lionel Messi has scored 110 from 150 attempts, a 73.3% rate. Ronaldo leads by 75 penalties.": {
+ "Cristiano Ronaldo has scored 186 penalties from 222 attempts, an 83.8% conversion rate. Lionel Messi has scored 110 from 150 attempts, a 73.3% rate. Ronaldo leads by 76 penalties.": {
   "count": 1,
   "pages": [
    "ronaldo-vs-messi"
   ],
-  "ctx": "▾  [Cristiano Ronaldo has scored 185 penalties from 222 attempts, an 83.3% conversion rate. Lionel Messi has scored 110 from 150 attempts, a 73.3% rate. Ronaldo leads by 75 penalties.] Who has more career hat-tricks: Ronaldo or Messi?"
+  "ctx": "▾  [Cristiano Ronaldo has scored 186 penalties from 222 attempts, an 83.8% conversion rate. Lionel Messi has scored 110 from 150 attempts, a 73.3% rate. Ronaldo leads by 76 penalties.] Who has more career hat-tricks: Ronaldo or Messi?"
  },
  "Cristiano Ronaldo has scored 67 career hat-tricks, ten of them for Portugal, which is a world record. Lionel Messi has scored 62. Ronaldo leads by five.": {
   "count": 1,
@@ -4144,12 +4330,12 @@
   ],
   "ctx": "How many Champions League goals did Ronaldo score for Real Madrid?  [Cristiano Ronaldo scored 105 Champions League goals for Real Madrid between 2009 and 2018, the highest total for a single club in the competition's history. He added 21 for Manchester United and 14 for Juventus, 140 in all.] In whi"
  },
- "Cristiano Ronaldo scored 140 goals in 183 UEFA Champions League appearances across 19 campaigns for Manchester United, Real Madrid and Juventus, won the competition five times and holds the all-time assist record with 42.": {
+ "Cristiano Ronaldo scored 140 goals in 183 UEFA Champions League appearances across 19 campaigns for": {
   "count": 1,
   "pages": [
    "champions-league"
   ],
-  "ctx": "Ronaldo Champions League  [Cristiano Ronaldo scored 140 goals in 183 UEFA Champions League appearances across 19 campaigns for Manchester United, Real Madrid and Juventus, won the competition five times and holds the all-time assist record with 42.] 5&times; European Champion:"
+  "ctx": "Cristiano Ronaldo Champions League Stats: 140 Goals &amp; 5 Titles  [Cristiano Ronaldo scored 140 goals in 183 UEFA Champions League appearances across 19 campaigns for] Manchester United (21)"
  },
  "Cristiano Ronaldo scored 18 goals against Barcelona for Real Madrid, alongside 311 La Liga goals, four Champions League titles and 67 career hat-tricks.": {
   "count": 1,
@@ -4213,13 +4399,6 @@
    "index"
   ],
   "ctx": "updated live after each match.  [Cristiano Ronaldo · Portugal &amp; Al Nassr] SENIOR RECORD · 2002–2026"
- },
- "Cristiano Ronaldo's 992 career goals in 1,349 senior appearances, split by club, competition, finish and body part. Filter by Real Madrid, Manchester United, Juventus, Al Nassr, Sporting CP or Portugal.": {
-  "count": 3,
-  "pages": [
-   "dashboard"
-  ],
-  "ctx": "[attr content]"
  },
  "Cristiano Ronaldo's Trophies &amp; Honours": {
   "count": 1,
@@ -4565,9 +4744,8 @@
   "ctx": "Cristiano Ronaldo Gear, Match Jerseys & Fan Store  [Equip yourself with verified Cristiano Ronaldo match jerseys, Portugal home and away kits, a Portugal national team shirt, signature CR7 boots, a match ball, a hoodie, a cap and a framed print. Every purchase through our verified links helps keep R"
  },
  "Español (Argentina, España)": {
-  "count": 3,
+  "count": 2,
   "pages": [
-   "champions-league",
    "real-madrid",
    "ronaldo-vs-messi"
   ],
@@ -4581,8 +4759,9 @@
   "ctx": "English (US, NG, IN, PH)  [Español (España · Latinoamérica)] Português (Brasil, Portugal)"
  },
  "Español (España)": {
-  "count": 1,
+  "count": 2,
   "pages": [
+   "champions-league",
    "index"
   ],
   "ctx": "English (US, NG, IN, PH)  [Español (España)] Português (Brasil, Portugal)"
@@ -4655,15 +4834,14 @@
   "pages": [
    "trophies"
   ],
-  "ctx": "Portugal's record goalscorer, at six World Cups  [Every Trophy Won by Club &amp; Country] Real Madrid — 15 trophies"
+  "ctx": "33 Club Trophies + 3 International Trophies (plus 5 Ballons d'Or &amp; 4 European Golden Shoes)  [Every Trophy Won by Club &amp; Country] Real Madrid — 15 trophies"
  },
  "Every career milestone, dated and in order, from 2002 to today.": {
-  "count": 4,
+  "count": 3,
   "pages": [
    "dashboard",
    "goalsbyseason",
-   "goalsbyyear",
-   "trophies"
+   "goalsbyyear"
   ],
   "ctx": "Ronaldo through the years  [Every career milestone, dated and in order, from 2002 to today.] Counted by hand and checked twice against named sources."
  },
@@ -4708,6 +4886,13 @@
    "index"
   ],
   "ctx": "[attr aria-label]"
+ },
+ "Explore Cristiano Ronaldo's 992 career goals in 1,349 games by club, competition, finish and body part — interactive charts and live filters.": {
+  "count": 3,
+  "pages": [
+   "dashboard"
+  ],
+  "ctx": "[attr content]"
  },
  "Explore Dedicated Cristiano Ronaldo Statistics": {
   "count": 1,
@@ -4885,12 +5070,11 @@
   "ctx": "[attr aria-label]"
  },
  "Filter every chart by Real Madrid, Manchester United, Juventus, Al Nassr, Sporting CP or Portugal.": {
-  "count": 4,
+  "count": 3,
   "pages": [
    "goalsbyseason",
    "goalsbyyear",
-   "timeline",
-   "trophies"
+   "timeline"
   ],
   "ctx": "Ronaldo stats dashboard  [Filter every chart by Real Madrid, Manchester United, Juventus, Al Nassr, Sporting CP or Portugal.] Ronaldo through the years"
  },
@@ -5688,20 +5872,20 @@
   "ctx": "Ronaldo &amp; Messi  [Head-to-Head &amp; Complete Career Comparison] Ronaldo vs Messi"
  },
  "Head-to-head career stats: 992 vs 937 goals, 35 vs 46 trophies, 5 vs 8 Ballons d'Or.": {
-  "count": 5,
+  "count": 4,
   "pages": [
    "dashboard",
    "goalsbyseason",
    "goalsbyyear",
-   "timeline",
-   "trophies"
+   "timeline"
   ],
   "ctx": "Ronaldo vs Messi All-Time  [Head-to-head career stats: 992 vs 937 goals, 35 vs 46 trophies, 5 vs 8 Ballons d'Or.] Ronaldo at Real Madrid"
  },
  "Head-to-head career stats: 992 vs 937 goals, 36 vs 46 trophies, 5 vs 8 Ballons d'Or.": {
-  "count": 1,
+  "count": 2,
   "pages": [
-   "index"
+   "index",
+   "trophies"
   ],
   "ctx": "Ronaldo vs Messi All-Time  [Head-to-head career stats: 992 vs 937 goals, 36 vs 46 trophies, 5 vs 8 Ballons d'Or.] Ronaldo at Real Madrid"
  },
@@ -5833,7 +6017,7 @@
   "pages": [
    "champions-league"
   ],
-  "ctx": "On 7 March 2012, Ronaldo scored 5 goals in a single Champions League match against Bayer Leverkusen in a 7–1 win, the only five-goal haul in the modern Champions League.  [How many Champions League assists has Ronaldo recorded?] Cristiano Ronaldo recorded 42 assists in the UEFA Champions League, als"
+  "ctx": ".  [How many Champions League assists has Ronaldo recorded?] Cristiano Ronaldo recorded 42 assists in the UEFA Champions League, also an all-time record in the competition."
  },
  "How many Champions League goals did Ronaldo score for Real Madrid?": {
   "count": 1,
@@ -5924,7 +6108,7 @@
   "pages": [
    "index"
   ],
-  "ctx": "from 220 attempts across club and country (83.6% conversion).  [How many non-penalty goals has Cristiano Ronaldo scored?] ▾"
+  "ctx": "from 222 attempts across club and country (83.8% conversion).  [How many non-penalty goals has Cristiano Ronaldo scored?] ▾"
  },
  "How many penalty goals has Ronaldo scored?": {
   "count": 1,
@@ -5938,7 +6122,7 @@
   "pages": [
    "index"
   ],
-  "ctx": "— his 144th for the club, an 82' left-foot finish completing a brace (#990 and #992) in a 4–2 Saudi Pro League win against Al Fayha.  [How many total career goals has Cristiano Ronaldo scored?] ▾"
+  "ctx": "— his 145th for the club, a 72' right-foot penalty in a 3–1 Saudi Super Cup win against Al-Ahli.  [How many total career goals has Cristiano Ronaldo scored?] ▾"
  },
  "How many trophies has Cristiano Ronaldo won?": {
   "count": 1,
@@ -6038,7 +6222,7 @@
   "pages": [
    "champions-league"
   ],
-  "ctx": "Cristiano Ronaldo scored 105 Champions League goals for Real Madrid between 2009 and 2018, the highest total for a single club in the competition's history. He added 21 for Manchester United and 14 for Juventus, 140 in all.  [In which Champions League finals did Ronaldo score?] Ronaldo scored in fiv"
+  "ctx": "Cristiano Ronaldo scored 105 Champions League goals for Real Madrid between 2009 and 2018, the highest total for a single club in the competition's history. He added 21 for Manchester United and 14 for Juventus, 140 in all.  [In which Champions League finals did Ronaldo score?] Ronaldo scored"
  },
  "Includes all official senior competitive and international appearances. Dates and appearance counts are given where the career record states them.": {
   "count": 1,
@@ -6069,9 +6253,8 @@
   "ctx": "Senior debut for Sporting CP  [Inter (Champions League third qualifying round)] 14 Aug 2002"
  },
  "Interactive Dashboard": {
-  "count": 3,
+  "count": 2,
   "pages": [
-   "champions-league",
    "gear",
    "index"
   ],
@@ -6180,13 +6363,14 @@
   "ctx": "In  [June 2009] , for a then world-record fee — with 80,000 in the Bernabéu for the presentation."
  },
  "Juventus": {
-  "count": 24,
+  "count": 25,
   "pages": [
    "champions-league",
    "dashboard",
    "goalsbyseason",
    "index",
-   "timeline"
+   "timeline",
+   "trophies"
   ],
   "ctx": "UEFA Euro 2016  [Juventus] 101 Goals · 2 Serie A Titles"
  },
@@ -6429,6 +6613,13 @@
   ],
   "ctx": "SISTER SITE  [Lionel Messi stats] Goals, trophies and records for Messi — updated daily."
  },
+ "Live tracker for Cristiano Ronaldo's chase to 1,000 official senior goals: 8 goals to go.": {
+  "count": 1,
+  "pages": [
+   "trophies"
+  ],
+  "ctx": "Road to 1,000 Goals  [Live tracker for Cristiano Ronaldo's chase to 1,000 official senior goals: 8 goals to go.] Birthday Goal Finder"
+ },
  "M10": {
   "count": 10,
   "pages": [
@@ -6502,13 +6693,14 @@
   "ctx": "234 apps  [Man Utd] 145"
  },
  "Manchester United": {
-  "count": 41,
+  "count": 42,
   "pages": [
    "champions-league",
    "dashboard",
    "goalsbyseason",
    "index",
-   "timeline"
+   "timeline",
+   "trophies"
   ],
   "ctx": "Career in Pictures  [Manchester United] 2008 Champions League"
  },
@@ -6518,6 +6710,13 @@
    "index"
   ],
   "ctx": ": 5 goals in 31 official appearances. Debuted as a senior on 14 August 2002, aged 17.  [Manchester United (2003–2009, 2021–2022)] : 145 goals in 346 appearances (0.42 per game). Won the Champions League and the FIFA Club World Cup in 2008, and the Premier League three times."
+ },
+ "Manchester United (21)": {
+  "count": 1,
+  "pages": [
+   "champions-league"
+  ],
+  "ctx": "Cristiano Ronaldo scored 140 goals in 183 UEFA Champions League appearances across 19 campaigns for  [Manchester United (21)] ,"
  },
  "Manchester United (3)": {
   "count": 1,
@@ -6659,7 +6858,7 @@
   "pages": [
    "ronaldo-vs-messi"
   ],
-  "ctx": "1,346  [Messi (+94)] Goal Contributions per Match"
+  "ctx": "1,349  [Messi (+94)] Goal Contributions per Match"
  },
  "Messi Wins": {
   "count": 2,
@@ -6797,8 +6996,9 @@
   "ctx": "as Portugal's captain, with three goals and the Silver Boot.  [November 2026] 992 career goals"
  },
  "O'zbek (Uzbekistan)": {
-  "count": 1,
+  "count": 2,
   "pages": [
+   "champions-league",
    "index"
   ],
   "ctx": "Română (România)  [O'zbek (Uzbekistan)] العربية (العالم العربي)"
@@ -6840,25 +7040,19 @@
   "ctx": "Donate on Ko-fi  [Official Verification &amp; Data Sources] FIFA Official Records"
  },
  "On": {
-  "count": 3,
+  "count": 4,
   "pages": [
+   "champions-league",
    "trophies"
   ],
   "ctx": "▾  [On] 30 Sep 2015"
  },
- "On 7 March 2012, Ronaldo scored 5 goals in a single Champions League match against Bayer Leverkusen in a 7–1 win, the only five-goal haul in the modern Champions League.": {
-  "count": 1,
-  "pages": [
-   "champions-league"
-  ],
-  "ctx": "What is Ronaldo's highest scoring game in the Champions League?  [On 7 March 2012, Ronaldo scored 5 goals in a single Champions League match against Bayer Leverkusen in a 7–1 win, the only five-goal haul in the modern Champions League.] How many Champions League assists has Ronaldo recorded?"
- },
- "On team titles alone Messi leads with 46 to Ronaldo's 35. Ronaldo leads the scoring records — 992 goals, 140 of them in the Champions League, and 146 goals in 234 caps for Portugal.": {
+ "On team titles alone Messi leads with 46 to Ronaldo's 36. Ronaldo leads the scoring records — 992 goals, 140 of them in the Champions League, and 146 goals in 234 caps for Portugal.": {
   "count": 1,
   "pages": [
    "trophies"
   ],
-  "ctx": "▾  [On team titles alone Messi leads with 46 to Ronaldo's 35. Ronaldo leads the scoring records — 992 goals, 140 of them in the Champions League, and 146 goals in 234 caps for Portugal.] Explore More Cristiano Ronaldo Statistics"
+  "ctx": "▾  [On team titles alone Messi leads with 46 to Ronaldo's 36. Ronaldo leads the scoring records — 992 goals, 140 of them in the Champions League, and 146 goals in 234 caps for Portugal.] Explore More Cristiano Ronaldo Statistics"
  },
  "Open Play": {
   "count": 1,
@@ -6943,22 +7137,28 @@
   "ctx": "(6.7%)  [Penalties] &middot; 185 converted from 222 attempts (83.3%)"
  },
  "Penalties (185), free kicks (66), hat-tricks (67) and assists (261) are widely published compiled tallies, shown as provisional until a true match-by-match hand count is finished.": {
-  "count": 5,
+  "count": 2,
+  "pages": [
+   "goalsbyseason",
+   "goalsbyyear"
+  ],
+  "ctx": "This is a one-person site, kept by hand. Totals only ever change when there is a named source and it has been checked twice &mdash; never by a script, never on a rumour. If you spot something wrong, the date stamp at the top tells you exactly when it was last checked.  [Penalties (185), free kicks ("
+ },
+ "Penalties (186), free kicks (66), hat-tricks (67) and assists (261) are widely published compiled tallies, shown as provisional until a true match-by-match hand count is finished.": {
+  "count": 3,
   "pages": [
    "dashboard",
-   "goalsbyseason",
-   "goalsbyyear",
    "timeline",
    "trophies"
   ],
-  "ctx": "This is a one-person site, kept by hand. Totals only ever change when there is a named source and it has been checked twice &mdash; never by a script, never on a rumour. If you spot something wrong, the date stamp at the top tells you exactly when it was last checked.  [Penalties (185), free kicks ("
+  "ctx": "This is a one-person site, kept by hand. Totals only ever change when there is a named source and it has been checked twice &mdash; never by a script, never on a rumour. If you spot something wrong, the date stamp at the top tells you exactly when it was last checked.  [Penalties (186), free kicks ("
  },
  "Penalties Scored (Attempts)": {
   "count": 1,
   "pages": [
    "ronaldo-vs-messi"
   ],
-  "ctx": "Messi (+1 free kick)  [Penalties Scored (Attempts)] 185 (222)"
+  "ctx": "Messi (+1 free kick)  [Penalties Scored (Attempts)] 186 (222)"
  },
  "Penalties:": {
   "count": 1,
@@ -7010,12 +7210,13 @@
   "ctx": "36  [Plus 5 Ballons d'Or ·] Full honours"
  },
  "Portugal": {
-  "count": 11,
+  "count": 12,
   "pages": [
    "dashboard",
    "gear",
    "index",
-   "timeline"
+   "timeline",
+   "trophies"
   ],
   "ctx": "438 apps  [Portugal] 146"
  },
@@ -7115,7 +7316,7 @@
   "pages": [
    "trophies"
   ],
-  "ctx": "Six World Cups (2006–2026) and 146 goals in 234 caps for Portugal.  [Portugal's record goalscorer, at six World Cups] Every Trophy Won by Club &amp; Country"
+  "ctx": "Six World Cups (2006–2026) and 146 goals in 234 caps for Portugal.  [Portugal's record goalscorer, at six World Cups] Cristiano Ronaldo Trophies Summary Table (36 Senior Titles)"
  },
  "Portugal: 146 goals": {
   "count": 1,
@@ -7267,7 +7468,7 @@
   "ctx": "France Football (Ballon d'Or)  [RSSSF International Records] Original Editorial Analysis"
  },
  "Real Madrid": {
-  "count": 68,
+  "count": 69,
   "pages": [
    "champions-league",
    "dashboard",
@@ -7281,6 +7482,13 @@
    "trophies"
   ],
   "ctx": "[attr aria-label]"
+ },
+ "Real Madrid (105)": {
+  "count": 1,
+  "pages": [
+   "champions-league"
+  ],
+  "ctx": ",  [Real Madrid (105)] and Juventus (14), won the competition five times, scored a record"
  },
  "Real Madrid (2009–2018)": {
   "count": 2,
@@ -7451,7 +7659,7 @@
   "pages": [
    "index"
   ],
-  "ctx": "(2008, 2013, 2014, 2016, 2017).  [Road to 1,000 Career Goals] : with 992 goals, Ronaldo is 13 short of 1,000 official senior goals."
+  "ctx": "(2008, 2013, 2014, 2016, 2017).  [Road to 1,000 Career Goals] : with 992 goals, Ronaldo is 8 short of 1,000 official senior goals. Track pace on our"
  },
  "Road to 1,000 Career Goals Tracker": {
   "count": 2,
@@ -7460,6 +7668,14 @@
   ],
   "ctx": "[attr aria-label]"
  },
+ "Road to 1,000 Goals": {
+  "count": 2,
+  "pages": [
+   "champions-league",
+   "trophies"
+  ],
+  "ctx": "140 UEFA Champions League goals, 42 assists, and 5 European titles.  [Road to 1,000 Goals] Live tracker for Cristiano Ronaldo's chase to 1,000 official senior goals: 8 goals to go."
+ },
  "Road to 1,000 Goals: Pace &amp; Projections": {
   "count": 1,
   "pages": [
@@ -7467,9 +7683,17 @@
   ],
   "ctx": "Original Editorial Analysis  [Road to 1,000 Goals: Pace &amp; Projections] Did Ronaldo Score on Your Birthday? (366 Days)"
  },
- "Română (România)": {
+ "Road to 1,000 goals tracker": {
   "count": 1,
   "pages": [
+   "index"
+  ],
+  "ctx": ": with 992 goals, Ronaldo is 8 short of 1,000 official senior goals. Track pace on our  [Road to 1,000 goals tracker] ."
+ },
+ "Română (România)": {
+  "count": 2,
+  "pages": [
+   "champions-league",
    "index"
   ],
   "ctx": "Français (France, Canada)  [Română (România)] O'zbek (Uzbekistan)"
@@ -7588,19 +7812,12 @@
   ],
   "ctx": "—  [Ronaldo (World Record)] Playmaking, Creativity &amp; Offensive Influence"
  },
- "Ronaldo Champions League": {
-  "count": 1,
-  "pages": [
-   "champions-league"
-  ],
-  "ctx": "UEFA Champions League Record  [Ronaldo Champions League] Cristiano Ronaldo scored 140 goals in 183 UEFA Champions League appearances across 19 campaigns for Manchester United, Real Madrid and Juventus, won the competition five times and holds the all-time assist record with 42."
- },
- "Ronaldo Champions League Stats: 140 Goals &amp; 42 Assists": {
+ "Ronaldo Champions League Goals: 140 UCL Goals &amp; 5 Titles": {
   "count": 3,
   "pages": [
    "champions-league"
   ],
-  "ctx": " [Ronaldo Champions League Stats: 140 Goals &amp; 42 Assists] Skip to content"
+  "ctx": " [Ronaldo Champions League Goals: 140 UCL Goals &amp; 5 Titles] Skip to content"
  },
  "Ronaldo Fan Gear & Official Merch": {
   "count": 1,
@@ -7640,14 +7857,14 @@
   ],
   "ctx": "[attr aria-label]"
  },
- "Ronaldo Goals by Season (2002–2026): 27 Club Campaigns": {
+ "Ronaldo Goals by Season (2002–2027): All 27 Seasons": {
   "count": 3,
   "pages": [
    "goalsbyseason"
   ],
   "ctx": "[attr content]"
  },
- "Ronaldo Goals by Year (2002–2026): Full Annual Table": {
+ "Ronaldo Goals by Year (2002–2027): 992 Total, Peak 69": {
   "count": 3,
   "pages": [
    "goalsbyyear"
@@ -7660,13 +7877,6 @@
    "trophies"
   ],
   "ctx": "[attr aria-label]"
- },
- "Ronaldo Trophies List: 36 Titles &amp; 5 Ballons d'Or": {
-  "count": 3,
-  "pages": [
-   "trophies"
-  ],
-  "ctx": "[attr content]"
  },
  "Ronaldo Wins": {
   "count": 2,
@@ -7691,13 +7901,6 @@
   ],
   "ctx": "Head-to-head career stats: 992 vs 937 goals, 36 vs 46 trophies, 5 vs 8 Ballons d'Or.  [Ronaldo at Real Madrid] 450 goals in 438 appearances, 311 in La Liga, 18 in El Clásico and four European crowns."
  },
- "Ronaldo at Real Madrid (2009–2018): 450 Goals, 311 in La Liga, 18 Clásico Goals": {
-  "count": 3,
-  "pages": [
-   "real-madrid"
-  ],
-  "ctx": " [Ronaldo at Real Madrid (2009–2018): 450 Goals, 311 in La Liga, 18 Clásico Goals] Skip to content"
- },
  "Ronaldo at Real Madrid (2009–2018): 450 goals in 438 games, 311 in La Liga and 18 in the Clásico, with four Champions League titles.": {
   "count": 3,
   "pages": [
@@ -7705,14 +7908,20 @@
   ],
   "ctx": "[attr content]"
  },
+ "Ronaldo at Real Madrid: 450 Goals in 438 Games (2009–18)": {
+  "count": 3,
+  "pages": [
+   "real-madrid"
+  ],
+  "ctx": " [Ronaldo at Real Madrid: 450 Goals in 438 Games (2009–18)] Skip to content"
+ },
  "Ronaldo career stats": {
-  "count": 5,
+  "count": 4,
   "pages": [
    "dashboard",
    "goalsbyseason",
    "goalsbyyear",
-   "timeline",
-   "trophies"
+   "timeline"
   ],
   "ctx": "140 UEFA Champions League goals, 42 assists, and 5 European titles.  [Ronaldo career stats] The headline numbers: 992 goals in 1,349 senior games."
  },
@@ -7758,19 +7967,19 @@
   ],
   "ctx": "[attr data-label]"
  },
+ "Ronaldo scored": {
+  "count": 1,
+  "pages": [
+   "champions-league"
+  ],
+  "ctx": "In which Champions League finals did Ronaldo score?  [Ronaldo scored] 4 goals across three UEFA Champions League finals"
+ },
  "Ronaldo scored 18 El Clásico goals for Real Madrid between 2009 and 2018. The archive does not carry a verified match-by-match split of those goals by competition, nor a Clásico appearance count, so it publishes the goal total rather than an estimated split.": {
   "count": 1,
   "pages": [
    "real-madrid"
   ],
   "ctx": "▾  [Ronaldo scored 18 El Clásico goals for Real Madrid between 2009 and 2018. The archive does not carry a verified match-by-match split of those goals by competition, nor a Clásico appearance count, so it publishes the goal total rather than an estimated split.] How many years did Ronaldo play for "
- },
- "Ronaldo scored in five Champions League finals: 2008 for Manchester United against Chelsea, and 2014, 2016, 2017 and 2018 for Real Madrid against Atlético Madrid, Juventus and Liverpool. He won the competition five times, the first player to do so.": {
-  "count": 1,
-  "pages": [
-   "champions-league"
-  ],
-  "ctx": "In which Champions League finals did Ronaldo score?  [Ronaldo scored in five Champions League finals: 2008 for Manchester United against Chelsea, and 2014, 2016, 2017 and 2018 for Real Madrid against Atlético Madrid, Juventus and Liverpool. He won the competition five times, the first player to do s"
  },
  "Ronaldo stat": {
   "count": 1,
@@ -7780,24 +7989,22 @@
   "ctx": "(0.74 goals per game), 36 trophies, and 5 Ballons d'Or across Sporting CP, Manchester United, Real Madrid, Juventus, Al Nassr and Portugal. Explore every  [Ronaldo stat] updated live after each match."
  },
  "Ronaldo stats dashboard": {
-  "count": 5,
+  "count": 4,
   "pages": [
    "goalsbyseason",
    "goalsbyyear",
    "index",
-   "timeline",
-   "trophies"
+   "timeline"
   ],
   "ctx": "140 UEFA Champions League goals, 183 appearances, 42 assists and 5 titles.  [Ronaldo stats dashboard] Filter every chart by Sporting CP, Manchester United, Real Madrid, Juventus, Al Nassr or Portugal."
  },
  "Ronaldo through the years": {
-  "count": 5,
+  "count": 4,
   "pages": [
    "dashboard",
    "goalsbyseason",
    "goalsbyyear",
-   "index",
-   "trophies"
+   "index"
   ],
   "ctx": "Filter every chart by Sporting CP, Manchester United, Real Madrid, Juventus, Al Nassr or Portugal.  [Ronaldo through the years] Every career milestone, dated and in order, from his 2002 debut to today."
  },
@@ -7823,12 +8030,12 @@
   ],
   "ctx": "Choose a category to explore deep statistics, match video replays and career milestones — from 27 club seasons to a best calendar year of 69 goals in 2013:  [Ronaldo vs Messi All-Time] Head-to-head career stats: 992 vs 937 goals, 36 vs 46 trophies, 5 vs 8 Ballons d'Or."
  },
- "Ronaldo vs Messi Stats: 992 vs 937 Goals &amp; H2H (2026)": {
+ "Ronaldo vs Messi Stats (2027): 992 vs 937 Goals &amp; H2H": {
   "count": 3,
   "pages": [
    "ronaldo-vs-messi"
   ],
-  "ctx": " [Ronaldo vs Messi Stats: 992 vs 937 Goals &amp; H2H (2026)] Skip to content"
+  "ctx": " [Ronaldo vs Messi Stats (2027): 992 vs 937 Goals &amp; H2H] Skip to content"
  },
  "Ronaldo vs Messi career stats: 992 vs 937 goals, 261 vs 409 assists, 140 vs 129 UCL goals, trophies, Ballons d'Or &amp; 36 head-to-head meetings.": {
   "count": 3,
@@ -7850,13 +8057,6 @@
    "index"
   ],
   "ctx": "Explore full head-to-head statistics and all 36 club meetings on our  [Ronaldo vs Messi stats tracker] ."
- },
- "Ronaldo's UEFA Champions League record: 140 goals, 42 assists in 183 games, 5 titles, knockout nights and full season-by-season stats.": {
-  "count": 3,
-  "pages": [
-   "champions-league"
-  ],
-  "ctx": "[attr content]"
  },
  "Ronaldo's archive records 18 El Clásico goals against Barcelona for Real Madrid. Messi's published record is 26 El Clásico goals in 45 matches, almost all of them for Barcelona.": {
   "count": 1,
@@ -7993,6 +8193,13 @@
   ],
   "ctx": "UEFA European Championship  [Saudi Pro League Official Statistics] Portuguese Football Federation (FPF)"
  },
+ "Saudi Super Cup": {
+  "count": 1,
+  "pages": [
+   "trophies"
+  ],
+  "ctx": "2026  [Saudi Super Cup] ×1"
+ },
  "Scored in the Moscow final for Manchester United before winning four more with Real Madrid.": {
   "count": 1,
   "pages": [
@@ -8105,12 +8312,12 @@
   ],
   "ctx": "How these numbers are checked  [Season and calendar-year goals are tallied from full match records and checked against club and competition records after every game. The free-kick, penalty and hat-trick splits are a widely published tally, marked provisional until the match-by-match hand count is fi"
  },
- "Season and calendar-year goals are tallied from full match records and checked against club and competition records plus free match-data feeds after every game. The trophy list is itemised from the published honours record: 32 club titles and 3 with Portugal, 35 in all.": {
+ "Season and calendar-year goals are tallied from full match records and checked against club and competition records plus free match-data feeds after every game. The trophy list is itemised from the published honours record: 33 club titles and 3 with Portugal, 36 in all.": {
   "count": 1,
   "pages": [
    "trophies"
   ],
-  "ctx": "How these numbers are checked  [Season and calendar-year goals are tallied from full match records and checked against club and competition records plus free match-data feeds after every game. The trophy list is itemised from the published honours record: 32 club titles and 3 with Portugal, 35 in al"
+  "ctx": "How these numbers are checked  [Season and calendar-year goals are tallied from full match records and checked against club and competition records plus free match-data feeds after every game. The trophy list is itemised from the published honours record: 33 club titles and 3 with Portugal, 36 in al"
  },
  "Season and calendar-year goals are tallied from full match records and checked against club and competition records plus free match-data feeds after every game. Timeline entries are year- and date-granular milestones; era goal bars split calendar years into non-overlapping spans so they add back up to the career total.": {
   "count": 1,
@@ -8201,9 +8408,10 @@
   "ctx": "Leader  [Senior Career Goals] 992"
  },
  "Senior Career Total": {
-  "count": 1,
+  "count": 2,
   "pages": [
-   "index"
+   "index",
+   "trophies"
   ],
   "ctx": "3 Team Trophies — EURO 2016, Nations League 2019 &amp; 2025  [Senior Career Total] 1,349"
  },
@@ -8398,7 +8606,7 @@
    "timeline",
    "trophies"
   ],
-  "ctx": "Cristiano Ronaldo Stats: 992 Goals &amp; Live Tracker | RonaldoStats  [Skip to content] Ronaldo"
+  "ctx": "Cristiano Ronaldo Stats (2027): 992 Goals &amp; Live Tracker  [Skip to content] Ronaldo"
  },
  "Sponsors new database features &amp; research": {
   "count": 1,
@@ -8408,12 +8616,13 @@
   "ctx": "GOAT Club  [Sponsors new database features &amp; research] Donate $15 →"
  },
  "Sporting CP": {
-  "count": 10,
+  "count": 11,
   "pages": [
    "dashboard",
    "goalsbyseason",
    "index",
-   "timeline"
+   "timeline",
+   "trophies"
   ],
   "ctx": "Goals  [Sporting CP] 2002/03"
  },
@@ -8584,12 +8793,19 @@
   ],
   "ctx": "0.3%  [Taça de Portugal] Sporting CP"
  },
+ "Team": {
+  "count": 1,
+  "pages": [
+   "trophies"
+  ],
+  "ctx": "Cristiano Ronaldo Trophies Summary Table (36 Senior Titles)  [Team] Titles"
+ },
  "Team / Competition": {
   "count": 1,
   "pages": [
    "index"
   ],
-  "ctx": ": with 992 goals, Ronaldo is 13 short of 1,000 official senior goals.  [Team / Competition] Matches"
+  "ctx": ".  [Team / Competition] Matches"
  },
  "Team Trophies": {
   "count": 1,
@@ -8754,13 +8970,12 @@
   "ctx": "Manchester United, Real Madrid  [The first player to lift the trophy five times] Champions League penalties"
  },
  "The headline numbers: 992 goals in 1,349 senior games.": {
-  "count": 5,
+  "count": 4,
   "pages": [
    "dashboard",
    "goalsbyseason",
    "goalsbyyear",
-   "timeline",
-   "trophies"
+   "timeline"
   ],
   "ctx": "Ronaldo career stats  [The headline numbers: 992 goals in 1,349 senior games.] Ronaldo through the years"
  },
@@ -8908,6 +9123,13 @@
    "real-madrid"
   ],
   "ctx": "Through the Years  [Timeline &amp; 36 Trophies] MessiStat — Lionel Messi Stats"
+ },
+ "Titles": {
+  "count": 1,
+  "pages": [
+   "trophies"
+  ],
+  "ctx": "Team  [Titles] Competitions Won"
  },
  "Toggle dark mode": {
   "count": 20,
@@ -9065,8 +9287,9 @@
   "ctx": "2008, 2011, 2014, 2015.  [UCL top-scorer seasons] 7"
  },
  "UEFA Champions League": {
-  "count": 11,
+  "count": 12,
   "pages": [
+   "champions-league",
    "dashboard",
    "gear",
    "index",
@@ -9080,7 +9303,7 @@
   "pages": [
    "champions-league"
   ],
-  "ctx": "European Mastery  [UEFA Champions League Record] Ronaldo Champions League"
+  "ctx": "European Mastery  [UEFA Champions League Record] Cristiano Ronaldo Champions League Stats: 140 Goals &amp; 5 Titles"
  },
  "UEFA Champions League top scorer": {
   "count": 1,
@@ -9341,7 +9564,7 @@
   "pages": [
    "champions-league"
   ],
-  "ctx": "Ronaldo scored in five Champions League finals: 2008 for Manchester United against Chelsea, and 2014, 2016, 2017 and 2018 for Real Madrid against Atlético Madrid, Juventus and Liverpool. He won the competition five times, the first player to do so.  [What is Ronaldo's highest scoring game in the Cha"
+  "ctx": "(all-time UCL-era record): 2008 for Manchester United against Chelsea, 2014 for Real Madrid against Atlético Madrid, and a brace in 2017 against Juventus. He also scored the winning penalty in the 2016 shootout and won five European titles (2008, 2014, 2016, 2017, 2018).  [What is Ronaldo's highest "
  },
  "What is Ronaldo's most important trophy?": {
   "count": 1,
@@ -9446,7 +9669,7 @@
   "pages": [
    "ronaldo-vs-messi"
   ],
-  "ctx": "Cristiano Ronaldo has scored 185 penalties from 222 attempts, an 83.3% conversion rate. Lionel Messi has scored 110 from 150 attempts, a 73.3% rate. Ronaldo leads by 75 penalties.  [Who has more career hat-tricks: Ronaldo or Messi?] ▾"
+  "ctx": "Cristiano Ronaldo has scored 186 penalties from 222 attempts, an 83.8% conversion rate. Lionel Messi has scored 110 from 150 attempts, a 73.3% rate. Ronaldo leads by 76 penalties.  [Who has more career hat-tricks: Ronaldo or Messi?] ▾"
  },
  "Who has more non-penalty goals: Ronaldo or Messi?": {
   "count": 1,
@@ -9618,6 +9841,13 @@
    "ronaldo-vs-messi"
   ],
   "ctx": "992 official goals  [and] 261 official assists"
+ },
+ "and Juventus (14), won the competition five times, scored a record": {
+  "count": 1,
+  "pages": [
+   "champions-league"
+  ],
+  "ctx": "Real Madrid (105)  [and Juventus (14), won the competition five times, scored a record] 67 knockout-stage goals"
  },
  "and added": {
   "count": 1,
@@ -9798,12 +10028,12 @@
   ],
   "ctx": ": 184,  [free kicks] : 66 — the same 992 total."
  },
- "from 220 attempts across club and country (83.6% conversion).": {
+ "from 222 attempts across club and country (83.8% conversion).": {
   "count": 1,
   "pages": [
    "index"
   ],
-  "ctx": "185 penalty goals  [from 220 attempts across club and country (83.6% conversion).] How many non-penalty goals has Cristiano Ronaldo scored?"
+  "ctx": "186 penalty goals  [from 222 attempts across club and country (83.8% conversion).] How many non-penalty goals has Cristiano Ronaldo scored?"
  },
  "goal #992": {
   "count": 1,
@@ -9925,6 +10155,13 @@
   ],
   "ctx": "450 goals  [in 438 games for Real Madrid,] 101 goals"
  },
+ "in a single Champions League match against Malmö FF in an 8–0 Real Madrid victory. He also recorded 8 Champions League hat-tricks, including iconic knockout trebles against Wolfsburg, Bayern Munich, and Atlético Madrid. Read our": {
+  "count": 1,
+  "pages": [
+   "champions-league"
+  ],
+  "ctx": "4 goals  [in a single Champions League match against Malmö FF in an 8–0 Real Madrid victory. He also recorded 8 Champions League hat-tricks, including iconic knockout trebles against Wolfsburg, Bayern Munich, and Atlético Madrid. Read our] 67 UCL Knockout Goals breakdown"
+ },
  "in senior football. The figure comes from a widely published compiled tally and stays provisional until a match-by-match hand count is finished.": {
   "count": 1,
   "pages": [
@@ -9997,7 +10234,7 @@
    "index",
    "timeline"
   ],
-  "ctx": "Al Nassr  [on] 16 December 2026"
+  "ctx": "Al Nassr  [on] 23 December 2026"
  },
  "penalties": {
   "count": 1,
@@ -10043,12 +10280,12 @@
   ],
   "ctx": "[attr content]"
  },
- "scored from 220 attempts across all competitions (83.6% conversion rate).": {
+ "scored from 222 attempts across all competitions (83.8% conversion rate).": {
   "count": 1,
   "pages": [
    "index"
   ],
-  "ctx": "185 penalty goals  [scored from 220 attempts across all competitions (83.6% conversion rate).] 66 direct free-kick goals"
+  "ctx": "186 penalty goals  [scored from 222 attempts across all competitions (83.8% conversion rate).] 66 direct free-kick goals"
  },
  "season-by-season club stats": {
   "count": 1,
@@ -10057,12 +10294,12 @@
   ],
   "ctx": "in 234 caps for Portugal. See  [season-by-season club stats] ."
  },
- "senior team trophies (46 vs 35)": {
+ "senior team trophies (46 vs 36)": {
   "count": 1,
   "pages": [
    "ronaldo-vs-messi"
   ],
-  "ctx": ",  [senior team trophies (46 vs 35)] ,"
+  "ctx": ",  [senior team trophies (46 vs 36)] ,"
  },
  "stand at": {
   "count": 1,
@@ -10384,12 +10621,12 @@
   ],
   "ctx": "1,349 senior appearances  [— an average of] 0.74 goals per match"
  },
- "— his 144th for the club, an 82' left-foot finish completing a brace (#990 and #992) in a 4–2 Saudi Pro League win against Al Fayha.": {
+ "— his 145th for the club, a 72' right-foot penalty in a 3–1 Saudi Super Cup win against Al-Ahli.": {
   "count": 1,
   "pages": [
    "index"
   ],
-  "ctx": "16 December 2026  [— his 144th for the club, an 82' left-foot finish completing a brace (#990 and #992) in a 4–2 Saudi Pro League win against Al Fayha.] How many total career goals has Cristiano Ronaldo scored?"
+  "ctx": "23 December 2026  [— his 145th for the club, a 72' right-foot penalty in a 3–1 Saudi Super Cup win against Al-Ahli.] How many total career goals has Cristiano Ronaldo scored?"
  },
  "— his 500th goal arrives against Malmö in the season he passes Messi to become the all-time Champions League top scorer, a record he still holds.": {
   "count": 1,
@@ -10466,13 +10703,12 @@
   "ctx": "Trophies (2)  [⭐ Ballons d'Or (2)] Landmark Goals (5)"
  },
  "⭐ Champions League Record": {
-  "count": 5,
+  "count": 4,
   "pages": [
    "dashboard",
    "goalsbyseason",
    "goalsbyyear",
-   "timeline",
-   "trophies"
+   "timeline"
   ],
   "ctx": "His nine years at Real Madrid: 450 goals, 311 in La Liga, four Champions League titles and 18 in the Clásico.  [⭐ Champions League Record] 140 UEFA Champions League goals, 42 assists, and 5 European titles."
  },
@@ -10484,13 +10720,12 @@
   "ctx": "Ronaldo at Real Madrid  [⭐ UCL Hub] Goals by Year"
  },
  "⭐ UEFA Champions League": {
-  "count": 3,
+  "count": 2,
   "pages": [
-   "champions-league",
    "gear",
    "real-madrid"
   ],
-  "ctx": "Ronaldo at Real Madrid  [⭐ UEFA Champions League] Deep Stats &amp; Analytics Hub"
+  "ctx": "Ronaldo at Real Madrid  [⭐ UEFA Champions League] Goals by Year (69 in 2013)"
  },
  "🇵🇹 Portugal (5)": {
   "count": 1,

@@ -27,7 +27,7 @@ let bottomChrome = template.slice(sisterIdx);
 if (!bottomChrome.includes("/en/hat-tricks")) {
   bottomChrome = bottomChrome.replace(
     '<a href="/en/timeline">Through the Years</a>',
-    '<a href="/en/timeline">Through the Years</a>\n            <a href="/en/hat-tricks">67 Career Hat-Tricks</a>\n            <a href="/en/al-nassr">Al Nassr (144 Goals)</a>\n            <a href="/en/manchester-united">Man United (145 Goals)</a>\n            <a href="/en/portugal">Portugal (146 Goals)</a>'
+    '<a href="/en/timeline">Through the Years</a>\n            <a href="/en/hat-tricks">67 Career Hat-Tricks</a>\n            <a href="/en/al-nassr">Al Nassr (145 Goals)</a>\n            <a href="/en/manchester-united">Man United (145 Goals)</a>\n            <a href="/en/portugal">Portugal (146 Goals)</a>'
   );
 }
 if (!bottomChrome.includes("/en/about")) {
@@ -46,35 +46,57 @@ if (!bottomChrome.includes("/en/about")) {
   );
 }
 
-function writePage({ filename, slug, title, description, keywords, pageKey, bodyHtml, breadcrumbName }) {
+function writePage({ filename, slug, title, description, keywords, pageKey, bodyHtml, breadcrumbName, faqs = [] }) {
   const url = `https://www.ronaldostats.site/en/${slug}`;
-  const ld = {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebPage",
-        "@id": `${url}#webpage`,
-        url,
-        name: title,
-        description,
-        dateModified: rData.meta?.updated || "2026-12-03",
-        inLanguage: "en",
-        isPartOf: {
-          "@type": "WebSite",
-          "@id": "https://www.ronaldostats.site/#website",
-          url: "https://www.ronaldostats.site/en",
-          name: "RonaldoStats"
-        }
-      },
-      {
-        "@type": "BreadcrumbList",
-        itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Home", item: "https://www.ronaldostats.site/en" },
-          { "@type": "ListItem", position: 2, name: breadcrumbName, item: url }
-        ]
+  const graph = [
+    {
+      "@type": "WebPage",
+      "@id": `${url}#webpage`,
+      url,
+      name: title,
+      description,
+      dateModified: rData.meta?.updated || "2027-01-02",
+      inLanguage: "en",
+      isPartOf: {
+        "@type": "WebSite",
+        "@id": "https://www.ronaldostats.site/#website",
+        url: "https://www.ronaldostats.site/en",
+        name: "RonaldoStats"
       }
-    ]
-  };
+    },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.ronaldostats.site/en" },
+        { "@type": "ListItem", position: 2, name: breadcrumbName, item: url }
+      ]
+    }
+  ];
+  if (faqs.length) {
+    graph.push({
+      "@type": "FAQPage",
+      "@id": `${url}#faq`,
+      mainEntity: faqs.map(([q, a]) => ({
+        "@type": "Question",
+        name: q,
+        acceptedAnswer: { "@type": "Answer", text: a }
+      }))
+    });
+  }
+  const ld = { "@context": "https://schema.org", "@graph": graph };
+  const faqHtml = faqs.length
+    ? `<section class="faq-section" style="margin:26px 0 0;" aria-label="Frequently Asked Questions">
+  <div class="shead"><h2>Frequently Asked Questions</h2></div>
+  <div class="faq-accordion">
+    ${faqs
+      .map(
+        ([q, a]) =>
+          `<details class="faq-item"><summary class="faq-question"><span>${esc(q)}</span><span class="faq-chevron" aria-hidden="true">▾</span></summary><div class="faq-answer"><p>${esc(a)}</p></div></details>`
+      )
+      .join("\n    ")}
+  </div>
+</section>`
+    : "";
 
   const head = topChrome
     .replace(/<title>[\s\S]*?<\/title>/i, `<title>${esc(title)}</title>`)
@@ -107,7 +129,7 @@ function writePage({ filename, slug, title, description, keywords, pageKey, body
   </div>
 </section>`;
 
-const out = `${head}\n${bodyHtml}\n${RELATED_ARCHIVES}\n${bottomChrome}`;
+const out = `${head}\n${bodyHtml}\n${faqHtml}\n${RELATED_ARCHIVES}\n${bottomChrome}`;
   fs.writeFileSync(path.join(ROOT, filename), out, "utf8");
   console.log("[extra-pages] Wrote", filename);
 }
@@ -361,7 +383,12 @@ writePage({
         <thead><tr><th>#</th><th>Date</th><th>Team</th><th>Opponent</th><th>Competition</th><th>Goals</th><th>Score</th><th>Video</th></tr></thead>
         <tbody>${htRows}</tbody>
       </table>
-    </div>`
+    </div>`,
+  faqs: [
+    ["How many career hat-tricks has Cristiano Ronaldo scored?", `Cristiano Ronaldo has scored ${rData.hatTricks || 67} official senior career hat-tricks across club and international football — more than any other active player in the modern era.`],
+    ["Which club did Cristiano Ronaldo score the most hat-tricks for?", "Ronaldo scored 44 hat-tricks for Real Madrid (2009–2018), including a La Liga record 34 hat-tricks and 7 UEFA Champions League hat-tricks for the club."],
+    ["How many international hat-tricks has Ronaldo scored for Portugal?", "Ronaldo has scored 10 hat-tricks for Portugal — the all-time men's international record — including a World Cup hat-trick against Spain in 2018."]
+  ]
 });
 
 function renderSeasonTable(seasons) {
@@ -446,7 +473,12 @@ writePage({
     ${renderSeasonTable(anSeasons)}
 
     <div class="shead"><h2>Recent Scoring Matches for Al Nassr</h2></div>
-    ${renderTeamMatches(anMatches, 60)}`
+    ${renderTeamMatches(anMatches, 60)}`,
+  faqs: [
+    ["How many goals has Cristiano Ronaldo scored for Al Nassr?", `Cristiano Ronaldo has scored ${anGoals} official goals in ${anApps} senior appearances for Al Nassr across the Saudi Pro League, King's Cup, Saudi Super Cup, AFC Champions League, and Arab Club Champions Cup.`],
+    ["What is Cristiano Ronaldo's single-season Saudi Pro League record?", "In 2023/24, Ronaldo scored 35 goals in 31 Saudi Pro League matches — breaking the all-time single-season league record (34) — and finished with 50 goals in 51 appearances across all competitions."],
+    ["How many trophies has Cristiano Ronaldo won with Al Nassr?", "Ronaldo has won 3 trophies with Al Nassr: the 2023 Arab Club Champions Cup, the 2025/26 Saudi Pro League title, and the 2026 Saudi Super Cup."]
+  ]
 });
 
 // 7. MANCHESTER UNITED HUB
@@ -485,7 +517,12 @@ writePage({
     ${renderSeasonTable(muSeasons)}
 
     <div class="shead"><h2>Archived Scoring Matches for Manchester United</h2></div>
-    ${renderTeamMatches(muMatches, 60)}`
+    ${renderTeamMatches(muMatches, 60)}`,
+  faqs: [
+    ["How many goals did Cristiano Ronaldo score for Manchester United?", `Cristiano Ronaldo scored ${muGoals} official goals and provided 66 assists in ${muApps} appearances across his two spells at Manchester United (2003–2009 and 2021–2022), including 103 Premier League goals.`],
+    ["What was Ronaldo's best season at Manchester United?", "His 2007/08 campaign was his peak at Old Trafford: 42 goals in 49 games (31 in the Premier League, 8 in the Champions League), winning the Premier League, UEFA Champions League, European Golden Shoe, and his first Ballon d'Or."],
+    ["How many trophies did Cristiano Ronaldo win at Manchester United?", "Ronaldo won 9 major trophies with Manchester United: 3 Premier League titles (2007, 2008, 2009), 1 UEFA Champions League (2008), 1 FIFA Club World Cup (2008), 1 FA Cup (2004), 2 League Cups (2006, 2009), and 1 Community Shield (2007)."]
+  ]
 });
 
 // 8. PORTUGAL HUB
@@ -539,5 +576,10 @@ writePage({
     </table></div>
 
     <div class="shead"><h2>Recent International Scoring Matches</h2></div>
-    ${renderTeamMatches(ptMatches, 60)}`
+    ${renderTeamMatches(ptMatches, 60)}`,
+  faqs: [
+    ["How many international goals has Cristiano Ronaldo scored for Portugal?", `Cristiano Ronaldo holds the all-time men's international goalscoring record with ${ptGoals} goals in ${ptApps} senior caps for Portugal since his debut in August 2003.`],
+    ["How many trophies has Ronaldo won with Portugal?", "Ronaldo has captained Portugal to 3 major international trophies: UEFA EURO 2016 and two UEFA Nations League titles (2019 and 2025)."],
+    ["How many international hat-tricks has Cristiano Ronaldo scored?", "Cristiano Ronaldo has scored a men's international record 10 hat-tricks for Portugal, including four-goal hauls against Andorra (2016) and Lithuania (2019), and a World Cup hat-trick against Spain (2018)."]
+  ]
 });
